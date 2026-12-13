@@ -100,3 +100,48 @@
 **Round 3 · Business Applications & AI Strategy**
 1. What business value can enterprise agents deliver, and how would you assess their commercial viability?
 2. How would you assess Baidu's AI strategy and the role of its cloud AI platform?
+
+---
+
+## <a name="baidu-ml-06"></a>Large language model engineering interview
+`2025 Q1` · `AI/ML`
+
+**Round 1 · Model Training & Architecture**
+1. Describe how you would use reinforcement learning and fine-tuning to improve a Chinese knowledge assistant.
+2. Compare a reasoning-tuned model with an instruction-tuned model for multi-step Chinese search tasks. What are the key differences?
+3. What is the main strength of reasoning-tuned models, and how would you explain the mechanism behind it?
+4. Explain RLHF and compare GRPO, DPO, and PPO in their training objectives and tradeoffs.
+5. Implement multi-head latent attention (MLA). In a separate coding exercise, find the longest common subsequence of two strings.
+
+---
+
+## <a name="baidu-ml-07"></a>Large language model engineering and fine-tuning
+`2025 Q1` · `AI/ML`
+
+**Round 1 · LLM Fine-Tuning & Distributed Training**
+1. For a customer support assistant, how does in-context learning differ from supervised fine-tuning?
+2. How would you write a prompt for a travel planning assistant that must follow structured output requirements?
+3. How would you clean training data for a local services search assistant?
+4. How would you choose the data mixture for fine-tuning a customer support model?
+5. For a local services search model, how would you decide between full fine-tuning and parameter-efficient fine-tuning?
+6. Walk through the key design choices in LoRA using a product review classifier as an example.
+7. In LoRA fine-tuning for a product review classifier, what do rank and alpha control?
+8. How would you reduce the rank of a LoRA adapter for document summarization and measure any loss in quality?
+9. How would you distribute training for a document summarization model across multiple GPUs?
+10. How would you estimate the GPU count needed to finish training that model in a week?
+11. Explain three-dimensional parallelism for training a product catalog model.
+12. How does data parallelism differ from distributed data parallelism when training a product catalog model?
+13. A grid marks cells with service as 1 and the rest as 0. Count the service regions, connecting cells only along shared edges.
+
+---
+
+## <a name="baidu-ml-08"></a>Large language model alignment and attention
+`2025-2026` · `AI/ML`
+
+**Round 1 · LLM Alignment & Attention**
+1. For a search query understanding project, how would you choose and balance training data sources to improve coverage without degrading quality?
+2. What are the limitations of DPO for aligning a conversational search model, and how could you address them?
+3. How does PPO work for aligning a conversational search model, and what models does it use?
+4. Why does DPO use a reference model, and what role does it play in the objective?
+5. How do SFT and DPO differ for adapting a search assistant, and why use DPO after supervised fine-tuning?
+6. Implement multi-head attention, including the query, key, and value projections, attention computation, and head concatenation.

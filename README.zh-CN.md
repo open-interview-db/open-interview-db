@@ -12,26 +12,38 @@
 
 <!-- AUTO-STATS:START -->
 
-63 个公司和行业分类 · 448 场面试 · 1645 道题
+75 个公司和行业分类 · 500 场面试 · 2241 道题
 
 ### 中国公司
 
 | 公司 / 行业分类 | 领域 | 场次 | 题数 |
 | --- | --- | --- | --- |
-| [字节跳动](companies/zh/bytedance.md) | 社交媒体与短视频 | 27 | 100 |
-| [阿里巴巴](companies/zh/alibaba.md) | 电商与云计算 | 4 | 27 |
-| [腾讯](companies/zh/tencent.md) | 即时通信与社交平台 | 5 | 46 |
-| [美团](companies/zh/meituan.md) | 本地生活与外卖 | 6 | 74 |
+| [字节跳动](companies/zh/bytedance.md) | 社交媒体与短视频 | 34 | 181 |
+| [阿里巴巴](companies/zh/alibaba.md) | 电商与云计算 | 13 | 142 |
+| [腾讯](companies/zh/tencent.md) | 即时通信与社交平台 | 15 | 143 |
+| [美团](companies/zh/meituan.md) | 本地生活与外卖 | 8 | 106 |
 | [拼多多](companies/zh/pinduoduo.md) | 电子商务 | 1 | 12 |
 | [小红书](companies/zh/xiaohongshu.md) | 社交与生活方式 | 1 | 12 |
-| [蚂蚁集团](companies/zh/ant-group.md) | 金融科技与数字支付 | 5 | 45 |
+| [蚂蚁集团](companies/zh/ant-group.md) | 金融科技与数字支付 | 9 | 96 |
 | [华为](companies/zh/huawei.md) | 通信、云服务与硬件 | 4 | 41 |
-| [快手](companies/zh/kuaishou.md) | 短视频与直播 | 5 | 46 |
-| [百度](companies/zh/baidu.md) | 搜索与人工智能 | 5 | 48 |
+| [快手](companies/zh/kuaishou.md) | 短视频与直播 | 9 | 108 |
+| [百度](companies/zh/baidu.md) | 搜索与人工智能 | 8 | 72 |
+| [小米](companies/zh/xiaomi.md) | 消费电子与智能汽车 | 1 | 6 |
+| [网易](companies/zh/netease.md) | 游戏与互联网 | 2 | 27 |
+| [米哈游](companies/zh/mihoyo.md) | 游戏 | 1 | 9 |
+| [携程](companies/zh/trip-com.md) | 在线旅游 | 1 | 14 |
 | [比亚迪](companies/zh/byd.md) | 新能源汽车与制造 | 1 | 12 |
 | [商汤科技](companies/zh/sensetime.md) | 人工智能与自动驾驶 | 1 | 10 |
+| [科大讯飞](companies/zh/iflytek.md) | 人工智能与语音技术 | 1 | 7 |
+| [旷视科技](companies/zh/megvii.md) | 计算机视觉与人工智能 | 1 | 5 |
 | [中国平安](companies/zh/ping-an.md) | 金融服务与保险 | 1 | 6 |
 | [赛力斯](companies/zh/seres.md) | 新能源汽车与制造 | 1 | 9 |
+| [好未来](companies/zh/tal.md) | 教育科技 | 1 | 16 |
+| [深信服](companies/zh/sangfor.md) | 网络安全与云计算 | 1 | 12 |
+| [同程旅行](companies/zh/tongcheng-travel.md) | 在线旅游 | 1 | 6 |
+| [作业帮](companies/zh/zuoyebang.md) | 教育科技 | 1 | 9 |
+| [转转](companies/zh/zhuanzhuan.md) | 二手电商 | 1 | 17 |
+| [元气森林](companies/zh/genki-forest.md) | 食品饮料 | 1 | 6 |
 
 ### 海外公司
 

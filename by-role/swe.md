@@ -17,6 +17,8 @@
 - [Alibaba · Java Backend Engineer · Round 1 + Round 2](../companies/alibaba.md#alibaba-swe-java-01) · `2026 Q1`
 - [Alibaba · AI agent development and software engineering](../companies/alibaba.md#alibaba-swe-01) · `2025 Q1`
 - [Alibaba · Agent application engineering interview](../companies/alibaba.md#alibaba-swe-02) · `2025 Q1`
+- [Alibaba · Backend internship: e-commerce services and AI agents](../companies/alibaba.md#alibaba-swe-03) · `2026 Q2`
+- [Alibaba · Backend Internship: Data Stores and Message Queue Throughput](../companies/alibaba.md#alibaba-swe-04) · `2026 Q2`
 - [Amazon · Software Development Engineer · Onsite Loop](../companies/amazon.md#amazon-swe-fulfillment-01) · `2026 Q1`
 - [Amazon · Senior Software Engineer · Design + Bar Raiser](../companies/amazon.md#amazon-swe-delivery-01) · `2025-2026`
 - [Amazon · Software Engineer interview on customer support and organizational hierarchies](../companies/amazon.md#amazon-swe-01) · `2025 Q3`
@@ -85,6 +87,8 @@
 - [ByteDance · Summer software engineering intern, first round](../companies/bytedance.md#bytedance-swe-13) · `2025 Q4`
 - [ByteDance · Software Engineer interview](../companies/bytedance.md#bytedance-swe-14) · `2025 Q4`
 - [ByteDance · Software engineering coding interview](../companies/bytedance.md#bytedance-swe-15) · `2025 Q3`
+- [ByteDance · Java Engineer: Core Java, JVM, Concurrency, and Caching](../companies/bytedance.md#bytedance-swe-16) · `2025 Q3`
+- [ByteDance · Backend Engineer, Agent Systems and Distributed Services](../companies/bytedance.md#bytedance-swe-17) · `2026 Q1`
 - [Capital One · Software Engineer (Card Risk) · Design + Business Case](../companies/capital-one.md#capital-one-swe-risk-01) · `2025 Q3`
 - [Capital One · Software Engineering Case Interview](../companies/capital-one.md#capital-one-swe-01) · `2026 Q1`
 - [Capital One · Applied Scientist interview on LLMs, collaboration, code analysis, and production ML](../companies/capital-one.md#capital-one-swe-02) · `2025 Q4`
@@ -163,6 +167,8 @@
 - [LinkedIn · Software Engineer, coding and system design](../companies/linkedin.md#linkedin-swe-03) · `2025 Q4`
 - [LinkedIn · Entry-level software engineer: systems and infrastructure](../companies/linkedin.md#linkedin-swe-04) · `2025 Q4`
 - [Meituan · Backend Engineer · Round 1 + Round 2](../companies/meituan.md#meituan-swe-orders-01) · `2026 Q2`
+- [Meituan · Backend Engineering Internship & AI Coding](../companies/meituan.md#meituan-swe-01) · `2026 Q2`
+- [Meituan · AI backend intern interview](../companies/meituan.md#meituan-swe-02) · `2026 Q2`
 - [Meta · Product Software Engineer · Full Loop](../companies/meta.md#meta-swe-product-01) · `2025 Q4`
 - [Meta · Software engineering interview](../companies/meta.md#meta-swe-01) · `2025 Q4`
 - [Meta · Software engineering coding interview](../companies/meta.md#meta-swe-02) · `2026 Q1`
@@ -199,6 +205,8 @@
 - [Microsoft · Software engineering interview](../companies/microsoft.md#microsoft-swe-13) · `2026 Q1`
 - [Microsoft · Software Engineering Intern Online Assessment](../companies/microsoft.md#microsoft-swe-14) · `2025 Q3`
 - [Microsoft · Software engineering onsite: algorithms, systems, and design](../companies/microsoft.md#microsoft-swe-15) · `2025 Q4`
+- [NetEase · Embedded systems and firmware interview](../companies/netease.md#netease-swe-01) · `2025-2026`
+- [NetEase · Backend Engineering Internship: Database Design and AI Agent Infrastructure](../companies/netease.md#netease-swe-02) · `2026 Q3`
 - [Netflix · Software engineer interview on collaboration and expiring data](../companies/netflix.md#netflix-swe-01) · `2025 Q4`
 - [Netflix · Software engineering interview: algorithms and streaming systems](../companies/netflix.md#netflix-swe-02) · `2025 Q4`
 - [Netflix · Software Engineer: coding and subscription billing](../companies/netflix.md#netflix-swe-03) · `2025 Q3`
@@ -277,6 +285,8 @@
 - [Stripe · Software engineering online assessment](../companies/stripe.md#stripe-swe-08) · `2025 Q3`
 - [Stripe · Software Engineer: Billing Notifications and Integrations](../companies/stripe.md#stripe-swe-09) · `2026 Q1`
 - [Tencent · Backend Engineer (C++ / Go) · Round 1 + Round 2](../companies/tencent.md#tencent-swe-messaging-01) · `2025 Q4`
+- [Tencent · Backend engineering interview focused on conversational agents](../companies/tencent.md#tencent-swe-01) · `2026 Q2`
+- [Tencent · Multimodal Model Backend Engineering](../companies/tencent.md#tencent-swe-02) · `2026 Q1`
 - [Uber · Backend Engineer (Marketplace) · Onsite](../companies/uber.md#uber-swe-marketplace-01) · `2026 Q1`
 - [Uber · Software engineering interview](../companies/uber.md#uber-swe-01) · `2025 Q4`
 - [Uber · Software engineering online assessment](../companies/uber.md#uber-swe-02) · `2026 Q1`
@@ -297,6 +307,7 @@
 - [Walmart · Software engineer phone screen](../companies/walmart.md#walmart-swe-01) · `2026 Q1`
 - [Walmart · Software Engineer Phone Screen](../companies/walmart.md#walmart-swe-02) · `2025 Q3`
 - [Waymo · Software Engineering Coding Interviews](../companies/waymo.md#waymo-swe-01) · `2025 Q4`
+- [Zhuanzhuan · Backend engineering and AI agent systems](../companies/zhuanzhuan.md#zhuanzhuan-swe-01) · `2026 Q2`
 
 ## 中文
 
@@ -311,6 +322,8 @@
 - [阿里巴巴 · Java 后端开发（社招）· 一面 + 二面](../companies/zh/alibaba.md#alibaba-swe-java-01) · `2026 Q1`
 - [阿里巴巴 · AI Agent 开发与软件工程](../companies/zh/alibaba.md#alibaba-swe-01) · `2025 Q1`
 - [阿里巴巴 · Agent 应用开发面试](../companies/zh/alibaba.md#alibaba-swe-02) · `2025 Q1`
+- [阿里巴巴 · 后端实习：电商服务与 Agent](../companies/zh/alibaba.md#alibaba-swe-03) · `2026 Q2`
+- [阿里巴巴 · 后端实习：数据存储与消息队列吞吐](../companies/zh/alibaba.md#alibaba-swe-04) · `2026 Q2`
 - [亚马逊 · 软件开发工程师 · 现场面试](../companies/zh/amazon.md#amazon-swe-fulfillment-01) · `2026 Q1`
 - [亚马逊 · 高级软件工程师 · 设计面 + Bar Raiser 面试](../companies/zh/amazon.md#amazon-swe-delivery-01) · `2025-2026`
 - [亚马逊 · 软件工程师面试：客户支持与组织层级](../companies/zh/amazon.md#amazon-swe-01) · `2025 Q3`
@@ -379,6 +392,8 @@
 - [字节跳动 · 暑期软件工程实习生一面](../companies/zh/bytedance.md#bytedance-swe-13) · `2025 Q4`
 - [字节跳动 · 软件工程师面试](../companies/zh/bytedance.md#bytedance-swe-14) · `2025 Q4`
 - [字节跳动 · 软件工程编程面试](../companies/zh/bytedance.md#bytedance-swe-15) · `2025 Q3`
+- [字节跳动 · Java 开发：Java 基础、JVM、并发与缓存](../companies/zh/bytedance.md#bytedance-swe-16) · `2025 Q3`
+- [字节跳动 · 后端开发：Agent 系统与分布式服务](../companies/zh/bytedance.md#bytedance-swe-17) · `2026 Q1`
 - [Capital One · 信用卡风控开发 · 系统设计 + 业务案例面](../companies/zh/capital-one.md#capital-one-swe-risk-01) · `2025 Q3`
 - [Capital One · 软件工程案例面试](../companies/zh/capital-one.md#capital-one-swe-01) · `2026 Q1`
 - [Capital One · 应用科学家面试：大语言模型、协作、代码分析与生产机器学习](../companies/zh/capital-one.md#capital-one-swe-02) · `2025 Q4`
@@ -457,6 +472,8 @@
 - [领英 · 软件工程师：编程与系统设计](../companies/zh/linkedin.md#linkedin-swe-03) · `2025 Q4`
 - [领英 · 初级软件工程师：系统与基础设施](../companies/zh/linkedin.md#linkedin-swe-04) · `2025 Q4`
 - [美团 · 后端开发 · 一面 + 二面](../companies/zh/meituan.md#meituan-swe-orders-01) · `2026 Q2`
+- [美团 · 后端开发实习与 AI 编程](../companies/zh/meituan.md#meituan-swe-01) · `2026 Q2`
+- [美团 · AI 后端实习面试](../companies/zh/meituan.md#meituan-swe-02) · `2026 Q2`
 - [Meta · 产品研发工程师 · 全流程](../companies/zh/meta.md#meta-swe-product-01) · `2025 Q4`
 - [Meta · 软件工程面试](../companies/zh/meta.md#meta-swe-01) · `2025 Q4`
 - [Meta · 软件工程编程面试](../companies/zh/meta.md#meta-swe-02) · `2026 Q1`
@@ -493,6 +510,8 @@
 - [微软 · 软件工程师面试](../companies/zh/microsoft.md#microsoft-swe-13) · `2026 Q1`
 - [微软 · 软件工程实习生在线测评](../companies/zh/microsoft.md#microsoft-swe-14) · `2025 Q3`
 - [微软 · 软件工程现场面试：算法、系统与设计](../companies/zh/microsoft.md#microsoft-swe-15) · `2025 Q4`
+- [网易 · 嵌入式系统与固件开发面试](../companies/zh/netease.md#netease-swe-01) · `2025-2026`
+- [网易 · 后端实习：数据库设计与 AI Agent 基础设施](../companies/zh/netease.md#netease-swe-02) · `2026 Q3`
 - [奈飞 · 软件工程师面试：协作与数据过期](../companies/zh/netflix.md#netflix-swe-01) · `2025 Q4`
 - [奈飞 · 软件工程面试：算法与流媒体系统](../companies/zh/netflix.md#netflix-swe-02) · `2025 Q4`
 - [奈飞 · 软件工程师：编程与订阅计费](../companies/zh/netflix.md#netflix-swe-03) · `2025 Q3`
@@ -571,6 +590,8 @@
 - [Stripe · 软件工程在线测评](../companies/zh/stripe.md#stripe-swe-08) · `2025 Q3`
 - [Stripe · 软件工程师：账单通知与系统集成](../companies/zh/stripe.md#stripe-swe-09) · `2026 Q1`
 - [腾讯 · 后台开发（C++ / Go）· 一面 + 二面](../companies/zh/tencent.md#tencent-swe-messaging-01) · `2025 Q4`
+- [腾讯 · 后端开发面试：对话 Agent](../companies/zh/tencent.md#tencent-swe-01) · `2026 Q2`
+- [腾讯 · 多模态模型后端开发](../companies/zh/tencent.md#tencent-swe-02) · `2026 Q1`
 - [Uber · 供需平台后端开发 · 现场面](../companies/zh/uber.md#uber-swe-marketplace-01) · `2026 Q1`
 - [Uber · 软件工程面试](../companies/zh/uber.md#uber-swe-01) · `2025 Q4`
 - [Uber · 软件工程在线测评](../companies/zh/uber.md#uber-swe-02) · `2026 Q1`
@@ -591,3 +612,4 @@
 - [沃尔玛 · 软件工程师电话面试](../companies/zh/walmart.md#walmart-swe-01) · `2026 Q1`
 - [沃尔玛 · 软件工程师电话面试](../companies/zh/walmart.md#walmart-swe-02) · `2025 Q3`
 - [Waymo · 软件工程编程面试](../companies/zh/waymo.md#waymo-swe-01) · `2025 Q4`
+- [转转 · 后端工程与 AI Agent 系统](../companies/zh/zhuanzhuan.md#zhuanzhuan-swe-01) · `2026 Q2`

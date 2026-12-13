@@ -1,0 +1,54 @@
+company:
+  en: TAL Education Group
+  zh: 好未来
+slug: tal
+region: cn
+sector:
+  en: Education Technology
+  zh: 教育科技
+sessions:
+  - id: tal-frontend-01
+    role_tag: Frontend
+    period: 2025-2026
+    title:
+      en: Frontend development interview
+      zh: 前端开发面试
+    rounds:
+      - name:
+          en: Round 1 · Frontend Engineering & Coding
+          zh: 一面 · 前端工程与编码
+        questions:
+          en:
+            - How does a CDN proxy accelerate delivery of recorded lessons, and how do cache keys and invalidation affect freshness?
+            - Why use a monorepo for a suite of learning tools, and how would you manage shared dependencies and independent builds?
+            - How would you support on-demand and global imports for a school dashboard component library?
+            - How would you build searchable component documentation with interactive examples for a teacher-facing design system?
+            - Compare WebSocket and Server-Sent Events for delivering live classroom updates, including connection direction and recovery.
+            - How would you implement polling for new homework status updates, including interval control and stopping conditions?
+            - When students switch pages, what learning progress should the frontend keep and what should it fetch from the backend?
+            - How would the frontend receive and process backend-pushed updates for a live tutoring session?
+            - How would you upload large lesson recordings in chunks, including retry and reassembly handling?
+            - How would you use CSS to scale a lesson-card button to 1.5 times its size on hover without shifting nearby content?
+            - Which data structures would you choose for a searchable index of courses and lessons, and why?
+            - Why is an HTML document represented as a tree, and how does that structure support nested lesson content?
+            - What does time complexity measure, and how would you compare lookup costs as a course catalog grows?
+            - Give the time complexity of bubble sort and selection sort, and explain whether either can run in linear time on general input.
+            - Write JavaScript quicksort for an array of lesson scores.
+            - How would you compute the maximum nesting depth of arrays containing nested lesson items?
+          zh:
+            - 课程录播通过 CDN 代理加速分发是怎么实现的？缓存键和缓存失效会怎样影响内容时效性？
+            - 一套学习工具为什么适合采用 monorepo？如何管理共享依赖和独立构建？
+            - 学习平台组件库如何同时支持按需引入和全局引入？
+            - 如何为教师端设计系统搭建可搜索的组件文档，并支持交互式示例？
+            - 实时课堂消息推送使用 WebSocket 和 SSE 有什么区别？请比较连接方向和断线恢复方式。
+            - 如何轮询作业状态更新？如何控制轮询间隔并判断何时停止？
+            - 学生切换页面时，哪些学习进度信息应该由前端保留，哪些应该从后端获取？
+            - 实时辅导课堂中，前端如何接收并处理后端推送的更新？
+            - 如何分块上传较大的课程录像文件？如何处理重试和分块重组？
+            - 如何用 CSS 实现鼠标悬停时课程卡片按钮放大到 1.5 倍，同时不挤动周围内容？
+            - 为课程和课时建立可搜索索引时，会选择哪些数据结构，为什么？
+            - HTML 文档为什么用树形结构表示？这种结构如何支持嵌套的课程内容？
+            - 时间复杂度衡量什么？课程目录不断增大时，如何比较不同查找方式的成本？
+            - 冒泡排序和选择排序的时间复杂度分别是什么？对一般输入而言，它们能否达到线性时间？
+            - 用 JavaScript 为课程分数数组实现快速排序。
+            - 如何计算包含嵌套课时条目的数组的最大嵌套深度？

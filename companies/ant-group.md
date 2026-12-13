@@ -95,3 +95,82 @@
 2. For transaction risk segmentation, what algorithms could you use, and what challenges arise when assigning risk categories?
 3. When training a transaction anomaly model, how does gradient descent update the model parameters?
 4. When predicting repayment behavior from account activity, how would using a traditional ML model differ from using a deep neural network?
+
+---
+
+## <a name="ant-group-ml-06"></a>Large language model interview
+`2025 Q1` · `AI/ML`
+
+**Round 1 · Financial Risk Modeling**
+1. For a payment risk assistant, explain how LoRA initializes its two low rank matrices and how their initialization affects the adapter.
+2. How does LoRA rank control adaptation capacity, and how would you apply a LoRA adapter to a pretrained transaction risk model?
+3. Compare DeepSpeed ZeRO stages 1, 2, and 3 for training a payment risk model. Which memory components does each shard, and how would you estimate the memory savings?
+4. For a financial risk assistant, what advantages can GRPO offer over DPO and PPO, and what tradeoffs would you consider?
+5. When reproducing an R1 style reasoning model for payment risk analysis, how would you design reward functions to encourage correct, verifiable conclusions?
+6. Reverse a linked list.
+7. Given an integer array, return all unique triplets whose sum is zero.
+
+---
+
+## <a name="ant-group-ml-07"></a>AI/ML interview: Transformer modeling and training
+`2025 Q1` · `AI/ML`
+
+**Round 1 · Transformer Modeling & Training**
+1. For a Transformer model used to summarize merchant support cases, estimate the parameter counts in the FFN and QKV projections, and explain how they scale with model dimensions.
+2. How would you evaluate a model that drafts payment dispute summaries? Compare human review and LLM-as-judge with other suitable evaluation methods.
+3. Compare PPO, DPO, and GRPO for aligning a model that explains transaction risk decisions. How does DPO differ from supervised fine-tuning?
+4. Generate all permutations of a given sequence.
+
+---
+
+## <a name="ant-group-ml-08"></a>AI Risk Application Development
+`2026 Q1` · `AI/ML`
+
+**Round 1 · AI Applications in Risk Management**
+1. What problems does the Transformer architecture address that RNNs and CNNs do not handle well?
+2. How does a model represent distances between tokens, and why does a large language model need that information when analyzing payment descriptions?
+3. What is the core mechanism of a Transformer? Walk through its components using an example of classifying suspicious transaction descriptions.
+4. How do query, key, and value vectors work, and what role do they play when a model analyzes a sequence of merchant events?
+5. What problems can arise when stacking many model layers, and what mechanisms can help address them?
+6. What limitations can standard residual connections have in deep models, and what newer approaches can address them?
+7. What does a model size such as 7B or 325B mean, and how would you choose a model for a payment risk application?
+8. How would you compare parameter scales offered by model providers for different financial risk tasks?
+9. How would you choose a model size for an AI coding assistant used by a fintech engineering team?
+10. How do conversational and reasoning models differ, and which payment support or risk analysis tasks suit each?
+11. In a transaction review assistant, how would you divide work between the main agent and subagents? Where would you use skills and MCP?
+12. As a transaction review assistant grows through repeated iterations, how would you keep its codebase maintainable?
+13. Which context engineering techniques would you use to help a model analyze long histories of merchant transactions?
+14. What open-source tools could help manage context for a financial risk assistant, and how would you assess whether to adopt one?
+15. Describe a difficult production incident you handled. How did you identify the cause and verify recovery?
+16. How would you identify and evaluate an LSP-based approach for adding code intelligence to a payment risk development tool?
+17. How would you improve that code intelligence tool, and what would you redesign if building it again?
+
+---
+
+## <a name="ant-group-ml-09"></a>AI Agent Development and Backend Engineering
+`2026 Q2` · `AI/ML`
+
+**Round 1 · Agent Engineering & Backend Fundamentals**
+1. How would you use an AI coding assistant to build and ship a production service for reviewing cross-border payment records? Describe the workflow from code generation through deployment.
+2. Design the frontend and backend architecture for an AI-assisted merchant onboarding service. Which components would you use, and how would data flow from document collection through review?
+3. A payment feature spans dozens of frontend and backend services. How would you use AI tools to identify the affected systems and coordinate a safe change across them?
+4. When model usage is costly, how would you reduce token consumption while preserving the quality of an AI workflow?
+5. How do specification-driven development and test-driven development work, and when would you use each?
+6. Beyond natural language instructions, what methods can you use to define an agent skill?
+7. How does function calling let a language model invoke external tools?
+8. How does function calling relate to MCP, and when can an application use function calling without MCP?
+9. What communication methods can MCP clients use, and how would you configure an MCP connection?
+10. How does a model learn which tools are available through function calling?
+11. Walk through how an assistant uses an MCP weather tool, from the user's request to the tool result.
+12. How would you verify AI-generated code for a payment service, and when would you choose a single agent or multiple agents?
+13. What advantages can multiple agents provide over a single agent when handling a complex merchant risk review?
+14. A MySQL table of payment events has grown large, and paginated queries are slow. How would you investigate and optimize the query?
+15. If deep pagination is slow because the table is large, how would you redesign the query to avoid scanning and discarding many rows?
+16. Why does MySQL use B+ trees for indexes, and how do they compare with red-black trees, balanced binary trees, and hash indexes?
+17. What changed in Java 8 HashMap compared with Java 7, including its structure and insertion behavior, and why?
+18. What are the core thread pool parameters, and how does a Java thread pool schedule work?
+19. How would you use Redis to support a high-volume cross-border payment workflow, and how would you implement the chosen use case?
+20. How does a Redis-based distributed lock prevent concurrent processing of the same merchant settlement?
+21. If a Redis lock expires after one minute while settlement processing is still running, can another worker acquire it? Explain the risk.
+22. With lock renewal enabled, what happens if settlement processing remains stuck and the lock keeps renewing?
+23. Why might you choose RabbitMQ to deliver payment status updates, and what tradeoffs would you consider against other message brokers?

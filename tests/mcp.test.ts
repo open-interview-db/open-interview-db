@@ -89,7 +89,7 @@ test("a session appears once regardless of matches, and total precedes the defau
 
 test("region filters precede totals and search limits and are excluded from company lookup", () => {
   const cn = companies.filter(c => c.region === "cn");
-  assert.equal(cn.length, 14);
+  assert.equal(cn.length, 26);
   assert.deepEqual(callTool(companies, "list_companies", { region: "cn" }), listCompanies(cn));
   assert.equal(getCompanySessions(companies, lookup).region, "cn");
   const args = { query: "SWE", role_tag: "SWE", limit: 1 } as const;

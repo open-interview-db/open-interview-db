@@ -1,0 +1,34 @@
+company:
+  en: Tongcheng Travel
+  zh: 同程旅行
+slug: tongcheng-travel
+region: cn
+sector:
+  en: Online Travel
+  zh: 在线旅游
+sessions:
+  - id: tongcheng-travel-ml-01
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: Travel Planning Agents & Reinforcement Learning
+      zh: 旅行规划 Agent 与强化学习
+    rounds:
+      - name:
+          en: Round 1 · Travel Planning Agents & RL
+          zh: 一面 · 旅行规划 Agent 与强化学习
+        questions:
+          en:
+            - How would you design a GUI agent that books rail tickets and hotel rooms through a travel app?
+            - How would you design a step-level reward for an agent that builds a multi-stop itinerary?
+            - How would you prevent reward hacking when optimizing itinerary completion and booking success?
+            - Explain GRPO and PPO, and how you would choose between them for training a travel planning agent.
+            - How would you build a test environment to evaluate a travel agent's ability to search for and book trips?
+            - How would you design memory for an agent that plans trips across multiple sessions?
+          zh:
+            - 如何设计一个能在旅行 App 中预订火车票和酒店的 GUI Agent？
+            - 针对规划多站行程的 Agent，你会如何设计单步奖励？
+            - 优化行程完成率和预订成功率时，如何避免奖励投机（reward hacking）？
+            - 介绍 GRPO 和 PPO，并说明你会如何选择一种方法训练旅行规划 Agent。
+            - 你会如何搭建测试环境，评估旅行 Agent 查询和预订行程的能力？
+            - 如何为跨多次会话规划行程的 Agent 设计记忆机制？

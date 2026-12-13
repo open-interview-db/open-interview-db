@@ -330,3 +330,137 @@
 9. How would you choose an agent framework for a creator editing assistant? Explain the tradeoffs among orchestration, tool integration, and observability.
 10. How do A2A and MCP differ, and when would you use each to connect editing assistants with other agents and tools?
 11. How would you use AI coding tools to build a subtitle review feature, and verify generated code for correctness, security, and maintainability?
+
+---
+
+## <a name="bytedance-ml-05"></a>LLM alignment and training data
+`2025 Q1` · `AI/ML`
+
+**Round 1 · Model Alignment for a Creator Assistant**
+1. For a short-video creator-support assistant, how do SFT and DPO differ, and would you apply DPO before SFT?
+2. If applying DPO to the assistant's first-turn replies, how would you construct the preference dataset?
+3. For multi-turn creator-support conversations, how would you balance single-turn and multi-turn examples in the training distribution?
+4. How would you test whether adding more multi-turn preference pairs improves DPO results on follow-up questions?
+5. How would you detect and address reward hacking in this assistant's preference optimization?
+
+---
+
+## <a name="bytedance-ml-06"></a>Agent Engineering Interview
+`2026 Q2` · `AI/ML`
+
+**Round 1 · Agent Engineering**
+1. How would you keep context coherent when a user shifts between related topics, such as discussing two different short video creators in one session?
+2. How would you reduce perceived wait time when generating a complex video edit that takes several minutes?
+3. How would you inspect an open-source agent framework to determine how its tool selection and planning algorithms are implemented?
+4. How would you prevent agents in a multi-agent workflow from repeatedly handing tasks to one another?
+5. How would you detect a worker agent's hallucinations and prevent the supervisor from acting on them?
+6. Given the prerequisites for each course, determine whether all courses can be completed.
+
+**Round 2 · Agent Architecture**
+1. Describe two architecture decisions in your agent system that you consider most significant, and explain why you made them.
+2. How would you combine conversation memory with RAG, and what would each contribute?
+3. When would you build a custom communication layer between agents instead of using A2A?
+4. How would you compare coordinating agents through shared state with having a supervisor assign tasks?
+
+**Round 3 · Project Impact & Algorithms**
+1. Who uses your project, and what measurable value has it delivered?
+2. Implement a depth-first search with pruning for exploring feasible creator campaign schedules.
+
+---
+
+## <a name="bytedance-swe-16"></a>Java Engineer: Core Java, JVM, Concurrency, and Caching
+`2025 Q3` · `SWE`
+
+**Round 3 · Java Backend Fundamentals**
+1. How do String, StringBuilder, and StringBuffer differ, and when would you use each while building a high-volume video metadata pipeline?
+2. How do shallow and deep copies differ, and how would you implement a deep copy for nested objects in a creator profile service?
+3. What roles do the JVM method area, heap, native method stack, and program counter register serve?
+4. How does JVM memory management work, including object allocation and reclamation?
+5. How do HashSet and HashMap differ, and how are hash collisions handled when storing content identifiers?
+6. How did ConcurrentHashMap implementations differ between JDK 7 and JDK 8, and what implementation details would you inspect in a code review?
+7. How can processes and threads communicate in a media processing service?
+8. How do processes and threads differ in resource ownership, isolation, and scheduling?
+9. How do physical and virtual memory differ for a video transcoding service?
+10. What virtual address space can a process use on a 32-bit CPU architecture?
+11. What are Redis cache penetration, breakdown, and avalanche, and how would you mitigate them in a short-video feed service?
+12. What persistence mechanisms does Redis provide, and how would you choose one for a live-stream session cache?
+13. How would you design the architecture for a service that generates personalized creator recommendations, address major engineering challenges, and evaluate its outcome?
+14. How would you reverse a linked list used to maintain a creator's upload order?
+15. How would you subtract two extremely large integers represented as strings, including when the subtrahend is larger than the minuend?
+
+---
+
+## <a name="bytedance-ml-07"></a>LLM training and inference
+`2025 Q1` · `AI/ML`
+
+**Round 2 · LLM Training & Inference**
+1. For contrastive learning on a creator recommendation task, how would you adjust the loss when hard negatives are difficult to distinguish from positive samples?
+2. How does FlashAttention differ from standard attention, and how are the required matrix operations implemented?
+3. In 3D parallel training, where does data parallelism fit, and when can gradient synchronization become a bottleneck?
+4. How much memory does a 14B parameter model need for FP16 inference and training, and how much memory does INT8 quantization save?
+5. What does Tensor.contiguous() do in PyTorch, and when is it necessary during inference?
+6. Read a 3x3 tic-tac-toe board from a text file and determine whether the current player has won.
+7. How does cross-entropy loss work for classifying short-video topics?
+8. How does stochastic gradient descent fit a linear regression model for estimating video engagement?
+
+---
+
+## <a name="bytedance-ml-08"></a>AI agent engineering and infrastructure
+`2026 Q1` · `AI/ML`
+
+**Round 1 · Agent Platform Engineering**
+1. How would you build prompt templates for an agent that helps video creators diagnose publishing issues?
+2. When would you use one agent versus multiple agents for creator support, and how would you divide their tasks?
+3. How would you measure branch coverage in generated tests, and how would you implement code instrumentation to collect it?
+4. How would you analyze and validate code before generating tests for a video-processing SDK, and what would you change to improve validity and coverage?
+5. Which patterns in a media upload service make test generation unreliable? How would you handle code that AST and LSP analysis cannot resolve?
+6. How would you implement mocks for tests of a creator analytics service?
+7. How would you rewrite ambiguous queries for a short-video sound library, and how would you implement a flow to ask users for missing details?
+8. How would you recognize user intent in parallel for a video-editing assistant, and what latency or consistency tradeoffs motivate that design?
+9. How would you design retrieval for a knowledge assistant that answers questions about creator publishing policies?
+10. How would you structure context and a task list for an agent that troubleshoots livestream setup, and why might that help it stay focused?
+11. How would you implement reusable skills for an agent that supports video editors?
+12. What data would you send to an LLM to classify short-video comments, and how does the model process that input?
+13. How does self-attention compute Q, K, and V for a sequence of video captions, and do repeated occurrences of the same token always have identical vectors?
+14. How do Python threads, the GIL, and thread locks work in a service that processes creator-upload events? How do Lock and RLock differ?
+15. How is a semaphore implemented, and how could it limit concurrent thumbnail-generation jobs?
+16. What are the stages of compiling and linking a C++ program used in a video-rendering service?
+17. In a video frame, 1 marks a foreground pixel and 0 marks the background. Find the largest foreground area using four-way connectivity.
+
+---
+
+## <a name="bytedance-swe-17"></a>Backend Engineer, Agent Systems and Distributed Services
+`2026 Q1` · `SWE`
+
+**Round 1 · Agent Systems & Backend Engineering**
+1. For an agent that plans and books travel itineraries, what are its main components and how do they interact?
+2. How would you reduce hallucinations in an agent that summarizes short videos for creators, both in the model pipeline and in production?
+3. How would you prevent context contamination when multiple agents handle asynchronous creator-support tasks?
+4. For a travel-planning agent, what belongs in long-term memory and what belongs in short-term memory?
+5. Which agent design patterns would you use to coordinate itinerary research, booking, and user confirmation?
+6. For concurrent media-processing jobs, how do channels differ from mutexes, and when would you use each?
+7. Why does Redis use a largely single-threaded command execution model, and what tradeoffs does it make?
+8. When a Go scheduler's processor has an empty or nonempty local run queue, how does it schedule goroutines?
+9. Which Redis data structures would you choose for storing creator profiles, video feeds, and expiring task state?
+10. Why is Redis fast, and which design choices contribute most to its performance?
+11. How would you build fuzzy, real-time search suggestions for a catalog of travel experiences as a user types?
+12. How does typeahead search differ technically from submitting a completed query?
+13. Which network protocol would you choose for live search suggestions in a travel app, and when would WebSocket be appropriate?
+14. How would you implement QR-code login for a video-editing app, from code generation through session creation and expiration?
+15. How would service discovery and load balancing route requests among video-transcoding services in a microservice system?
+16. How does a service registry such as Nacos or Consul register and monitor instances for a travel-booking platform?
+17. How would you compress an agent's accumulated travel-planning memories while preserving useful details?
+18. When an agent's conversation about a multi-city trip exceeds its context window, how would you handle truncation, summarization, or retrieval?
+19. How would you implement ReAct for an agent that researches transit options, checks availability, and asks before booking?
+20. Given an integer n and a set of allowed digits, find the largest number smaller than n that can be formed using those digits.
+
+---
+
+## <a name="bytedance-ml-09"></a>Long-context language model interview
+`2025 Q1` · `AI/ML`
+
+**Round 2 · Long-Context Model Architecture**
+1. For a short-video captioning model that needs to process long creator scripts, explain YaRN and compare it with other long-context extension methods.
+2. How would you combine RoPE with MLA to extend context for a model trained only on short sequences?
+3. Which tokenization methods do you know? How would you adapt a BPE tokenizer for mixed Chinese and English text?
+4. Decode nested repetitions such as 2\[a3\[b\]\]. Then implement a Transformer feed-forward network.

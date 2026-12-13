@@ -96,3 +96,95 @@
 **Round 3 · LLM Deployment & Business Priorities**
 1. What are the main challenges in deploying LLM features for local creator videos, and how would you address them?
 2. Which LLM applications in short video and live streaming would you prioritize, and why?
+
+---
+
+## <a name="kuaishou-ml-06"></a>AI Agent Internship: Memory and Context Engineering
+`2026 Q2` · `AI/ML`
+
+**Round 1 · Agent Architecture & Coding**
+1. How would you design a memory module for an agent that helps creators manage video drafts?
+2. How would you choose a retrieval key for a creator's memories: account ID, session ID, or another identifier?
+3. How does a modular agent framework for creator tools differ from a traditional agent implementation, and what design changes does it introduce?
+4. How would you design memory storage and retrieval for an agent that assists with livestream operations?
+5. How would you retrieve long-term memories, and where could you store them besides the local file system?
+6. What is context engineering, and what problems does it solve in an agent that helps creators plan content?
+7. What information would you include in the context window for an agent assisting with livestream planning?
+8. When would you trigger context management as an agent handles a creator's content workflow?
+9. If each message record stores a token count, how would you calculate it for mixed text and tool calls?
+10. How would you set a token threshold when users can configure different model API keys and context-window sizes?
+11. For a creator-support agent, which messages would you compress, and how would you choose a context-compression strategy?
+12. Would you compress user messages in a creator-support conversation? After five exchanges, if you compress one model response, how would you preserve and join the question-answer pairs?
+13. How would you implement backend recovery for an interrupted session in a video-publishing assistant?
+14. Given a grid of land and water cells, count the number of islands.
+
+---
+
+## <a name="kuaishou-ml-07"></a>LLM application engineering and model architecture
+`2025 Q1` · `AI/ML`
+
+**Round 1 · Model Architecture & Application Design**
+1. Explain how LoRA adapts a pretrained model and what parameters it trains.
+2. How does Llama relate to the Transformer architecture, and what distinguishes a model family from an architecture?
+3. Describe the main components of a Transformer encoder and explain how data flows through them.
+4. Write the sigmoid function and explain how its output range affects binary classification.
+5. What changes in recent attention designs reduce compute or memory compared with standard Transformer attention?
+6. What are LoRA's main benefits and limitations when adapting a model for short-video content understanding?
+7. Design an agent framework for helping creators plan livestream content. What architecture challenges would you expect, and how would you address them?
+8. How would you choose an embedding model for retrieving creator support documentation in a RAG system?
+9. Explain grouped-query attention and how it changes the relationship between query heads and key-value heads.
+10. Find the length of the longest common subsequence of two sequences.
+
+---
+
+## <a name="kuaishou-ml-08"></a>AI Backend Intern Interview
+`2026 Q2` · `AI/ML`
+
+**Round 1 · Backend & AI Fundamentals**
+1. How would you prevent cache penetration when caching creator profile lookups in Redis?
+2. How would you keep a Redis cache consistent with MySQL when updating livestream category metadata?
+3. How do MySQL indexes work, and which query patterns can prevent an index from being used?
+4. What does consistency mean in MySQL ACID, and how does it relate to the other three properties?
+5. What are MySQL's transaction isolation levels, and how do their guarantees differ?
+6. How can Kafka preserve event order for updates to a single video, and how would you partition those events?
+7. Which message queue would you choose for asynchronous processing of short video moderation jobs, and how do the main queueing options differ?
+8. Under what conditions can a media processing service run out of memory, and how would you diagnose the cause?
+9. How would you investigate a production service whose CPU usage has reached 100%?
+10. Design a like system for livestream comments, including write handling and counting at scale.
+11. How do large language models differ from traditional machine learning models in their training and use?
+12. Given a string and a positive integer K, find the length of the longest substring containing at most K distinct characters.
+
+**Round 2 · Agent & LLM Systems**
+1. What is the end-to-end flow when an agent calls a tool to retrieve a creator's public video statistics?
+2. How would you distinguish short-term conversational state from long-term memory in an agent system, including storage and retrieval choices?
+3. What is the MCP interaction flow when an agent discovers and invokes a tool exposed by a server?
+4. How does an agent establish and maintain communication with an MCP server?
+5. What are the main RAG patterns, and how does a request flow from retrieval through answer generation?
+6. How would you prevent agents coordinating edits to livestream captions from calling one another indefinitely and exhausting the token budget?
+7. Design the classes and modules for a weather Q&A agent that answers questions about conditions at outdoor livestream locations.
+8. How would you process 100,000 creator media records through an API with variable QPS limits, balancing throughput against overload using response feedback?
+9. Given an integer, find the maximum value obtainable by swapping at most two digits.
+
+---
+
+## <a name="kuaishou-ml-09"></a>Agent Engineer: Tool Use, Memory, and Evaluation
+`2026 Q3` · `AI/ML`
+
+**Round 1 · Agent Development**
+1. How would you choose between Python async I/O and threads with locks for an agent that makes concurrent calls to video metadata services?
+2. How would you handle a failed tool call when an agent is retrieving creator analytics, including retries and fallback behavior?
+3. How would you improve intent classification for an agent that routes short-video creator requests to different tools?
+4. How would you build an evaluation dataset for an agent that answers questions about live-stream sessions, including coverage and labeling?
+5. How would you design prompts for an agent that helps creators plan a short-video publishing schedule, and how would you evaluate prompt quality?
+6. Which coding agents would you use to build and review a video-platform feature, and how would you monitor their usage?
+7. How would you use vibe coding to deliver a creator-facing analytics feature while keeping the generated code reviewable and maintainable?
+8. How would you build a RAG system for retrieving relevant clips from a creator's video library, including indexing and retrieval?
+9. Which database would you choose to store an agent's tool results and conversation state for a live-stream support workflow, and why?
+10. How would you design the memory module for an agent that helps creators manage recurring publishing tasks?
+11. How would you separate short-, medium-, and long-term memory for an agent that tracks a creator's content plans?
+12. How would you decide when to write, update, or remove memories about a creator's publishing preferences?
+13. Would you use the same table design for short-, medium-, and long-term memory of creator activity? What fields would each need?
+14. When would you use an autonomous agent versus a fixed workflow to process reports of short-video playback issues?
+15. What would make an agent useful for helping creators diagnose why a video has low reach, and how would you judge its quality?
+16. How would you analyze and document failure cases for an agent that recommends edits to short videos?
+17. Given a string, find its longest palindromic substring.

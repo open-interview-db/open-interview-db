@@ -198,3 +198,157 @@ sessions:
             - 对交易风险进行分层时，可以选用哪些算法？划分风险类别会遇到什么困难？
             - 训练交易异常识别模型时，梯度下降如何更新模型参数？
             - 用账户活动数据预测还款行为，选传统机器学习模型和选深度神经网络有什么不同？
+  - id: ant-group-ml-06
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: Large language model interview
+      zh: 大模型面试
+    rounds:
+      - name:
+          en: Round 1 · Financial Risk Modeling
+          zh: 一面 · 金融风控建模
+        questions:
+          en:
+            - For a payment risk assistant, explain how LoRA initializes its two low rank matrices and how their initialization affects the adapter.
+            - How does LoRA rank control adaptation capacity, and how would you apply a LoRA adapter to a pretrained transaction risk model?
+            - Compare DeepSpeed ZeRO stages 1, 2, and 3 for training a payment risk model. Which memory components does each shard, and how would you estimate the memory savings?
+            - For a financial risk assistant, what advantages can GRPO offer over DPO and PPO, and what tradeoffs would you consider?
+            - When reproducing an R1 style reasoning model for payment risk analysis, how would you design reward functions to encourage correct, verifiable conclusions?
+            - Reverse a linked list.
+            - Given an integer array, return all unique triplets whose sum is zero.
+          zh:
+            - 为支付风控助手设计 LoRA 时，两个低秩矩阵如何初始化？初始化方式会怎样影响适配器效果？
+            - LoRA 的秩如何控制模型适配能力？如何把 LoRA 适配器应用到预训练的交易风控模型中？
+            - 比较 DeepSpeed ZeRO 第 1、2、3 阶段在训练支付风控模型时的区别。各阶段分别切分哪些显存状态，如何估算显存节省？
+            - 为金融风控助手训练模型时，GRPO 相比 DPO 和 PPO 有哪些优势？需要权衡哪些取舍？
+            - 复现用于支付风控分析的 R1 风格推理模型时，如何设计奖励函数，促使模型给出正确且可验证的结论？
+            - 反转一个单链表。
+            - 给定一个整数数组，找出所有和为零且不重复的三元组。
+  - id: ant-group-ml-07
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: "AI/ML interview: Transformer modeling and training"
+      zh: 大模型面试：Transformer 建模与训练
+    rounds:
+      - name:
+          en: Round 1 · Transformer Modeling & Training
+          zh: 一面 · Transformer 建模与训练
+        questions:
+          en:
+            - For a Transformer model used to summarize merchant support cases, estimate the parameter counts in the FFN and QKV projections, and explain how they scale with model dimensions.
+            - How would you evaluate a model that drafts payment dispute summaries? Compare human review and LLM-as-judge with other suitable evaluation methods.
+            - Compare PPO, DPO, and GRPO for aligning a model that explains transaction risk decisions. How does DPO differ from supervised fine-tuning?
+            - Generate all permutations of a given sequence.
+          zh:
+            - 以商户客服工单摘要模型为例，估算 Transformer 中 FFN 和 QKV 投影的参数量，并说明它们如何随模型维度变化。
+            - 如何评估一款生成支付争议摘要的模型？比较人工评测、LLM-as-judge 及其他合适的评估方法。
+            - 对齐用于解释交易风控决策的模型时，PPO、DPO 和 GRPO 有何区别？DPO 与监督微调有什么不同？
+            - 生成给定序列的所有全排列。
+  - id: ant-group-ml-08
+    role_tag: AI/ML
+    period: 2026 Q1
+    title:
+      en: AI Risk Application Development
+      zh: AI 风控应用开发
+    rounds:
+      - name:
+          en: Round 1 · AI Applications in Risk Management
+          zh: 一面 · AI 风控应用开发
+        questions:
+          en:
+            - What problems does the Transformer architecture address that RNNs and CNNs do not handle well?
+            - How does a model represent distances between tokens, and why does a large language model need that information when analyzing payment descriptions?
+            - What is the core mechanism of a Transformer? Walk through its components using an example of classifying suspicious transaction descriptions.
+            - How do query, key, and value vectors work, and what role do they play when a model analyzes a sequence of merchant events?
+            - What problems can arise when stacking many model layers, and what mechanisms can help address them?
+            - What limitations can standard residual connections have in deep models, and what newer approaches can address them?
+            - What does a model size such as 7B or 325B mean, and how would you choose a model for a payment risk application?
+            - How would you compare parameter scales offered by model providers for different financial risk tasks?
+            - How would you choose a model size for an AI coding assistant used by a fintech engineering team?
+            - How do conversational and reasoning models differ, and which payment support or risk analysis tasks suit each?
+            - In a transaction review assistant, how would you divide work between the main agent and subagents? Where would you use skills and MCP?
+            - As a transaction review assistant grows through repeated iterations, how would you keep its codebase maintainable?
+            - Which context engineering techniques would you use to help a model analyze long histories of merchant transactions?
+            - What open-source tools could help manage context for a financial risk assistant, and how would you assess whether to adopt one?
+            - Describe a difficult production incident you handled. How did you identify the cause and verify recovery?
+            - How would you identify and evaluate an LSP-based approach for adding code intelligence to a payment risk development tool?
+            - How would you improve that code intelligence tool, and what would you redesign if building it again?
+          zh:
+            - Transformer 架构解决了哪些 RNN 和 CNN 不易处理的问题？
+            - 模型如何表示 token 之间的距离？大模型分析支付描述时为什么需要这类信息？
+            - Transformer 的核心机制是什么？请用识别可疑交易描述的例子串联其中各个组成部分。
+            - 商户事件序列建模时，Q、K、V 向量如何参与注意力计算？各自起什么作用？
+            - 模型层数增加后可能出现哪些问题？可以用什么机制缓解？
+            - 传统残差连接在深层模型中有哪些局限？有哪些较新的方法可以应对？
+            - 7B、325B 这样的模型规模表示什么？为支付风控应用选模型时应考虑哪些因素？
+            - 面对不同金融风控任务，你会如何比较模型厂商提供的参数规模？
+            - 为金融科技团队选择 AI 编程助手时，你会如何确定模型参数规模？
+            - 对话模型和推理模型有什么区别？支付客服和风险分析任务分别适合哪类模型？
+            - 设计交易审核助手时，主 Agent 和子 Agent 如何分工？哪些环节会用到 Skill 和 MCP？
+            - 交易审核助手经过多轮迭代后代码越来越难维护，你会如何改善？
+            - 要让模型分析较长的商户交易记录，你会采用哪些上下文工程技术？
+            - 有哪些开源工具可以辅助管理金融风控助手的上下文？你会如何评估是否采用？
+            - 讲一次你处理过的棘手线上故障。你是怎么定位原因并确认服务恢复的？
+            - 为支付风控开发工具加入代码智能能力时，你会如何发现并评估基于 LSP 的方案？
+            - 你会如何改进这款代码智能工具？如果重新开发，哪些部分会重新设计？
+  - id: ant-group-ml-09
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: AI Agent Development and Backend Engineering
+      zh: AI Agent 开发与后端工程
+    rounds:
+      - name:
+          en: Round 1 · Agent Engineering & Backend Fundamentals
+          zh: 一面 · Agent 工程与后端基础
+        questions:
+          en:
+            - How would you use an AI coding assistant to build and ship a production service for reviewing cross-border payment records? Describe the workflow from code generation through deployment.
+            - Design the frontend and backend architecture for an AI-assisted merchant onboarding service. Which components would you use, and how would data flow from document collection through review?
+            - A payment feature spans dozens of frontend and backend services. How would you use AI tools to identify the affected systems and coordinate a safe change across them?
+            - When model usage is costly, how would you reduce token consumption while preserving the quality of an AI workflow?
+            - How do specification-driven development and test-driven development work, and when would you use each?
+            - Beyond natural language instructions, what methods can you use to define an agent skill?
+            - How does function calling let a language model invoke external tools?
+            - How does function calling relate to MCP, and when can an application use function calling without MCP?
+            - What communication methods can MCP clients use, and how would you configure an MCP connection?
+            - How does a model learn which tools are available through function calling?
+            - Walk through how an assistant uses an MCP weather tool, from the user's request to the tool result.
+            - How would you verify AI-generated code for a payment service, and when would you choose a single agent or multiple agents?
+            - What advantages can multiple agents provide over a single agent when handling a complex merchant risk review?
+            - A MySQL table of payment events has grown large, and paginated queries are slow. How would you investigate and optimize the query?
+            - If deep pagination is slow because the table is large, how would you redesign the query to avoid scanning and discarding many rows?
+            - Why does MySQL use B+ trees for indexes, and how do they compare with red-black trees, balanced binary trees, and hash indexes?
+            - What changed in Java 8 HashMap compared with Java 7, including its structure and insertion behavior, and why?
+            - What are the core thread pool parameters, and how does a Java thread pool schedule work?
+            - How would you use Redis to support a high-volume cross-border payment workflow, and how would you implement the chosen use case?
+            - How does a Redis-based distributed lock prevent concurrent processing of the same merchant settlement?
+            - If a Redis lock expires after one minute while settlement processing is still running, can another worker acquire it? Explain the risk.
+            - With lock renewal enabled, what happens if settlement processing remains stuck and the lock keeps renewing?
+            - Why might you choose RabbitMQ to deliver payment status updates, and what tradeoffs would you consider against other message brokers?
+          zh:
+            - 如何使用 AI 编程助手构建并上线一个跨境支付记录审核服务？请说明从生成代码到部署的流程。
+            - 请设计一个 AI 辅助商户入驻服务的前后端架构。你会选用哪些组件，数据如何从材料收集流转到审核？
+            - 一项支付功能涉及几十个前后端服务。你会如何借助 AI 工具识别受影响的系统，并协调安全地完成改动？
+            - 模型调用成本较高时，如何降低 token 消耗，同时保证 AI 工作流的质量？
+            - 你如何理解规格驱动开发和测试驱动开发？分别适用于什么场景？
+            - 除了自然语言描述，还可以通过哪些方式定义 Agent 技能？
+            - Function calling 如何让大模型调用外部工具？
+            - Function calling 和 MCP 是什么关系？什么情况下应用可以只用 function calling，不接入 MCP？
+            - MCP 客户端有哪些通信方式？你会如何配置 MCP 连接？
+            - Function calling 如何让大模型知道当前有哪些工具可用？
+            - 请说明助手调用 MCP 天气工具的流程，从用户提问到工具返回结果。
+            - 如何验证 AI 生成的支付服务代码？处理复杂任务时，什么情况下选单 Agent，什么情况下选多 Agent？
+            - 多个 Agent 协作处理复杂的商户风险审核时，相比单 Agent 有哪些优势？
+            - MySQL 支付事件表数据量增长后，分页查询变慢。你会如何排查并优化查询？
+            - 如果慢查询是大表深度分页造成的，你会如何改造查询，避免扫描并丢弃大量数据？
+            - MySQL 索引为什么使用 B+ 树？它与红黑树、平衡二叉树和哈希索引相比有什么特点？
+            - Java 8 的 HashMap 相比 Java 7 做了哪些改进，包括结构和插入方式？为什么要这样调整？
+            - 线程池的核心参数有哪些？Java 线程池如何调度任务？
+            - 如何使用 Redis 支撑高并发跨境支付流程？你会如何实现选定的使用场景？
+            - 基于 Redis 的分布式锁如何避免多个工作进程同时处理同一笔商户结算？
+            - 如果 Redis 锁一分钟后过期，但结算仍在执行，其他工作进程能否获取锁？有什么风险？
+            - 启用锁续期后，如果结算任务一直卡住且锁持续续期，会发生什么？
+            - 为什么可能会选择 RabbitMQ 投递支付状态更新？与其他消息队列相比需要权衡什么？

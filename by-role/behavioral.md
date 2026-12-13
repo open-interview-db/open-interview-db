@@ -7,9 +7,11 @@
 ## English
 
 - [Amazon · Behavioral interview on innovation, root cause analysis, and deadlines](../companies/amazon.md#amazon-behavioral-01) · `2024 Q2`
+- [Genki Forest · Behavioral interview and business problem solving](../companies/genki-forest.md#genki-forest-behavioral-01) · `2026 Q2`
 - [HR & Career · Hiring Manager Interview & Offer Negotiation](../companies/hr-and-career.md#hr-and-career-hiring-manager-01) · `2026 Q2`
 
 ## 中文
 
 - [亚马逊 · 创新、根因分析与截止期限行为面试](../companies/zh/amazon.md#amazon-behavioral-01) · `2024 Q2`
+- [元气森林 · 行为面试与业务问题分析](../companies/zh/genki-forest.md#genki-forest-behavioral-01) · `2026 Q2`
 - [HR 与职业发展 · 用人经理终面与薪酬谈判](../companies/zh/hr-and-career.md#hr-and-career-hiring-manager-01) · `2026 Q2`

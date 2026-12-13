@@ -200,3 +200,185 @@ sessions:
           zh:
             - 在本地创作者短视频中落地大模型功能，主要挑战有哪些？你会如何解决？
             - 短视频和直播场景中，哪些大模型应用值得优先推进？为什么？
+  - id: kuaishou-ml-06
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: "AI Agent Internship: Memory and Context Engineering"
+      zh: AI Agent 研发实习：记忆与上下文工程
+    rounds:
+      - name:
+          en: Round 1 · Agent Architecture & Coding
+          zh: 一面 · Agent 架构与编程
+        questions:
+          en:
+            - How would you design a memory module for an agent that helps creators manage video drafts?
+            - "How would you choose a retrieval key for a creator's memories: account ID, session ID, or another identifier?"
+            - How does a modular agent framework for creator tools differ from a traditional agent implementation, and what design changes does it introduce?
+            - How would you design memory storage and retrieval for an agent that assists with livestream operations?
+            - How would you retrieve long-term memories, and where could you store them besides the local file system?
+            - What is context engineering, and what problems does it solve in an agent that helps creators plan content?
+            - What information would you include in the context window for an agent assisting with livestream planning?
+            - When would you trigger context management as an agent handles a creator's content workflow?
+            - If each message record stores a token count, how would you calculate it for mixed text and tool calls?
+            - How would you set a token threshold when users can configure different model API keys and context-window sizes?
+            - For a creator-support agent, which messages would you compress, and how would you choose a context-compression strategy?
+            - Would you compress user messages in a creator-support conversation? After five exchanges, if you compress one model response, how would you preserve and join the question-answer pairs?
+            - How would you implement backend recovery for an interrupted session in a video-publishing assistant?
+            - Given a grid of land and water cells, count the number of islands.
+          zh:
+            - 如果要为帮助创作者管理视频草稿的 Agent 设计记忆模块，你会怎么设计？
+            - 创作者记忆检索该用账号 ID、会话 ID，还是其他标识作为检索键？
+            - 面向创作者工具的模块化 Agent 框架，与传统 Agent 实现有什么区别？它引入了哪些设计变化？
+            - 如果要为辅助直播运营的 Agent 设计记忆存储与检索，你会怎么做？
+            - 长期记忆该如何检索？除了本地文件系统，还可以存在哪里？
+            - 什么是上下文工程？它能解决哪些创作者内容策划场景中的问题？
+            - 面向直播策划的 Agent，上下文窗口通常应该包含哪些信息？
+            - Agent 处理创作者内容工作流时，通常在什么时机触发上下文管理？
+            - 如果每条消息记录都保存 token 数，混合文本和工具调用时该如何计算？
+            - 用户可以配置不同模型的 API Key 和上下文窗口大小，token 阈值该如何设置？
+            - 面向创作者服务的 Agent 应压缩哪些消息？上下文压缩策略该如何选择？
+            - 创作者服务对话中的用户消息是否应该压缩？五轮对话后，如果压缩了一条模型回复，如何保留并拼接问答对？
+            - 面向视频发布的助手发生会话中断时，后端该如何实现恢复？
+            - 给定一个由陆地和水域组成的网格，统计岛屿数量。
+  - id: kuaishou-ml-07
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: LLM application engineering and model architecture
+      zh: 大模型应用工程与模型架构
+    rounds:
+      - name:
+          en: Round 1 · Model Architecture & Application Design
+          zh: 一面 · 模型架构与应用设计
+        questions:
+          en:
+            - Explain how LoRA adapts a pretrained model and what parameters it trains.
+            - How does Llama relate to the Transformer architecture, and what distinguishes a model family from an architecture?
+            - Describe the main components of a Transformer encoder and explain how data flows through them.
+            - Write the sigmoid function and explain how its output range affects binary classification.
+            - What changes in recent attention designs reduce compute or memory compared with standard Transformer attention?
+            - What are LoRA's main benefits and limitations when adapting a model for short-video content understanding?
+            - Design an agent framework for helping creators plan livestream content. What architecture challenges would you expect, and how would you address them?
+            - How would you choose an embedding model for retrieving creator support documentation in a RAG system?
+            - Explain grouped-query attention and how it changes the relationship between query heads and key-value heads.
+            - Find the length of the longest common subsequence of two sequences.
+          zh:
+            - 说明 LoRA 如何适配预训练模型，以及训练哪些参数。
+            - Llama 与 Transformer 架构是什么关系？模型系列和模型架构有什么区别？
+            - 描述 Transformer 编码器的主要组成部分，并说明数据如何在其中流动。
+            - 写出 sigmoid 函数，并说明它的输出范围如何影响二分类。
+            - 近期的注意力设计通过哪些改动降低了标准 Transformer 注意力的计算量或内存占用？
+            - 使用 LoRA 适配短视频内容理解模型时，主要优势和局限是什么？
+            - 为创作者设计一个直播内容规划 Agent 框架。你会遇到哪些架构难点，如何解决？
+            - 为 RAG 系统检索创作者支持文档时，你会如何选择 embedding 模型？
+            - 解释分组查询注意力，以及它如何改变查询头与键值头之间的关系。
+            - 求两个序列的最长公共子序列长度。
+  - id: kuaishou-ml-08
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: AI Backend Intern Interview
+      zh: AI 后端实习面试
+    rounds:
+      - name:
+          en: Round 1 · Backend & AI Fundamentals
+          zh: 一面 · 后端与 AI 基础
+        questions:
+          en:
+            - How would you prevent cache penetration when caching creator profile lookups in Redis?
+            - How would you keep a Redis cache consistent with MySQL when updating livestream category metadata?
+            - How do MySQL indexes work, and which query patterns can prevent an index from being used?
+            - What does consistency mean in MySQL ACID, and how does it relate to the other three properties?
+            - What are MySQL's transaction isolation levels, and how do their guarantees differ?
+            - How can Kafka preserve event order for updates to a single video, and how would you partition those events?
+            - Which message queue would you choose for asynchronous processing of short video moderation jobs, and how do the main queueing options differ?
+            - Under what conditions can a media processing service run out of memory, and how would you diagnose the cause?
+            - How would you investigate a production service whose CPU usage has reached 100%?
+            - Design a like system for livestream comments, including write handling and counting at scale.
+            - How do large language models differ from traditional machine learning models in their training and use?
+            - Given a string and a positive integer K, find the length of the longest substring containing at most K distinct characters.
+          zh:
+            - 用 Redis 缓存创作者主页信息时，如何防止缓存穿透？
+            - 更新直播分类元数据时，如何保证 Redis 缓存与 MySQL 之间的一致性？
+            - MySQL 索引如何工作？哪些查询写法可能导致索引无法使用？
+            - MySQL ACID 中的一致性指什么？它与另外三个特性有什么关系？
+            - MySQL 有哪些事务隔离级别？它们提供的保证有什么区别？
+            - 如何保证同一视频的 Kafka 更新事件有序？这些事件应如何分区？
+            - 异步处理短视频审核任务时，你会选择哪种消息队列？常见队列方案有什么区别？
+            - 媒体处理服务在什么情况下可能发生内存溢出？如何定位原因？
+            - 生产环境中的服务 CPU 使用率达到 100% 时，如何排查？
+            - 设计一个直播评论点赞系统，说明如何处理写入并支持大规模计数。
+            - 大模型与传统机器学习模型在训练和使用方式上有什么区别？
+            - 给定字符串和正整数 K，求最多包含 K 种不同字符的最长连续子串的长度。
+      - name:
+          en: Round 2 · Agent & LLM Systems
+          zh: 二面 · Agent 与大模型系统
+        questions:
+          en:
+            - What is the end-to-end flow when an agent calls a tool to retrieve a creator's public video statistics?
+            - How would you distinguish short-term conversational state from long-term memory in an agent system, including storage and retrieval choices?
+            - What is the MCP interaction flow when an agent discovers and invokes a tool exposed by a server?
+            - How does an agent establish and maintain communication with an MCP server?
+            - What are the main RAG patterns, and how does a request flow from retrieval through answer generation?
+            - How would you prevent agents coordinating edits to livestream captions from calling one another indefinitely and exhausting the token budget?
+            - Design the classes and modules for a weather Q&A agent that answers questions about conditions at outdoor livestream locations.
+            - How would you process 100,000 creator media records through an API with variable QPS limits, balancing throughput against overload using response feedback?
+            - Given an integer, find the maximum value obtainable by swapping at most two digits.
+          zh:
+            - Agent 调用工具查询创作者公开视频数据时，端到端的业务流程是什么？
+            - Agent 系统中，如何区分短期对话状态与长期记忆？存储和检索方式应如何设计？
+            - Agent 发现并调用 MCP Server 暴露的工具时，交互流程是什么？
+            - Agent 如何与 MCP Server 建立并维护通信？
+            - RAG 的主要模式有哪些？请求如何从检索流转到答案生成？
+            - 多个 Agent 协同修改直播字幕时，如何避免相互调用陷入循环并耗尽 token 预算？
+            - 设计一个天气问答 Agent 的类和功能模块，用于回答户外直播地点的天气问题。
+            - 如何通过 API 处理 10 万条创作者媒体记录？当 QPS 限制不固定时，如何根据响应反馈平衡吞吐量并避免过载？
+            - 给定一个整数，最多交换两位数字，求能得到的最大值。
+  - id: kuaishou-ml-09
+    role_tag: AI/ML
+    period: 2026 Q3
+    title:
+      en: "Agent Engineer: Tool Use, Memory, and Evaluation"
+      zh: Agent 研发：工具调用、记忆与评测
+    rounds:
+      - name:
+          en: Round 1 · Agent Development
+          zh: 一面 · Agent 研发
+        questions:
+          en:
+            - How would you choose between Python async I/O and threads with locks for an agent that makes concurrent calls to video metadata services?
+            - How would you handle a failed tool call when an agent is retrieving creator analytics, including retries and fallback behavior?
+            - How would you improve intent classification for an agent that routes short-video creator requests to different tools?
+            - How would you build an evaluation dataset for an agent that answers questions about live-stream sessions, including coverage and labeling?
+            - How would you design prompts for an agent that helps creators plan a short-video publishing schedule, and how would you evaluate prompt quality?
+            - Which coding agents would you use to build and review a video-platform feature, and how would you monitor their usage?
+            - How would you use vibe coding to deliver a creator-facing analytics feature while keeping the generated code reviewable and maintainable?
+            - How would you build a RAG system for retrieving relevant clips from a creator's video library, including indexing and retrieval?
+            - Which database would you choose to store an agent's tool results and conversation state for a live-stream support workflow, and why?
+            - How would you design the memory module for an agent that helps creators manage recurring publishing tasks?
+            - How would you separate short-, medium-, and long-term memory for an agent that tracks a creator's content plans?
+            - How would you decide when to write, update, or remove memories about a creator's publishing preferences?
+            - Would you use the same table design for short-, medium-, and long-term memory of creator activity? What fields would each need?
+            - When would you use an autonomous agent versus a fixed workflow to process reports of short-video playback issues?
+            - What would make an agent useful for helping creators diagnose why a video has low reach, and how would you judge its quality?
+            - How would you analyze and document failure cases for an agent that recommends edits to short videos?
+            - Given a string, find its longest palindromic substring.
+          zh:
+            - 对于需要并发调用视频元数据服务的 Agent，如何在 Python 异步 I/O 与使用锁的多线程之间做选择？
+            - Agent 查询主播数据时工具调用失败，你会如何设计重试和降级策略？
+            - 如何优化意图识别，让 Agent 能把短视频创作者的请求路由到合适的工具？
+            - 如何构建一个回答直播场次相关问题的 Agent 评测集，包括覆盖范围和标注方式？
+            - 如何为帮助创作者规划短视频发布排期的 Agent 设计 Prompt？你会如何评估 Prompt 质量？
+            - 开发和审查视频平台功能时，你会使用哪些 Coding Agent？如何监控它们的调用量？
+            - 如何用 Vibe Coding 交付创作者数据分析功能，同时保证生成代码便于审查和维护？
+            - 如何为创作者的视频库搭建 RAG 系统，以检索相关视频片段？请说明索引和检索设计。
+            - 为直播客服流程中的 Agent 存储工具结果和对话状态，你会选择什么数据库？为什么？
+            - 如何为帮助创作者管理周期性发布任务的 Agent 设计记忆模块？
+            - 如何为跟踪创作者内容计划的 Agent 区分短期、中期和长期记忆？
+            - 如何决定何时写入、更新或删除创作者发布偏好的记忆？
+            - 创作者活动的短期、中期和长期记忆是否应使用相同的表结构？各自需要哪些字段？
+            - 处理短视频播放问题反馈时，什么情况下使用自主 Agent，什么情况下使用固定工作流？
+            - 帮助创作者排查视频播放量偏低的 Agent，具备哪些特点才算好用？你会如何评估？
+            - 一个 Agent 负责给短视频提剪辑建议，你会如何分析并记录它的失败案例？
+            - 给定一个字符串，找出其中最长的回文子串。

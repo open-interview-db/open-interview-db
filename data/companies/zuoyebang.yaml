@@ -1,0 +1,40 @@
+company:
+  en: Zuoyebang
+  zh: 作业帮
+slug: zuoyebang
+region: cn
+sector:
+  en: Education Technology
+  zh: 教育科技
+sessions:
+  - id: zuoyebang-ml-01
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: "AI/ML Engineer: tutoring agents and model optimization"
+      zh: AI 算法工程师：辅导 Agent 与模型优化
+    rounds:
+      - name:
+          en: Round 1 · Tutoring Agents & Model Design
+          zh: 一面 · 辅导 Agent 与模型设计
+        questions:
+          en:
+            - Which agent and model design would you choose for an AI tutoring product, and why?
+            - How would you build an agent that navigates a digital workbook? Why use this approach, and why might supervised fine-tuning alone fall short?
+            - How would you run online policy optimization for the workbook agent? What role would GRPO play, and how would you design its reward function?
+            - How would you revise the reward design across versions? How would you account for different discounting needs in short and long interaction sequences?
+            - Why choose a 2B model when larger models might work? How would you address similar answer choices through training data, and prevent reward hacking with penalties based on before-and-after state changes?
+            - How many models are used in GRPO, what is its loss function, and what does the reference model do?
+            - How would you detect repeated passages in a tutoring model's output without flagging a final recap of the answer?
+            - How do you choose AI tools for lesson preparation, and how would you build a reusable skill for a recurring teaching workflow?
+            - Why use DPO to improve practice-question generation, and how would you assess whether it addresses the observed issue? Could DPO reduce repetitive output, and how do SFT and DPO compare?
+          zh:
+            - 面向 AI 辅导产品，你会如何选择 Agent 和模型方案？为什么？
+            - 如何设计一个能操作电子练习册的 Agent？为什么采用这种方案，单靠监督微调可能有哪些不足？
+            - 如何对练习册 Agent 进行在线策略优化？GRPO 在其中起什么作用，奖励函数应如何设计？
+            - 如何在不同版本中调整奖励设计？如何考虑短交互链路和长交互链路对折扣因子的不同需求？
+            - 为什么选用 2B 模型，而不是可能效果更好的大模型？如何通过训练数据处理相似选项，并用操作前后状态变化的惩罚来缓解奖励投机？
+            - GRPO 使用几个模型，损失函数是什么？参考模型具体起什么作用？
+            - 如何检测辅导模型输出中的重复段落，同时避免把末尾的答案总结误判为重复？
+            - 你如何选择备课用的 AI 工具？如何为重复的教学流程设计可复用的 Skill？
+            - 为什么用 DPO 改进练习题生成，如何评估它是否解决了实际问题？DPO 能减少重复输出吗，SFT 和 DPO 各有什么特点？

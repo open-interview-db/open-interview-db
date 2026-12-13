@@ -1,0 +1,38 @@
+company:
+  en: Megvii
+  zh: 旷视科技
+slug: megvii
+region: cn
+sector:
+  en: Computer Vision & AI
+  zh: 计算机视觉与人工智能
+sessions:
+  - id: megvii-ml-01
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: "AI/ML interview: model evolution and algorithms"
+      zh: AI/ML 面试：模型演进与算法
+    rounds:
+      - name:
+          en: Round 1 · Model Evolution & Data
+          zh: 一面 · 模型演进与数据
+        questions:
+          en:
+            - Trace the development of large language models and explain which innovations most advanced their capabilities, using industrial inspection as context.
+            - Compare LoRA with full fine-tuning. What are their trade-offs, and when would you use each?
+            - How would you build a dataset for detecting defects in factory components and evaluate the model on it?
+          zh:
+            - 结合工业质检场景，梳理大模型的发展历程，并说明哪些创新最显著地提升了模型能力。
+            - 比较 LoRA 与全量微调的优缺点，并说明各自适用的场景。
+            - 如何为工厂零部件缺陷检测构建数据集并评测模型？
+      - name:
+          en: Round 2 · Algorithms
+          zh: 二面 · 算法
+        questions:
+          en:
+            - Given unlimited squares with side lengths 1, 2, 4, 8, and so on, find the minimum number needed to tile an a-by-b rectangle.
+            - Compute the edit distance between two strings.
+          zh:
+            - 有无限个边长为 1、2、4、8 等的正方形，如何用最少的正方形无重叠铺满一个长为 a、宽为 b 的矩形？
+            - 如何计算两个字符串之间的编辑距离？

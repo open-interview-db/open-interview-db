@@ -62,3 +62,185 @@
 3. How would you keep data consistent across Redis, Caffeine, and a database when updating fulfillment status?
 4. On 100 servers, a popular inventory cache entry expires simultaneously and a traffic surge overwhelms the database. How would you prevent the stampede and protect the database?
 5. Tell me about a difficult task during an internship. How did you handle it?
+
+---
+
+## <a name="alibaba-swe-03"></a>Backend internship: e-commerce services and AI agents
+`2026 Q2` · `SWE`
+
+**Round 1 · E-commerce Backend & AI-Assisted Coding**
+1. For a flash-sale inventory service, where are the main sources of complexity?
+2. If an internship task is mostly CRUD for a merchant catalog, what should you improve beyond basic endpoint implementation?
+3. How would you diagnose and reduce latency in a product-search service, and how would you verify the gains?
+4. What is the basic structure of a SQL SELECT query? Show how you would query a shipment table.
+5. How would you join a merchant table with its store table using an inner join?
+6. In a query for delayed deliveries, how do ON and WHERE differ when filtering rows in a LEFT JOIN?
+7. How would you determine whether a query for order history is slow and whether it uses an index?
+8. What roles do the binlog and redo log play when updating an order database?
+9. When would you use a message broker to process asynchronous seller notifications?
+10. How would you handle a Kafka backlog in a stream processing service?
+11. Why can only one consumer in a consumer group read a given Kafka partition at a time?
+12. How would you preserve Redis performance and consistency for a high-concurrency promotion inventory service?
+13. How does Redisson implement distributed locks, and when would you use one to coordinate inventory updates?
+14. Which AI tools would you use to investigate a production issue in an e-commerce service, and for what tasks?
+15. When using AI to implement a seller onboarding workflow, how would you distinguish a plan-driven coding approach from prompt-led improvisation?
+16. Once an AI coding assistant has a plan for a multi-step order service, what context should you refresh between steps?
+17. How do an LLM and an agent differ, and how do MCP and function calling differ when connecting a logistics service?
+18. How would you break down building an online grocery storefront from scratch with AI assistance?
+19. How would you check that an AI-generated feature for seller returns meets its requirements?
+20. Implement an LRU cache with a capacity limit and a separate expiration time for each key.
+
+**Round 2 · Service Design, Collaboration & Algorithms**
+1. Outline the architecture of a grocery delivery service, including its main components and data flow.
+2. During a flash sale, a payment callback arrives after reserved stock has been released. How would you prevent overselling?
+3. Tell me about a latency improvement you made in a project. How did you measure its impact on users?
+4. If two branches change the same seller settlement code, how would you resolve the conflict and verify the merge?
+5. Design an API that increments and returns a view count, supporting one million queries per second on a single machine.
+6. Design an agent that handles customer requests to exchange an online grocery order.
+7. How do you keep up with open-source developments relevant to e-commerce backend systems?
+8. Describe a recurring task you automated with an open-source tool. What changed as a result?
+9. How would you explain an AI agent's role in coordinating a multi-step grocery delivery workflow?
+10. Given a positive integer n, find the fewest perfect squares that sum to n.
+
+---
+
+## <a name="alibaba-ml-01"></a>AI Agent optimization and design
+`2026 Q2` · `AI/ML`
+
+**Round 2 · After-Sales Agent Design**
+1. For a marketplace after-sales intent classifier, how would you describe the evaluation data and current accuracy? Which data slices would you inspect?
+2. For a merchant refund support workflow, how would you decide whether to use an Agent or a fixed pipeline? How would you align that choice with the teams providing order and refund data?
+3. For a return-status Agent, how would you write prompts to identify user intent and pass requests to the relevant upstream and downstream services?
+4. For a return-status classifier, how would you choose few-shot examples and intent categories? How would user feedback data affect that choice?
+5. How do model algorithms and Agent applications differ when resolving marketplace after-sales requests? What would you consider when redesigning the workflow as an Agent?
+6. Design an Agent that helps merchants handle return and refund requests. How would it interpret the request, choose tools, and coordinate the steps?
+
+---
+
+## <a name="alibaba-ml-02"></a>Agent systems and large language model engineering
+`2026 Q1` · `AI/ML`
+
+**Round 1 · Agent Architecture & Model Engineering**
+1. When would you use RAG for a marketplace support assistant, and why?
+2. What advantages does vector search offer for retrieving seller policy documents, and what alternatives would you consider?
+3. How does self-attention represent relationships among tokens in a transformer?
+4. What are the main stages of supervised fine-tuning for a product discovery assistant, and which post-training methods can follow it?
+5. What limits would an attention-only architecture face in maintaining context across long conversations with merchants?
+6. How would you build an evaluation plan to measure the retrieval quality and answer usefulness of a policy assistant?
+7. How would you split catalog and policy documents into retrieval chunks, and what tradeoffs guide the choice?
+8. How would you improve an automatic prompt suggestion feature for merchants, and when would prompt compression or embedding-based representations help?
+9. For aligning a shopping assistant, how do PPO and DPO differ, and which would you choose for a given data and compute budget?
+10. How would you implement multi-step planning in an agent that helps merchants resolve inventory issues, using ReAct, plan-and-execute, or a custom scheduler?
+11. A high-traffic agent calls three tools in sequence to resolve delivery exceptions and has excessive latency. How would you reduce end-to-end response time?
+
+---
+
+## <a name="alibaba-swe-04"></a>Backend Internship: Data Stores and Message Queue Throughput
+`2026 Q2` · `SWE`
+
+**Round 1 · Caching, Storage & Messaging**
+1. Describe a challenging part of a backend project, such as keeping inventory updates reliable during a flash sale. What made it difficult?
+2. Which Redis data structures would you choose for a flash-sale inventory service, and what workload suits each one?
+3. For a merchant catalog cache, how do Redis expiration policies and memory eviction policies behave, and how would you choose settings?
+4. For a marketplace search cache, explain cache penetration, hot-key expiration, and mass expiration; how would you mitigate each?
+5. For warehouse stock updates cached in Redis and stored in MySQL, how would you keep the two stores consistent? Which approaches would you consider?
+6. For product lookup data, why use a B+ tree index in MySQL rather than a B-tree or hash index?
+7. How would you diagnose and optimize a slow SQL query for matching buyers to local delivery slots?
+8. Explain how a message queue handles publishing, persistence, delivery, and acknowledgement for order-status events.
+9. What benefits would a message queue bring to asynchronous processing of seller onboarding tasks?
+10. If package tracking events arrive faster than consumers can process them, how would you control backlog and restore throughput?
+11. Which rate-limiting approaches would you use to protect a coupon-claim API, and how would you choose among them?
+12. A downstream service has no rate limit, but slow responses cause catalog updates to pile up. How would you increase throughput while preserving delivery guarantees?
+13. A remote queue service has low transfer efficiency across a network. What code-level and architectural changes would improve throughput for cross-region delivery status events?
+14. How have you used AI-assisted coding in backend development, and where does it fit in your implementation and review workflow?
+15. How would you make AI-generated code robust for processing seller payout records, and how would you investigate a defect it introduces?
+16. Build a binary tree from triples specifying a parent, a child and whether it is the left or right child.
+
+---
+
+## <a name="alibaba-ml-03"></a>AI Agent Engineer: Marketplace Operations Agent Design
+`2026 Q2` · `AI/ML`
+
+**Round 1 · Agent Architecture & Evaluation**
+1. What can a merchant operations assistant gain from persistent memory beyond multi-agent coordination? How would you design that memory?
+2. How would you turn a merchant's goal of reducing stockouts into tasks the assistant can execute and measure?
+3. Which vector representation would you use to retrieve merchant operation memories, and why is it suitable?
+4. How would you split the assistant's memory into layers, and when would an extra layer be worth the cost?
+5. How would the memory needs of a merchant support assistant differ from those of a coding agent?
+6. How would you use traces to tell whether a failure came from an agent handoff or a memory lookup? Which metrics would you track daily?
+7. How would you design a platform for merchants to share and reuse agent skills?
+8. How would you manage access controls and credentials when connecting an agent to enterprise collaboration tools?
+9. How would you add inventory management to an agent that currently handles only product listings?
+10. Which parts of the assistant could merchants in different industries share, and which would need customization?
+11. When would you use an agent framework, a direct model API call or a coding agent for an operations task?
+12. How would you compare models for a merchant operations agent, including their strengths and limitations?
+13. How would you source and integrate APIs for a merchant operations assistant?
+14. How do you expect agent harnesses to evolve for workflows that coordinate catalog, inventory, and fulfillment tasks?
+15. After an assistant changes the wrong listing, what checks would you add before it can publish another edit?
+
+---
+
+## <a name="alibaba-ml-04"></a>AI Modeling and LLM Training
+`2025 Q1` · `AI/ML`
+
+**Round 1 · Modeling & Coding**
+1. Implement a masked loss function that excludes padded positions from the reduction. How would you handle the mask shape and normalization?
+2. Implement RoPE for a Transformer. How do you pair dimensions and compute the rotation angle at each position?
+3. Compare GRPO, DPO, and PPO in their training objectives and use of reward models. What role can cold-start data play in stabilizing early reasoning training?
+4. Describe a difficult problem encountered during an internship and how you resolved it.
+
+---
+
+## <a name="alibaba-ml-05"></a>AI Application Engineering
+`2026 Q2` · `AI/ML`
+
+**Round 1 · Knowledge Retrieval & Agent Design**
+1. How would you build and update a retrieval index for an AI assistant that answers questions about cross-border shipping policies?
+2. How would you expose an inventory lookup tool as an MCP server?
+3. In a LangGraph workflow for resolving order exceptions, what type should the shared state have, and how does it flow between nodes?
+4. What are the differences between SSE and WebSocket, and when would you use each to stream an AI-generated product support response?
+5. Which embedding models would you consider for retrieving multilingual product catalog information?
+6. What should a prompt include to help an AI assistant explain marketplace return policies accurately and consistently?
+7. How would you rerank retrieved seller onboarding documents, and what reranking methods could you use?
+8. How would you combine results from lexical and vector retrieval for a multilingual product search assistant?
+9. What document chunking strategies could you use for seller policy manuals, and which would you choose for retrieval?
+10. How would you design retries for cooperating agents that verify a cross-border order's customs documentation?
+
+**Round 2 · Agent Reliability, Memory & Storage**
+1. How would you implement a fallback in Python when an AI assistant cannot verify a seller's shipping eligibility? Which package would you use?
+2. How would you compress conversation context for an assistant helping merchants troubleshoot listing errors?
+3. What context management approaches besides compression could help an assistant handle long seller support conversations?
+4. How would you design short-term and long-term memory for an assistant that helps merchants manage product listings?
+5. How would you hide memory compression latency while an assistant summarizes a merchant's ongoing listing issue? Would you process it synchronously or asynchronously?
+6. How would you implement an LRU cache using two data structures? Explain how get and put use them.
+7. What is Redis, and what problems can it solve in a marketplace application?
+8. Which Redis data types would you use for seller session state, product view counts, and expiring verification codes?
+9. How would you implement function calling in an assistant that helps merchants update shipping settings?
+10. If you redesigned storage for an application that tracks merchant catalog changes, which database would you choose and why?
+11. Where would you store short-term memory for an assistant handling a merchant's active product support session?
+
+---
+
+## <a name="alibaba-data-01"></a>Data and algorithm interview on marketplace fulfillment
+`2026 Q2` · `Data`
+
+**Round 1 · Data Processing & Agent Training**
+1. How would you process and balance training data for a marketplace delivery agent, and how would you assess data quality?
+2. How would you build a GUI agent for warehouse inventory tasks, train it asynchronously, and determine whether it completed a task successfully?
+3. Explain PPO and GRPO, using warehouse task planning as context.
+4. Which attention variants do you know, and how does linear attention work?
+5. If a reward is available only after a response is complete, how do PPO and GRPO assign advantages to individual tokens?
+
+---
+
+## <a name="alibaba-ml-06"></a>AI/ML Engineer: LLM Training and Retrieval
+`2025 Q1` · `AI/ML`
+
+**Round 1 · LLM Training & Application Design**
+1. Explain DPO, PPO, and GRPO, and compare how they optimize a language model for a customer service assistant.
+2. For a product description assistant, when would you choose DPO over PPO?
+3. How would you build a chain-of-thought instruction dataset for a shopping guide model?
+4. How would you build RAG for a merchant support assistant, and why retrieve with embeddings before reranking? Would you train a domain-specific embedding model?
+5. Which launch metrics would you track for a product recommendation assistant, and how would you monitor them through rollout?
+6. What makes MoE attractive for LLMs? If most tokens go to just a few experts, how would you balance the load?
+7. Count the number of islands in a grid of land and water cells.

@@ -1,0 +1,34 @@
+company:
+  en: Xiaomi
+  zh: 小米
+slug: xiaomi
+region: cn
+sector:
+  en: Consumer Electronics & EV
+  zh: 消费电子与智能汽车
+sessions:
+  - id: xiaomi-ml-01
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: LLM training interview
+      zh: 大模型训练面试
+    rounds:
+      - name:
+          en: Round 1 · RL & Coding
+          zh: 一面 · 强化学习与编程
+        questions:
+          en:
+            - When optimizing a voice assistant with PPO, why use an advantage estimate instead of the raw reward?
+            - Compare DPO with PPO for aligning a voice assistant, and explain DPO's optimization objective.
+            - How does GRPO estimate advantages for a group of responses, and what is the benefit of that approach?
+            - Compare DeepSeek-R1 with R1-Zero in their training methods and capabilities.
+            - Search for a target in a rotated sorted array.
+            - Merge two sorted arrays in place.
+          zh:
+            - 用 PPO 优化语音助手时，为什么要用优势估计值而非原始奖励？
+            - 结合语音助手对齐任务，比较 DPO 和 PPO，并说明 DPO 的优化目标。
+            - GRPO 如何基于一组回答估计优势？这种做法有什么好处？
+            - 比较 DeepSeek-R1 与 R1-Zero 的训练方法和能力特点。
+            - 在旋转后的有序数组中搜索目标值。
+            - 原地合并两个有序数组。

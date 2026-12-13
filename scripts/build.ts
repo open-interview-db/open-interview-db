@@ -12,7 +12,9 @@ const indexOrder = [
   "openai", "anthropic", "stripe", "meta", "google", "amazon", "microsoft", "apple",
   "uber", "doordash", "databricks", "airbnb", "coinbase", "capital-one",
   "bytedance", "alibaba", "tencent", "meituan", "pinduoduo", "xiaohongshu", "ant-group",
-  "huawei", "kuaishou", "baidu", "byd", "sensetime", "ping-an", "seres",
+  "huawei", "kuaishou", "baidu", "xiaomi", "netease", "mihoyo", "trip-com",
+  "byd", "sensetime", "iflytek", "megvii", "ping-an", "seres", "tal",
+  "sangfor", "tongcheng-travel", "zuoyebang", "zhuanzhuan", "genki-forest",
   "mbb-consulting", "wall-street-ib", "b2b-saas-sales", "hr-and-career",
 ];
 

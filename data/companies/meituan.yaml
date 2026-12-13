@@ -275,3 +275,105 @@ sessions:
             - G1 和 ZGC 在垃圾回收方式及延迟取舍上有什么区别？分别适用于什么场景？
             - 定义 REST 接口、注入依赖和管理应用配置时，常用哪些 Spring Boot 注解？
             - 给定一组服务可用时间区间，合并所有重叠区间。
+  - id: meituan-swe-01
+    role_tag: SWE
+    period: 2026 Q2
+    title:
+      en: Backend Engineering Internship & AI Coding
+      zh: 后端开发实习与 AI 编程
+    rounds:
+      - name:
+          en: Round 1 · Merchant Assistant Backend
+          zh: 一面 · 商家助手后端
+        questions:
+          en:
+            - How would you design the creation flow for a new merchant promotion assistant, from initial setup through activation?
+            - What events should trigger retrieval of relevant history for a restaurant support assistant?
+            - How would you isolate data and conversation state across multiple merchants and sessions?
+            - Where would you store long-term conversation memory, and how would you retrieve it?
+            - How would you handle conversation history that exceeds the model's context window?
+            - How would you use a time-based cursor to page through a large conversation history without missing or duplicating records?
+            - How would you estimate the data volume for a merchant assistant, and decide whether to shard the database?
+            - Explain token bucket rate limiting and how you would apply it to requests from merchant applications.
+            - How do fixed-window, sliding-window, and leaky-bucket rate limiters work, and what tradeoffs do they have?
+            - How would you enforce a rate limit consistently across multiple service instances?
+            - Given the root of a binary tree, return one list per depth, with nodes ordered from left to right.
+          zh:
+            - 商家促销助手从初始化到启用的创建流程该如何设计？
+            - 餐饮商家客服助手在什么情况下应触发相关历史记录检索？
+            - 如何隔离不同商家和会话的数据与状态？
+            - 长期对话记忆应存在哪里，又该如何检索？
+            - 对话历史超出模型上下文窗口时，应该如何处理？
+            - 如何使用基于时间的游标分页读取大量对话记录，并避免漏读或重复？
+            - 如何估算商家助手的数据规模，并判断是否需要分库分表？
+            - 请解释令牌桶限流，并说明如何用于商家应用的请求控制。
+            - 固定窗口、滑动窗口和漏桶限流分别如何工作？各有什么取舍？
+            - 如何在多个服务实例之间实现一致的限流？
+            - 给定二叉树的根节点，按深度分组返回节点值，每组从左到右排列。
+      - name:
+          en: Round 2 · AI Coding for Merchant Performance Summaries
+          zh: 二面 · AI 编程与商家经营摘要
+        questions:
+          en:
+            - Design a service that uses AI to summarize a merchant's daily orders. Walk through your main design choices.
+            - How would you test the digest generation code, including its handling of missing or inconsistent order data?
+            - What could make digest generation slow, and how would you identify and reduce the bottleneck?
+            - How would you manage the model context budget when generating a digest from a long history of merchant activity?
+            - How would you preserve merchant and session isolation when the digest service handles concurrent requests?
+            - What changes would you make to improve the digest service's reliability and performance?
+          zh:
+            - 设计一个用 AI 生成商家每日订单摘要的服务，讲讲主要的设计取舍。
+            - 如何测试摘要生成代码，包括订单数据缺失或不一致时的处理？
+            - 哪些因素可能拖慢摘要生成？怎么定位并解决性能瓶颈？
+            - 基于较长的商家经营记录生成摘要时，如何管理模型上下文预算？
+            - 摘要服务并发处理请求时，如何保证商家与会话之间相互隔离？
+            - 你会做哪些改动来提升摘要服务的可靠性和性能？
+  - id: meituan-swe-02
+    role_tag: SWE
+    period: 2026 Q2
+    title:
+      en: AI backend intern interview
+      zh: AI 后端实习面试
+    rounds:
+      - name:
+          en: Round 1 · Backend & AI Fundamentals
+          zh: 一面 · 后端与 AI 基础
+        questions:
+          en:
+            - Describe the most technically challenging or strongest part of a project you worked on.
+            - For a meal delivery service, what data would you cache in Redis, and what makes it hot data?
+            - How would you keep a restaurant availability cache consistent with its database?
+            - Compare Go and Java in areas such as concurrency, memory management, and type systems.
+            - What are MySQL's transaction isolation levels, and how do their guarantees differ?
+            - Does repeatable read completely prevent phantom reads? Explain the relevant MySQL behavior.
+            - What roles do InnoDB's undo log and redo log play?
+            - What happens between entering a restaurant search URL in a browser and seeing the results page?
+            - What is the TCP receive window field used for?
+            - What are MCP and function calling, and how do they differ?
+            - Compare function calling alone with using MCP to connect a meal planning assistant to restaurant inventory tools.
+            - How would a chatbot place a grocery delivery order using function calling alone?
+            - Design an agent that helps users order groceries for delivery.
+            - How would you reduce hallucinations in a RAG system answering questions about restaurant menus?
+          zh:
+            - 介绍一个你参与过的项目中技术难度最高或最能体现技术能力的部分。
+            - 在外卖服务中，哪些数据适合用 Redis 缓存？什么样的数据算热点数据？
+            - 如何保证餐厅营业状态缓存与数据库之间的一致性？
+            - 从并发、内存管理和类型系统等方面比较 Go 与 Java。
+            - MySQL 有哪些事务隔离级别？它们的保证有什么区别？
+            - 可重复读能彻底避免幻读吗？结合 MySQL 的实现说明。
+            - InnoDB 的 undo log 和 redo log 分别起什么作用？
+            - 在浏览器输入餐厅搜索网址并回车后，到看到结果页之间发生了什么？
+            - TCP 首部中的接收窗口字段有什么作用？
+            - 什么是 MCP 和函数调用？两者有什么区别？
+            - 以餐饮助手接入餐厅库存工具为例，比较单独使用函数调用和通过 MCP 接入的方式。
+            - 如果聊天机器人只使用函数调用，怎样帮用户下单购买生鲜并配送？
+            - 设计一个帮助用户下单购买生鲜并配送的 Agent。
+            - 如何减少 RAG 系统回答餐厅菜单问题时产生的幻觉？
+      - name:
+          en: Round 2 · Algorithmic Coding
+          zh: 二面 · 算法编程
+        questions:
+          en:
+            - Given a sorted array and a target, find the target's first and last positions in O(log n) time.
+          zh:
+            - 给定一个有序数组和目标值，请以 O(log n) 时间找到目标值第一次和最后一次出现的位置。

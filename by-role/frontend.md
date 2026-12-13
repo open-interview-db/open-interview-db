@@ -13,6 +13,7 @@
 - [Instacart · Frontend interview focused on data transformation](../companies/instacart.md#instacart-frontend-01) · `2025 Q4`
 - [OpenAI · Product Engineer (Frontend) · Phone Screen + Onsite](../companies/openai.md#openai-frontend-product-01) · `2025 Q3`
 - [Stripe · Frontend phone screen: regional payment reference validation](../companies/stripe.md#stripe-frontend-01) · `2025 Q3`
+- [TAL Education Group · Frontend development interview](../companies/tal.md#tal-frontend-01) · `2025-2026`
 - [Uber · Frontend role and React animation focus](../companies/uber.md#uber-frontend-01) · `2025 Q3`
 
 ## 中文
@@ -24,4 +25,5 @@
 - [Instacart · 前端面试：数据转换](../companies/zh/instacart.md#instacart-frontend-01) · `2025 Q4`
 - [OpenAI · 产品研发工程师（前端）· 电话面 + 现场面](../companies/zh/openai.md#openai-frontend-product-01) · `2025 Q3`
 - [Stripe · 前端电话面试：地区支付参考号校验](../companies/zh/stripe.md#stripe-frontend-01) · `2025 Q3`
+- [好未来 · 前端开发面试](../companies/zh/tal.md#tal-frontend-01) · `2025-2026`
 - [Uber · 前端岗位与 React 动画](../companies/zh/uber.md#uber-frontend-01) · `2025 Q3`

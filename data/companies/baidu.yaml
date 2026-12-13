@@ -210,3 +210,90 @@ sessions:
           zh:
             - 企业 Agent 能创造哪些商业价值？你会如何评估其商业可行性？
             - 你如何评估百度的人工智能战略，以及智能云平台在其中的定位？
+  - id: baidu-ml-06
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: Large language model engineering interview
+      zh: 大模型工程面试
+    rounds:
+      - name:
+          en: Round 1 · Model Training & Architecture
+          zh: 一面 · 模型训练与架构
+        questions:
+          en:
+            - Describe how you would use reinforcement learning and fine-tuning to improve a Chinese knowledge assistant.
+            - Compare a reasoning-tuned model with an instruction-tuned model for multi-step Chinese search tasks. What are the key differences?
+            - What is the main strength of reasoning-tuned models, and how would you explain the mechanism behind it?
+            - Explain RLHF and compare GRPO, DPO, and PPO in their training objectives and tradeoffs.
+            - Implement multi-head latent attention (MLA). In a separate coding exercise, find the longest common subsequence of two strings.
+          zh:
+            - 如果要提升中文知识助手的效果，你会如何结合强化学习和微调？
+            - 面向中文多步搜索任务，推理模型和指令微调模型有哪些关键区别？
+            - 推理模型的主要优势是什么？你会如何解释其背后的机制？
+            - 介绍 RLHF，并比较 GRPO、DPO 和 PPO 的训练目标与取舍。
+            - 手写多头潜在注意力（MLA）。第二道编程题，求两个字符串的最长公共子序列。
+  - id: baidu-ml-07
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: Large language model engineering and fine-tuning
+      zh: 大模型工程与微调
+    rounds:
+      - name:
+          en: Round 1 · LLM Fine-Tuning & Distributed Training
+          zh: 一面 · 大模型微调与分布式训练
+        questions:
+          en:
+            - For a customer support assistant, how does in-context learning differ from supervised fine-tuning?
+            - How would you write a prompt for a travel planning assistant that must follow structured output requirements?
+            - How would you clean training data for a local services search assistant?
+            - How would you choose the data mixture for fine-tuning a customer support model?
+            - For a local services search model, how would you decide between full fine-tuning and parameter-efficient fine-tuning?
+            - Walk through the key design choices in LoRA using a product review classifier as an example.
+            - In LoRA fine-tuning for a product review classifier, what do rank and alpha control?
+            - How would you reduce the rank of a LoRA adapter for document summarization and measure any loss in quality?
+            - How would you distribute training for a document summarization model across multiple GPUs?
+            - How would you estimate the GPU count needed to finish training that model in a week?
+            - Explain three-dimensional parallelism for training a product catalog model.
+            - How does data parallelism differ from distributed data parallelism when training a product catalog model?
+            - A grid marks cells with service as 1 and the rest as 0. Count the service regions, connecting cells only along shared edges.
+          zh:
+            - 面向客服助手，上下文学习与监督微调有什么区别？
+            - 为旅行规划助手编写提示词时，如何满足结构化输出要求？
+            - 如何清洗本地生活搜索助手的训练数据？
+            - 为客服模型微调时，如何确定不同来源数据的配比？
+            - 针对本地生活搜索模型，如何选择全量微调或参数高效微调？
+            - 以商品评价分类为例，讲讲 LoRA 的原理和关键设计。
+            - 为商品评价分类模型进行 LoRA 微调时，rank 和 alpha 分别控制什么？
+            - 文档摘要模型做 LoRA 微调后，如何降低适配器的秩并评估效果损失？
+            - 如果用多张 GPU 训练文档摘要模型，你会怎么设计分布式训练方案？
+            - 要在一周内训完这个模型，你会怎么估算所需的 GPU 数量？
+            - 讲解商品目录模型训练中的三维并行。
+            - 训练商品目录模型时，数据并行和分布式数据并行有什么区别？
+            - 网格中 1 表示有服务，0 表示无服务。只有共边的格子相连，求服务区的数量。
+  - id: baidu-ml-08
+    role_tag: AI/ML
+    period: 2025-2026
+    title:
+      en: Large language model alignment and attention
+      zh: 大模型对齐与注意力机制
+    rounds:
+      - name:
+          en: Round 1 · LLM Alignment & Attention
+          zh: 一面 · 大模型对齐与注意力机制
+        questions:
+          en:
+            - For a search query understanding project, how would you choose and balance training data sources to improve coverage without degrading quality?
+            - What are the limitations of DPO for aligning a conversational search model, and how could you address them?
+            - How does PPO work for aligning a conversational search model, and what models does it use?
+            - Why does DPO use a reference model, and what role does it play in the objective?
+            - How do SFT and DPO differ for adapting a search assistant, and why use DPO after supervised fine-tuning?
+            - Implement multi-head attention, including the query, key, and value projections, attention computation, and head concatenation.
+          zh:
+            - 为搜索意图理解任务选择并配比训练数据时，如何兼顾数据覆盖度与质量，避免模型效果退化？
+            - 用 DPO 对齐对话式搜索模型有哪些局限？可以如何改进？
+            - 如何用 PPO 对齐对话式搜索模型？其中涉及哪些模型？
+            - DPO 为什么需要参考模型？它在优化目标中起什么作用？
+            - 面向搜索助手适配模型时，SFT 和 DPO 有什么区别？为什么通常在监督微调后再做 DPO？
+            - 手写多头注意力，包含 Q、K、V 投影、注意力计算和多头拼接。

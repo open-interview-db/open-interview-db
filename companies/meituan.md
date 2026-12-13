@@ -133,3 +133,53 @@
 3. How do G1 and ZGC differ in their collection approach and latency tradeoffs, and when would you choose each?
 4. Which Spring Boot annotations would you use to define a REST endpoint, inject dependencies, and manage application configuration?
 5. Given a set of time intervals for service availability, merge all overlapping intervals.
+
+---
+
+## <a name="meituan-swe-01"></a>Backend Engineering Internship & AI Coding
+`2026 Q2` · `SWE`
+
+**Round 1 · Merchant Assistant Backend**
+1. How would you design the creation flow for a new merchant promotion assistant, from initial setup through activation?
+2. What events should trigger retrieval of relevant history for a restaurant support assistant?
+3. How would you isolate data and conversation state across multiple merchants and sessions?
+4. Where would you store long-term conversation memory, and how would you retrieve it?
+5. How would you handle conversation history that exceeds the model's context window?
+6. How would you use a time-based cursor to page through a large conversation history without missing or duplicating records?
+7. How would you estimate the data volume for a merchant assistant, and decide whether to shard the database?
+8. Explain token bucket rate limiting and how you would apply it to requests from merchant applications.
+9. How do fixed-window, sliding-window, and leaky-bucket rate limiters work, and what tradeoffs do they have?
+10. How would you enforce a rate limit consistently across multiple service instances?
+11. Given the root of a binary tree, return one list per depth, with nodes ordered from left to right.
+
+**Round 2 · AI Coding for Merchant Performance Summaries**
+1. Design a service that uses AI to summarize a merchant's daily orders. Walk through your main design choices.
+2. How would you test the digest generation code, including its handling of missing or inconsistent order data?
+3. What could make digest generation slow, and how would you identify and reduce the bottleneck?
+4. How would you manage the model context budget when generating a digest from a long history of merchant activity?
+5. How would you preserve merchant and session isolation when the digest service handles concurrent requests?
+6. What changes would you make to improve the digest service's reliability and performance?
+
+---
+
+## <a name="meituan-swe-02"></a>AI backend intern interview
+`2026 Q2` · `SWE`
+
+**Round 1 · Backend & AI Fundamentals**
+1. Describe the most technically challenging or strongest part of a project you worked on.
+2. For a meal delivery service, what data would you cache in Redis, and what makes it hot data?
+3. How would you keep a restaurant availability cache consistent with its database?
+4. Compare Go and Java in areas such as concurrency, memory management, and type systems.
+5. What are MySQL's transaction isolation levels, and how do their guarantees differ?
+6. Does repeatable read completely prevent phantom reads? Explain the relevant MySQL behavior.
+7. What roles do InnoDB's undo log and redo log play?
+8. What happens between entering a restaurant search URL in a browser and seeing the results page?
+9. What is the TCP receive window field used for?
+10. What are MCP and function calling, and how do they differ?
+11. Compare function calling alone with using MCP to connect a meal planning assistant to restaurant inventory tools.
+12. How would a chatbot place a grocery delivery order using function calling alone?
+13. Design an agent that helps users order groceries for delivery.
+14. How would you reduce hallucinations in a RAG system answering questions about restaurant menus?
+
+**Round 2 · Algorithmic Coding**
+1. Given a sorted array and a target, find the target's first and last positions in O(log n) time.

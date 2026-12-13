@@ -125,3 +125,362 @@ sessions:
             - 更新履约状态时，如何保证 Redis、Caffeine 和数据库之间的数据一致性？
             - 100 台服务器上的热门库存缓存同时过期，流量激增导致数据库过载。你会如何防止缓存击穿并保护数据库？
             - 讲讲实习中遇到的一项棘手任务，你是怎么处理的？
+  - id: alibaba-swe-03
+    role_tag: SWE
+    period: 2026 Q2
+    title:
+      en: "Backend internship: e-commerce services and AI agents"
+      zh: 后端实习：电商服务与 Agent
+    rounds:
+      - name:
+          en: Round 1 · E-commerce Backend & AI-Assisted Coding
+          zh: 一面 · 电商后端与 AI 辅助编程
+        questions:
+          en:
+            - For a flash-sale inventory service, where are the main sources of complexity?
+            - If an internship task is mostly CRUD for a merchant catalog, what should you improve beyond basic endpoint implementation?
+            - How would you diagnose and reduce latency in a product-search service, and how would you verify the gains?
+            - What is the basic structure of a SQL SELECT query? Show how you would query a shipment table.
+            - How would you join a merchant table with its store table using an inner join?
+            - In a query for delayed deliveries, how do ON and WHERE differ when filtering rows in a LEFT JOIN?
+            - How would you determine whether a query for order history is slow and whether it uses an index?
+            - What roles do the binlog and redo log play when updating an order database?
+            - When would you use a message broker to process asynchronous seller notifications?
+            - How would you handle a Kafka backlog in a stream processing service?
+            - Why can only one consumer in a consumer group read a given Kafka partition at a time?
+            - How would you preserve Redis performance and consistency for a high-concurrency promotion inventory service?
+            - How does Redisson implement distributed locks, and when would you use one to coordinate inventory updates?
+            - Which AI tools would you use to investigate a production issue in an e-commerce service, and for what tasks?
+            - When using AI to implement a seller onboarding workflow, how would you distinguish a plan-driven coding approach from prompt-led improvisation?
+            - Once an AI coding assistant has a plan for a multi-step order service, what context should you refresh between steps?
+            - How do an LLM and an agent differ, and how do MCP and function calling differ when connecting a logistics service?
+            - How would you break down building an online grocery storefront from scratch with AI assistance?
+            - How would you check that an AI-generated feature for seller returns meets its requirements?
+            - Implement an LRU cache with a capacity limit and a separate expiration time for each key.
+          zh:
+            - 设计一个限时购库存服务时，主要的复杂度来自哪些方面？
+            - 如果实习任务主要是商家商品目录的增删改查，除了实现接口，还应关注哪些改进？
+            - 如何定位并降低商品搜索服务的延迟？怎样验证优化效果？
+            - SQL 的 SELECT 查询基本结构是什么？请举例查询物流配送表。
+            - 如何用内连接查询商家表和门店表？
+            - 查询延迟配送记录时，LEFT JOIN 中 ON 和 WHERE 的过滤条件有什么区别？
+            - 如何判断订单历史查询是否慢，以及是否命中了索引？
+            - 更新订单数据时，binlog 和 redo log 分别起什么作用？
+            - 处理商家通知时，哪些场景适合使用消息中间件异步消费？
+            - 流处理服务出现 Kafka 消息积压时，如何排查和处理？
+            - 为什么 Kafka 同一个分区在同一消费组中同一时刻只能由一个消费者消费？
+            - 高并发促销库存服务中，如何兼顾 Redis 性能与数据一致性？
+            - Redisson 如何实现分布式锁？协调库存更新时什么情况下适合使用？
+            - 排查电商服务线上故障时，你会用哪些 AI 工具分别处理什么任务？
+            - 用 AI 实现商家入驻流程时，如何区分先规划再编码和依赖提示词临场生成的做法？
+            - 用 AI 编程助手按计划开发多步骤订单服务时，每完成一步，你会更新哪些上下文？
+            - 连接物流服务时，大模型和 Agent 有什么区别？MCP 与函数调用又有什么不同？
+            - 如果借助 AI 从零搭建生鲜电商页面，你会怎样拆分任务？
+            - 如何验收 AI 生成的商家退货功能，确认它符合需求？
+            - 实现一个有容量上限的 LRU 缓存，支持为每个 key 单独设置过期时间。
+      - name:
+          en: Round 2 · Service Design, Collaboration & Algorithms
+          zh: 二面 · 服务设计、协作与算法
+        questions:
+          en:
+            - Outline the architecture of a grocery delivery service, including its main components and data flow.
+            - During a flash sale, a payment callback arrives after reserved stock has been released. How would you prevent overselling?
+            - Tell me about a latency improvement you made in a project. How did you measure its impact on users?
+            - If two branches change the same seller settlement code, how would you resolve the conflict and verify the merge?
+            - Design an API that increments and returns a view count, supporting one million queries per second on a single machine.
+            - Design an agent that handles customer requests to exchange an online grocery order.
+            - How do you keep up with open-source developments relevant to e-commerce backend systems?
+            - Describe a recurring task you automated with an open-source tool. What changed as a result?
+            - How would you explain an AI agent's role in coordinating a multi-step grocery delivery workflow?
+            - Given a positive integer n, find the fewest perfect squares that sum to n.
+          zh:
+            - 概述生鲜配送服务的架构，包括主要组件和数据流转。
+            - 秒杀时，支付回调在预留库存释放后才到，怎么避免超卖？
+            - 讲一次你在项目中降低延迟的经历。你怎么衡量这次优化对用户的影响？
+            - 两个分支同时修改商家结算代码时，你会如何解决冲突并验证合并结果？
+            - 设计一个计数接口，每次访问加一并返回计数，单机需要支持每秒一百万次查询。
+            - 设计一个处理生鲜订单换货请求的 Agent。
+            - 你如何跟进电商后端相关的开源项目进展？
+            - 举例说说你用开源工具自动化了哪项重复工作，效果如何？
+            - 如何说明 AI Agent 在协调多步骤生鲜配送流程时的作用？
+            - 给定正整数 n，最少需要几个完全平方数相加才能得到 n？
+  - id: alibaba-ml-01
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: AI Agent optimization and design
+      zh: AI Agent 优化与方案设计
+    rounds:
+      - name:
+          en: Round 2 · After-Sales Agent Design
+          zh: 二面 · 售后 Agent 设计
+        questions:
+          en:
+            - For a marketplace after-sales intent classifier, how would you describe the evaluation data and current accuracy? Which data slices would you inspect?
+            - For a merchant refund support workflow, how would you decide whether to use an Agent or a fixed pipeline? How would you align that choice with the teams providing order and refund data?
+            - For a return-status Agent, how would you write prompts to identify user intent and pass requests to the relevant upstream and downstream services?
+            - For a return-status classifier, how would you choose few-shot examples and intent categories? How would user feedback data affect that choice?
+            - How do model algorithms and Agent applications differ when resolving marketplace after-sales requests? What would you consider when redesigning the workflow as an Agent?
+            - Design an Agent that helps merchants handle return and refund requests. How would it interpret the request, choose tools, and coordinate the steps?
+          zh:
+            - 针对电商售后意图分类，如何描述评测数据和当前准确率？你会重点检查哪些数据切片？
+            - 针对商家退款处理流程，如何判断该用 Agent 还是固定流程？如何与提供订单和退款数据的上下游团队对齐方案？
+            - 针对退货进度查询 Agent，如何编写提示词来识别用户意图，并将请求传递给相关上下游服务？
+            - 针对退货进度分类器，如何选择少样本示例和意图类别？用户反馈数据会怎样影响这些选择？
+            - 处理电商售后请求时，算法模型与 Agent 应用有什么区别？如果把现有流程改造成 Agent，你会考虑什么？
+            - 设计一个帮助商家处理退货退款请求的 Agent。它应如何理解请求、选择工具并编排处理步骤？
+  - id: alibaba-ml-02
+    role_tag: AI/ML
+    period: 2026 Q1
+    title:
+      en: Agent systems and large language model engineering
+      zh: Agent 系统与大模型工程
+    rounds:
+      - name:
+          en: Round 1 · Agent Architecture & Model Engineering
+          zh: 一面 · Agent 架构与模型工程
+        questions:
+          en:
+            - When would you use RAG for a marketplace support assistant, and why?
+            - What advantages does vector search offer for retrieving seller policy documents, and what alternatives would you consider?
+            - How does self-attention represent relationships among tokens in a transformer?
+            - What are the main stages of supervised fine-tuning for a product discovery assistant, and which post-training methods can follow it?
+            - What limits would an attention-only architecture face in maintaining context across long conversations with merchants?
+            - How would you build an evaluation plan to measure the retrieval quality and answer usefulness of a policy assistant?
+            - How would you split catalog and policy documents into retrieval chunks, and what tradeoffs guide the choice?
+            - How would you improve an automatic prompt suggestion feature for merchants, and when would prompt compression or embedding-based representations help?
+            - For aligning a shopping assistant, how do PPO and DPO differ, and which would you choose for a given data and compute budget?
+            - How would you implement multi-step planning in an agent that helps merchants resolve inventory issues, using ReAct, plan-and-execute, or a custom scheduler?
+            - A high-traffic agent calls three tools in sequence to resolve delivery exceptions and has excessive latency. How would you reduce end-to-end response time?
+          zh:
+            - 电商客服助手在什么场景下适合用 RAG？为什么？
+            - 向量检索在查找商家规则文档时有什么优势？你会考虑哪些替代方案？
+            - Transformer 中的自注意力如何表示 token 之间的关系？
+            - 面向商品发现助手的监督微调主要分哪些阶段？之后可以采用哪些后训练方法？
+            - 纯注意力架构在长期维护商家对话上下文时会遇到哪些限制？
+            - 如何设计评估方案，衡量规则助手的检索质量和回答实用性？
+            - 如何切分商品目录和规则文档以供检索？切分方案需要权衡哪些因素？
+            - 如何优化面向商家的提示词推荐功能？提示词压缩或基于嵌入的表示适用于哪些场景？
+            - 为购物助手做对齐时，PPO 和 DPO 有什么区别？在给定数据和算力预算下你会如何选择？
+            - 如何为协助商家处理库存问题的 Agent 实现多步规划？你会采用 ReAct、先规划后执行，还是自定义调度器？
+            - 高并发 Agent 需要串行调用三个工具处理配送异常，端到端延迟过高时如何优化？
+  - id: alibaba-swe-04
+    role_tag: SWE
+    period: 2026 Q2
+    title:
+      en: "Backend Internship: Data Stores and Message Queue Throughput"
+      zh: 后端实习：数据存储与消息队列吞吐
+    rounds:
+      - name:
+          en: Round 1 · Caching, Storage & Messaging
+          zh: 一面 · 缓存、存储与消息队列
+        questions:
+          en:
+            - Describe a challenging part of a backend project, such as keeping inventory updates reliable during a flash sale. What made it difficult?
+            - Which Redis data structures would you choose for a flash-sale inventory service, and what workload suits each one?
+            - For a merchant catalog cache, how do Redis expiration policies and memory eviction policies behave, and how would you choose settings?
+            - For a marketplace search cache, explain cache penetration, hot-key expiration, and mass expiration; how would you mitigate each?
+            - For warehouse stock updates cached in Redis and stored in MySQL, how would you keep the two stores consistent? Which approaches would you consider?
+            - For product lookup data, why use a B+ tree index in MySQL rather than a B-tree or hash index?
+            - How would you diagnose and optimize a slow SQL query for matching buyers to local delivery slots?
+            - Explain how a message queue handles publishing, persistence, delivery, and acknowledgement for order-status events.
+            - What benefits would a message queue bring to asynchronous processing of seller onboarding tasks?
+            - If package tracking events arrive faster than consumers can process them, how would you control backlog and restore throughput?
+            - Which rate-limiting approaches would you use to protect a coupon-claim API, and how would you choose among them?
+            - A downstream service has no rate limit, but slow responses cause catalog updates to pile up. How would you increase throughput while preserving delivery guarantees?
+            - A remote queue service has low transfer efficiency across a network. What code-level and architectural changes would improve throughput for cross-region delivery status events?
+            - How have you used AI-assisted coding in backend development, and where does it fit in your implementation and review workflow?
+            - How would you make AI-generated code robust for processing seller payout records, and how would you investigate a defect it introduces?
+            - Build a binary tree from triples specifying a parent, a child and whether it is the left or right child.
+          zh:
+            - 说说你做过的后端项目里最棘手的一部分，例如大促期间保障库存更新可靠。难点在哪里？
+            - 为限时抢购的库存服务选 Redis 数据结构时，各种结构分别适合什么访问模式？
+            - 商家商品目录使用 Redis 缓存时，过期策略和内存淘汰策略分别如何工作？配置时要考虑什么？
+            - 针对平台搜索结果缓存，什么是缓存穿透、热点数据过期引发的击穿和集中失效导致的雪崩？分别怎么缓解？
+            - 仓库库存同时写入 Redis 和 MySQL 时，怎样保证两边数据一致？你会考虑哪些方案？
+            - 商品查询场景下，MySQL 为什么常用 B+ 树索引，而不是 B 树或哈希索引？
+            - 为买家匹配本地配送时段的 SQL 跑得很慢，你怎么排查和优化？
+            - 结合订单状态事件，说明消息队列的发布、持久化、投递和确认流程。
+            - 卖家入驻任务采用异步处理时，消息队列能带来哪些收益？
+            - 包裹物流事件的到达速度超过消费者处理能力时，如何控制积压并恢复处理能力？
+            - 为优惠券领取接口做限流时，有哪些常见方案？你会依据什么选择？
+            - 下游服务没有限流，但响应慢导致商品更新消息积压。如何在保证消息可靠投递的前提下提高吞吐量？
+            - 远端消息队列跨网络传输效率偏低。针对跨区域配送状态事件，代码和架构层面分别可以怎样优化？
+            - 你在后端开发中如何使用 AI 辅助编程？它通常处于实现和代码审查流程的哪个环节？
+            - 如何保障 AI 生成的卖家结算记录处理代码足够健壮？引入缺陷后会怎样定位？
+            - 给定若干三元组，每组包含父节点、子节点和左右标记，请还原二叉树。
+  - id: alibaba-ml-03
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: "AI Agent Engineer: Marketplace Operations Agent Design"
+      zh: AI Agent 工程师：电商运营 Agent 设计
+    rounds:
+      - name:
+          en: Round 1 · Agent Architecture & Evaluation
+          zh: 一面 · Agent 架构与评测
+        questions:
+          en:
+            - What can a merchant operations assistant gain from persistent memory beyond multi-agent coordination? How would you design that memory?
+            - How would you turn a merchant's goal of reducing stockouts into tasks the assistant can execute and measure?
+            - Which vector representation would you use to retrieve merchant operation memories, and why is it suitable?
+            - How would you split the assistant's memory into layers, and when would an extra layer be worth the cost?
+            - How would the memory needs of a merchant support assistant differ from those of a coding agent?
+            - How would you use traces to tell whether a failure came from an agent handoff or a memory lookup? Which metrics would you track daily?
+            - How would you design a platform for merchants to share and reuse agent skills?
+            - How would you manage access controls and credentials when connecting an agent to enterprise collaboration tools?
+            - How would you add inventory management to an agent that currently handles only product listings?
+            - Which parts of the assistant could merchants in different industries share, and which would need customization?
+            - When would you use an agent framework, a direct model API call or a coding agent for an operations task?
+            - How would you compare models for a merchant operations agent, including their strengths and limitations?
+            - How would you source and integrate APIs for a merchant operations assistant?
+            - How do you expect agent harnesses to evolve for workflows that coordinate catalog, inventory, and fulfillment tasks?
+            - After an assistant changes the wrong listing, what checks would you add before it can publish another edit?
+          zh:
+            - 除了多 Agent 协作，持久化记忆还能给商家运营助手带来什么价值？你会怎么设计？
+            - 商家希望减少缺货，你会怎么把这个目标拆成助手能执行、能衡量效果的任务？
+            - 检索商家运营记忆时会选用哪种向量表示？为什么适合这个场景？
+            - 商家运营助手的记忆怎么分层？什么情况下值得多加一层？
+            - 商家客服助手和编程 Agent 对记忆的需求有什么不同？
+            - 如何通过调用链判断失败出在 Agent 之间的任务交接还是记忆检索？你会每天跟踪哪些指标？
+            - 如何设计一个让商家共享和复用 Agent Skill 的平台？
+            - 接入企业协作工具时，如何管理 Agent 的访问权限和凭证？
+            - 一个目前只支持商品上架的 Agent，要增加库存管理能力，你会如何扩展？
+            - 不同行业的商家可以共用助手的哪些功能？哪些需要定制？
+            - 处理运营任务时，什么情况下用 Agent 框架、直接调用模型 API 或使用编程 Agent？
+            - 如何比较适用于商家运营 Agent 的不同模型，包括各自的优势和局限？
+            - 如何为商家运营助手获取并接入所需的 API？
+            - 对于需要协同处理商品目录、库存和履约任务的工作流，你认为 Agent 运行框架会如何演进？
+            - 助手误改了商品信息，你会在后续修改生效前增加哪些校验？
+  - id: alibaba-ml-04
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: AI Modeling and LLM Training
+      zh: 大模型训练与算法
+    rounds:
+      - name:
+          en: Round 1 · Modeling & Coding
+          zh: 一面 · 建模与编程
+        questions:
+          en:
+            - Implement a masked loss function that excludes padded positions from the reduction. How would you handle the mask shape and normalization?
+            - Implement RoPE for a Transformer. How do you pair dimensions and compute the rotation angle at each position?
+            - Compare GRPO, DPO, and PPO in their training objectives and use of reward models. What role can cold-start data play in stabilizing early reasoning training?
+            - Describe a difficult problem encountered during an internship and how you resolved it.
+          zh:
+            - 手写一个带掩码的损失函数，计算时排除填充位置。你会如何处理掩码形状和损失归一化？
+            - 手写 Transformer 的 RoPE。如何对维度两两配对，并计算每个位置的旋转角度？
+            - 比较 GRPO、DPO 和 PPO 的训练目标及奖励模型用法。冷启动数据如何帮助推理训练稳定起步？
+            - 讲一次实习中遇到的棘手问题，以及你是如何解决的。
+  - id: alibaba-ml-05
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: AI Application Engineering
+      zh: AI 应用工程
+    rounds:
+      - name:
+          en: Round 1 · Knowledge Retrieval & Agent Design
+          zh: 一面 · 知识检索与 Agent 设计
+        questions:
+          en:
+            - How would you build and update a retrieval index for an AI assistant that answers questions about cross-border shipping policies?
+            - How would you expose an inventory lookup tool as an MCP server?
+            - In a LangGraph workflow for resolving order exceptions, what type should the shared state have, and how does it flow between nodes?
+            - What are the differences between SSE and WebSocket, and when would you use each to stream an AI-generated product support response?
+            - Which embedding models would you consider for retrieving multilingual product catalog information?
+            - What should a prompt include to help an AI assistant explain marketplace return policies accurately and consistently?
+            - How would you rerank retrieved seller onboarding documents, and what reranking methods could you use?
+            - How would you combine results from lexical and vector retrieval for a multilingual product search assistant?
+            - What document chunking strategies could you use for seller policy manuals, and which would you choose for retrieval?
+            - How would you design retries for cooperating agents that verify a cross-border order's customs documentation?
+          zh:
+            - 如何为回答跨境物流政策问题的 AI 助手构建并更新检索索引？
+            - 如何把库存查询工具封装成 MCP Server？
+            - 在处理订单异常的 LangGraph 工作流中，共享状态应采用什么类型，状态如何在节点间流转？
+            - SSE 和 WebSocket 有什么区别？为 AI 助手流式生成商品售后答复时，分别适用于什么场景？
+            - 为多语言商品目录检索选择向量化模型时，你会考虑哪些模型？
+            - 要让 AI 助手准确、一致地解释平台退货政策，Prompt 应包含哪些内容？
+            - 如何对检索到的商家入驻资料进行重排序？可以采用哪些重排方法？
+            - 多语言商品搜索助手如何融合关键词检索和向量检索的结果？
+            - 商家政策手册可以采用哪些文档切分方法？为检索场景选择哪种方式？
+            - 如何为协作核验跨境订单报关材料的多个 Agent 设计重试机制？
+      - name:
+          en: Round 2 · Agent Reliability, Memory & Storage
+          zh: 二面 · Agent 可靠性、记忆与存储
+        questions:
+          en:
+            - How would you implement a fallback in Python when an AI assistant cannot verify a seller's shipping eligibility? Which package would you use?
+            - How would you compress conversation context for an assistant helping merchants troubleshoot listing errors?
+            - What context management approaches besides compression could help an assistant handle long seller support conversations?
+            - How would you design short-term and long-term memory for an assistant that helps merchants manage product listings?
+            - How would you hide memory compression latency while an assistant summarizes a merchant's ongoing listing issue? Would you process it synchronously or asynchronously?
+            - How would you implement an LRU cache using two data structures? Explain how get and put use them.
+            - What is Redis, and what problems can it solve in a marketplace application?
+            - Which Redis data types would you use for seller session state, product view counts, and expiring verification codes?
+            - How would you implement function calling in an assistant that helps merchants update shipping settings?
+            - If you redesigned storage for an application that tracks merchant catalog changes, which database would you choose and why?
+            - Where would you store short-term memory for an assistant handling a merchant's active product support session?
+          zh:
+            - 如果 AI 助手无法确认某商家的发货资格，你会如何用 Python 实现兜底？会选用什么库？
+            - 如何压缩帮助商家排查商品发布错误的助手对话上下文？
+            - 除了压缩，还有哪些上下文管理方式可以帮助助手处理较长的商家客服对话？
+            - 如何为帮助商家管理商品信息的助手设计短期记忆和长期记忆？
+            - 助手在对话中总结商家的商品发布问题时，如何减少记忆压缩带来的等待时间？你会同步还是异步处理？
+            - 如何用两种数据结构实现 LRU 缓存？说明 get 和 put 如何使用这两种结构。
+            - Redis 是什么？它可以解决电商平台应用中的哪些问题？
+            - 存储商家会话状态、商品浏览计数和有过期时间的验证码时，会分别选用哪些 Redis 数据类型？
+            - 如何为帮助商家更新物流设置的助手实现 Function Calling？
+            - 如果重构追踪商家商品目录变更的应用存储，你会选择哪种数据库，为什么？
+            - 处理商家当前商品售后会话的助手，其短期记忆应存在哪里？
+  - id: alibaba-data-01
+    role_tag: Data
+    period: 2026 Q2
+    title:
+      en: Data and algorithm interview on marketplace fulfillment
+      zh: 电商履约数据与算法面试
+    rounds:
+      - name:
+          en: Round 1 · Data Processing & Agent Training
+          zh: 一面 · 数据处理与 Agent 训练
+        questions:
+          en:
+            - How would you process and balance training data for a marketplace delivery agent, and how would you assess data quality?
+            - How would you build a GUI agent for warehouse inventory tasks, train it asynchronously, and determine whether it completed a task successfully?
+            - Explain PPO and GRPO, using warehouse task planning as context.
+            - Which attention variants do you know, and how does linear attention work?
+            - If a reward is available only after a response is complete, how do PPO and GRPO assign advantages to individual tokens?
+          zh:
+            - 电商配送 Agent 的训练数据应如何处理和配比？你会怎样评估数据质量？
+            - 如何为仓库盘点任务构建 GUI Agent 并进行异步训练？怎样判断任务是否成功完成？
+            - 结合仓库任务规划，讲讲 PPO 和 GRPO。
+            - 你了解哪些注意力机制变体？线性注意力是怎么工作的？
+            - 如果整段回答生成完才有奖励，PPO 和 GRPO 分别如何估计每个 token 的优势？
+  - id: alibaba-ml-06
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: "AI/ML Engineer: LLM Training and Retrieval"
+      zh: 算法工程师：大模型训练与检索
+    rounds:
+      - name:
+          en: Round 1 · LLM Training & Application Design
+          zh: 一面 · 大模型训练与应用设计
+        questions:
+          en:
+            - Explain DPO, PPO, and GRPO, and compare how they optimize a language model for a customer service assistant.
+            - For a product description assistant, when would you choose DPO over PPO?
+            - How would you build a chain-of-thought instruction dataset for a shopping guide model?
+            - How would you build RAG for a merchant support assistant, and why retrieve with embeddings before reranking? Would you train a domain-specific embedding model?
+            - Which launch metrics would you track for a product recommendation assistant, and how would you monitor them through rollout?
+            - What makes MoE attractive for LLMs? If most tokens go to just a few experts, how would you balance the load?
+            - Count the number of islands in a grid of land and water cells.
+          zh:
+            - 介绍 DPO、PPO 和 GRPO，并比较它们如何优化面向客服的语言模型。
+            - 训练商品文案助手时，什么情况下会优先选 DPO 而非 PPO？
+            - 如何为购物导购模型构建思维链指令数据集？
+            - 如何为商家支持助手搭建 RAG，为什么先用向量检索再重排？是否会训练领域专用的 embedding 模型？
+            - 推荐助手上线后应关注哪些指标，如何在发布过程中持续监测？
+            - 大模型为什么常用 MoE？如果大多数 token 都被路由到少数几个专家，怎么做负载均衡？
+            - 给定一个由陆地和水组成的网格，统计岛屿数量。

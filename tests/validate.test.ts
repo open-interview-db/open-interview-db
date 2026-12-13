@@ -169,7 +169,9 @@ const unescapeMarkdown = (text: string) => text.replace(/\\([\\|`*~\[\]<>])/g, "
 test("company files use the assigned regions independently of interview language", () => {
   const cn = [
     "bytedance", "alibaba", "tencent", "meituan", "pinduoduo", "xiaohongshu", "ant-group",
-    "huawei", "kuaishou", "baidu", "byd", "sensetime", "ping-an", "seres",
+    "huawei", "kuaishou", "baidu", "xiaomi", "netease", "mihoyo", "trip-com",
+    "byd", "sensetime", "iflytek", "megvii", "ping-an", "seres", "tal",
+    "sangfor", "tongcheng-travel", "zuoyebang", "zhuanzhuan", "genki-forest",
   ];
   const general = ["mbb-consulting", "wall-street-ib", "b2b-saas-sales", "hr-and-career"];
   for (const { slug, region } of loadCorpus().companies) {

@@ -7,6 +7,7 @@
 ## English
 
 - [Airbnb · Data Scientist · SQL Screen + Product Case](../companies/airbnb.md#airbnb-data-pricing-01) · `2026 Q1`
+- [Alibaba · Data and algorithm interview on marketplace fulfillment](../companies/alibaba.md#alibaba-data-01) · `2026 Q2`
 - [Amazon · Business Intelligence / Product Manager · Retail Analytics Loop](../companies/amazon.md#amazon-data-retail-01) · `2025 Q3`
 - [Amazon · Data scientist interview focused on energy forecasting and experimentation](../companies/amazon.md#amazon-data-01) · `2024 Q1`
 - [Amazon · Business intelligence engineer analytics assessment](../companies/amazon.md#amazon-data-02) · `2025 Q1`
@@ -76,6 +77,7 @@
 ## 中文
 
 - [爱彼迎 · 数据科学家 · SQL 初面 + 产品案例面](../companies/zh/airbnb.md#airbnb-data-pricing-01) · `2026 Q1`
+- [阿里巴巴 · 电商履约数据与算法面试](../companies/zh/alibaba.md#alibaba-data-01) · `2026 Q2`
 - [亚马逊 · 商业智能 / 产品经理 · 零售分析面试](../companies/zh/amazon.md#amazon-data-retail-01) · `2025 Q3`
 - [亚马逊 · 聚焦能源预测与实验的数据科学家面试](../companies/zh/amazon.md#amazon-data-01) · `2024 Q1`
 - [亚马逊 · 商业智能工程师数据分析测评](../companies/zh/amazon.md#amazon-data-02) · `2025 Q1`

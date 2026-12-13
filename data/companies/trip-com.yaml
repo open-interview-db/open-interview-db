@@ -1,0 +1,50 @@
+company:
+  en: Trip.com
+  zh: 携程
+slug: trip-com
+region: cn
+sector:
+  en: Online Travel
+  zh: 在线旅游
+sessions:
+  - id: trip-com-ml-01
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: "Agent Engineer: Memory and Architecture"
+      zh: Agent 开发：记忆与架构
+    rounds:
+      - name:
+          en: Round 1 · Travel Agent Engineering
+          zh: 一面 · 旅行 Agent 开发
+        questions:
+          en:
+            - Describe a recent project you worked on. What did it do, and how did you implement its main features?
+            - How would you resolve conflicting memories, such as a traveler's saved preference for early flights and a later request for an evening departure?
+            - How would you update a traveler's memories without rebuilding an index over the entire memory store?
+            - How would you manage short-term trip context separately from long-term traveler preferences?
+            - For a long-term traveler memory service, what inputs and outputs would you define, and how would data flow through storage and retrieval?
+            - How would you compress a traveler's conversation history while preserving details needed for future trip planning?
+            - How would you retrieve memories for complex itineraries? How would you choose and tune retrieval strategies for different trip-planning needs?
+            - How would you reduce KV cache fragmentation when serving long-context itinerary requests?
+            - How would you design a benchmark to evaluate an agent that plans and changes multi-city trips?
+            - Which quantitative metrics would you use to evaluate whether a travel agent remembers useful preferences and trip details?
+            - How would you layer the architecture of a large-scale travel agent system, from request handling through planning and tool execution?
+            - How would you prevent a hotel-booking subagent from receiving irrelevant context from a flight-search subagent?
+            - Which prompt engineering techniques would you use to make a travel agent follow constraints and produce reliable itineraries?
+            - How do Skills and MCP relate, and how would you use each to connect an agent to travel services?
+          zh:
+            - 介绍一个你近期参与的项目。它有哪些主要功能，你是怎么实现的？
+            - 如果旅客长期保存的偏好是乘坐早班机，后来又要求预订晚间航班，你会如何处理记忆冲突？
+            - 如果不对全部记忆重新建索引，你会如何更新旅客的记忆？
+            - 你会如何区分和管理短期行程上下文与长期旅客偏好？
+            - 长期旅客记忆服务应定义哪些输入和输出？数据如何流转、存储和检索？
+            - 如何压缩旅客的对话历史，同时保留未来规划行程所需的信息？
+            - 面对复杂行程，你会如何检索记忆？针对不同的旅行规划需求，如何选择并优化检索策略？
+            - 处理长上下文的行程规划请求时，如何缓解 KV Cache 碎片化？
+            - 如何设计基准测试，评估能够规划和调整多城市行程的 Agent？
+            - 你会用哪些量化指标评估旅行 Agent 是否记住了有用的偏好和行程信息？
+            - 大型旅行 Agent 系统应如何分层设计，涵盖请求处理、规划和工具执行？
+            - 如何避免酒店预订子 Agent 接收到航班搜索子 Agent 的无关上下文？
+            - 你会用哪些提示词工程技巧，让旅行 Agent 遵循约束并稳定生成行程？
+            - Skill 和 MCP 有什么关系？如何分别用它们连接旅行服务？

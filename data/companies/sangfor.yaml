@@ -1,0 +1,46 @@
+company:
+  en: Sangfor Technologies
+  zh: 深信服
+slug: sangfor
+region: cn
+sector:
+  en: Cybersecurity & Cloud Computing
+  zh: 网络安全与云计算
+sessions:
+  - id: sangfor-ml-01
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: "AI Engineer: Enterprise Coding Agent Design"
+      zh: AI 工程师：企业级代码助手设计
+    rounds:
+      - name:
+          en: Round 1 · Enterprise Coding Agent Design
+          zh: 一面 · 企业级代码助手设计
+        questions:
+          en:
+            - For an enterprise code assistant, why use an agent framework instead of calling a model API directly? What tradeoffs guide pairing a specific model with a specific framework?
+            - When adapting an enterprise coding assistant to models developed in China, what changes would you make to the agent runtime and how would you roll them out?
+            - What improvements would an enterprise code assistant need, particularly in its memory system, to support secure, long-running development work?
+            - How would you benchmark changes to the runtime of an enterprise coding assistant?
+            - How would you structure an enterprise coding assistant, and what is the main advantage of that design?
+            - How do you expect people and coding agents to collaborate in the future, and what leads you to that view?
+            - Which developer need would you address first in an enterprise coding assistant, and why?
+            - When two agents reviewing a security configuration keep exchanging messages without resolving the task, how would you control their collaboration?
+            - A model often selects the wrong tools when triaging cloud security alerts. How would you improve its tool selection?
+            - During a long infrastructure migration, how would you prevent context compression from losing important task details?
+            - How could a three-person team use a code assistant to develop a cloud management service together, and prevent conflicting code changes?
+            - How would you turn a security operations team's goals into reusable skills for an assistant?
+          zh:
+            - 企业代码助手为什么要用 Agent 框架，而不是直接调用模型 API？选择模型和框架组合时要权衡哪些因素？
+            - 企业代码助手适配国产模型时，Agent 运行框架需要做哪些调整？如何逐步上线？
+            - 企业代码助手要支持安全、长周期的开发任务，尤其是记忆系统，还需要做哪些改进？
+            - 如何设计基准测试来评估企业代码助手运行框架的改动？
+            - 你会如何设计企业代码助手的整体架构？这个方案最大的优势是什么？
+            - 你认为未来人和代码助手会如何协作？你这样判断的依据是什么？
+            - 设计企业代码助手时，你会优先解决开发者的哪个需求？为什么？
+            - 两个 Agent 一起审查安全配置时，如果一直互相发消息却无法解决任务，你会如何约束协作？
+            - 模型在分流云安全告警时经常选错工具，你会如何提高工具选择的准确率？
+            - 长周期基础设施迁移中，如何避免上下文压缩导致关键任务细节丢失？
+            - 三人团队如何借助代码助手共同开发云管理服务，并减少代码修改冲突？
+            - 如何把安全运营团队的工作目标拆解成助手可复用的 Skill？

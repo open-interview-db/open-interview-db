@@ -96,3 +96,172 @@
 **Round 3 · Technology Trends & Project Review**
 1. What do you see as the long-term direction of AI agents, and which technical or product capabilities will be essential?
 2. If your first project after joining failed to help users coordinate shared tasks in QQ groups, how would you diagnose the causes and decide what to do next?
+
+---
+
+## <a name="tencent-ml-04"></a>Large language model training and coding
+`2025 Q1` · `AI/ML`
+
+**Round 1 · LLM Training & Coding**
+1. Explain RMSNorm and compare it with LayerNorm and BatchNorm.
+2. Why use RoPE, and what advantages does it have over other positional encodings?
+3. For a workplace assistant model, how would you estimate compute needs, choose a parallelism strategy and plan GPU count and training time?
+4. Which hyperparameters would you tune when training a support assistant model, and how would you diagnose training issues?
+5. Compare full-parameter SFT and LoRA in trainable parameter count and tradeoffs. Why choose one for adapting a group chat assistant?
+6. How do you inspect currently running processes on Linux?
+7. How do you terminate a process and run a command in the background on Linux?
+8. Reverse a linked list.
+9. Search for a target in a row-wise and column-wise sorted matrix.
+
+---
+
+## <a name="tencent-ml-05"></a>AI agent development interview
+`2026 Q2` · `AI/ML`
+
+**Round 1 · Agent Architecture & Development Practices**
+1. How would you structure a coding agent, and why would you draw the boundaries between layers there?
+2. How would you design memory for that agent, and why?
+3. How do you isolate sessions and project memories so context from one project cannot interfere with another?
+4. How can the agent connect to external knowledge bases?
+5. How would you introduce AI-assisted development into an existing codebase?
+6. How do you handle changing requirements during specification-driven development?
+7. How do you resolve conflicts when multiple engineers develop the agent together?
+8. How do you prevent new agent features from changing the behavior of existing features?
+9. How do you test the agent?
+10. If a cloud service built with the agent depends on other services, how should teams develop and test those dependencies?
+11. How do users report problems they encounter while using the agent?
+12. Pick a project you worked on. How did it evolve from the first version to its current form?
+13. What was your role on the team, and how did you divide the work?
+14. What workflow would you use to build a customer support agent through iterative AI-assisted coding?
+15. How would you keep a long-running analytics agent aligned with its original goal across several days of work?
+16. How would you design a cloud-hosted version of the agent to support multiple tenants?
+17. How would you design a circuit breaker for an agent that calls external tools?
+
+---
+
+## <a name="tencent-ml-06"></a>AI Agent Engineer: Architecture and Evaluation
+`2026 Q3` · `AI/ML`
+
+**Round 1 · Agent Runtime & Protocols**
+1. How would you architect an AI agent for enterprise customer support, including its core components and their responsibilities?
+2. When an employee asks the support agent to resolve an access issue, how does the request flow through the system from intake to response?
+3. How would you route an employee’s first support request to the right agent or workflow, and what signals would guide that decision?
+4. How would you design the single-agent runtime loop, including planning, tool execution, and stopping conditions?
+5. How would you build and manage tools for a workplace assistant, including tool selection, execution, and error handling?
+6. If one agent’s streamed result is needed before another agent can continue, how would you handle streaming versus non-streaming execution?
+7. Several agents propose conflicting edits to an internal knowledge article. How would you reconcile their suggestions and produce a consistent revision?
+8. How would you manage runtime context and decide whether a capability belongs in a tool, skill, sub-agent, or workflow?
+9. A workplace assistant drafts several support documents, but some contain incorrect details. How would you detect these errors and provide a fallback?
+10. What roles do A2A and MCP play in an agent system? Where do stdio, SSE and HTTP streaming fit in the communication stack?
+
+**Round 2 · Open-Ended Agent Evaluation**
+1. Without a reliable benchmark, how would you tell whether a workplace assistant is improving? Which user actions could serve as proxy rewards?
+
+---
+
+## <a name="tencent-swe-01"></a>Backend engineering interview focused on conversational agents
+`2026 Q2` · `SWE`
+
+**Round 1 · Conversational Music Assistant Backend**
+1. Pick a project you worked on and walk through a request from the frontend to the backend and back.
+2. Which parts of that project did you design and implement yourself?
+3. If you were building a playlist assistant, which development tasks would you use AI coding tools for?
+4. How would you design long-term memory for a music preference assistant?
+5. How would you handle conversation memory when a music assistant's history exceeds the model's context window?
+6. Which vector database would you choose to retrieve a listener's music preferences, and how would you compare alternatives?
+7. How would you improve a music recommendation assistant's reliability and maintainability?
+8. How would you design a prompt to summarize a listener's conversation history while preserving music preferences and constraints?
+9. Which AI framework would you use for a music discovery assistant, how many agents would you create, and which model types would you combine?
+10. How would you identify whether a listener wants recommendations, playlist edits, or music information?
+11. How would you check that generated playlists and music answers meet quality requirements?
+12. How would you build a platform that generates both the frontend and backend for music community features?
+13. How would you deploy a conversational music assistant and manage its configuration across environments?
+14. How would you measure QPS for a music recommendation service, and what load test would you run?
+
+---
+
+## <a name="tencent-ml-07"></a>AI Agent Engineering Interview
+`2026 Q1` · `AI/ML`
+
+**Round 1 · Agent Engineering**
+1. Why choose PostgreSQL for storing an enterprise assistant's conversation and tool data, and which of its features matter most?
+2. How would you design a high concurrency backend for a messaging assistant serving tens of thousands of concurrent users?
+3. What is the difference between an agent skill and an MCP server, and when would you use each?
+4. How would you assess whether a graph-based orchestration framework is still a good fit for a multi-step customer support agent?
+5. How would you improve an agent that handles long-running tasks while preserving progress and responding reliably to interruptions?
+6. How would you design persistent memory for a coding assistant, including what to store, retrieve, and forget?
+7. How would you compare two agent platforms' approaches to managing context, including history selection and token limits?
+8. Given meeting time intervals, find the minimum number of rooms required to hold all meetings.
+9. Given an array of positive integers and a target, return the length of the shortest contiguous subarray whose sum is at least the target.
+
+---
+
+## <a name="tencent-ml-08"></a>LLM Fine-Tuning, Distillation & Decoding
+`2025 Q1` · `AI/ML`
+
+**Round 1 · LLM Engineering**
+1. For fine-tuning a support assistant for a messaging platform, how would you source and select SFT examples?
+2. How would you extend a model's context length with RoPE, and how would you evaluate the extension?
+3. For distilling a game assistant, how would you mitigate catastrophic forgetting? How would you choose data mixtures and tune hyperparameters across mixture ratios?
+4. How does speculative decoding work, and how would you choose a draft model for a chat assistant?
+5. What have you followed about DeepSeek's use of GRPO, and how does GRPO work?
+6. Two singly linked lists are sorted in ascending order. Relink their existing nodes into one ascending list.
+
+---
+
+## <a name="tencent-swe-02"></a>Multimodal Model Backend Engineering
+`2026 Q1` · `SWE`
+
+**Round 1 · Backend Engineering**
+1. How would you protect sensitive data passed through an AI agent workflow, including tool calls and stored conversation context?
+2. How would you compare existing data security controls for an AI agent platform and select controls for sensitive user content?
+3. For a customer support assistant that can cite internal knowledge, how would you reduce unsupported answers while preserving useful responses?
+4. How would you measure whether those safeguards reduce unsupported answers without suppressing correct ones?
+5. How would you optimize an inference runtime for a multimodal model under throughput and memory constraints?
+6. How would you manage context growth in a coding assistant that processes long sessions, balancing relevant history against latency and token limits?
+7. How would you represent and store durable user preferences for a workflow assistant, and retrieve only relevant memories for a request?
+8. How would you use MCP to connect a model assistant to approved internal tools while controlling access and validating tool results?
+9. Reconstruct a binary tree from its preorder and inorder traversals.
+10. In how many ways can you distribute m identical apples among n indistinguishable plates, allowing empty plates?
+11. How would you implement a reader-writer lock using a mutex, allowing concurrent readers while excluding writers?
+
+---
+
+## <a name="tencent-ml-09"></a>Mixed Precision, Alignment & Inference
+`2025 Q1` · `AI/ML`
+
+**Round 1 · Model Training & Inference**
+1. For each contribution in your research, why was it needed, what value did it provide, and where could it be applied in research or practice?
+2. How does PagedAttention work, and how can it improve inference for a conversational assistant serving variable-length requests?
+3. Explain mixed-precision training and how you would use it to train a large language model.
+4. Explain PPO and GRPO. What advantages can GRPO offer when optimizing a language model?
+5. Implement grouped-query attention, then add a KV cache for autoregressive decoding.
+
+---
+
+## <a name="tencent-ml-10"></a>Large language model training and optimization
+`2025 Q1` · `AI/ML`
+
+**Round 1 · LLM Architecture, Training & Coding**
+1. Why are researchers adopting MoE architectures? Compare their advantages and suitable use cases with dense models.
+2. When fine-tuning a 70B-class model for a Chinese content assistant with DeepSpeed, compare ZeRO stages 1, 2, and 3.
+3. Under ZeRO-3, estimate GPU memory use per device for that fine-tuning workload and explain what determines it.
+4. What optimization methods besides DeepSpeed could you use to fine-tune the model? Compare their tradeoffs.
+5. Outline the training and inference pipeline for a content assistant, and explain the roles of SFT and RLHF.
+6. Which LLM alignment methods besides PPO and DPO have you used or studied? How does GRPO modify PPO?
+7. Why might RLHF follow SFT for the assistant? Could SFT alone achieve similar results, and why?
+8. Reverse a linked list.
+9. Find the length of the longest substring without repeating characters.
+
+---
+
+## <a name="tencent-ml-11"></a>LLM Training Memory & Inference Sampling
+`2025 Q1` · `AI/ML`
+
+**Round 2 · Foundation Model Engineering**
+1. How would you estimate training memory for weights, gradients, optimizer states and activations? What information besides parameter count do you need?
+2. How do temperature, top-k, top-p, and repetition penalties affect token sampling during LLM inference?
+3. How would you expand the vocabulary of a Llama-style model to improve Chinese performance, and how would you handle the new token embeddings?
+4. Explain the stages of ZeRO and how they reduce memory use in distributed model training.
+5. Choose a recent paper on efficient multimodal model training, assess its strengths, and explain how its approach could support Tencent's short-video creation tools.
+6. Find the longest palindromic substring in a string.

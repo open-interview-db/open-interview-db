@@ -672,3 +672,268 @@ sessions:
             - 如何为创作者剪辑助手选择 Agent 框架？请分析编排、工具接入和可观测性方面的取舍。
             - A2A 和 MCP 有哪些区别？连接剪辑助手与其他 Agent 和工具时，分别适用于什么场景？
             - 如何使用 AI 编程工具开发字幕审核功能，并验证生成代码的正确性、安全性和可维护性？
+  - id: bytedance-ml-05
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: LLM alignment and training data
+      zh: 大模型对齐与训练数据
+    rounds:
+      - name:
+          en: Round 1 · Model Alignment for a Creator Assistant
+          zh: 一面 · 创作者助手模型对齐
+        questions:
+          en:
+            - For a short-video creator-support assistant, how do SFT and DPO differ, and would you apply DPO before SFT?
+            - If applying DPO to the assistant's first-turn replies, how would you construct the preference dataset?
+            - For multi-turn creator-support conversations, how would you balance single-turn and multi-turn examples in the training distribution?
+            - How would you test whether adding more multi-turn preference pairs improves DPO results on follow-up questions?
+            - How would you detect and address reward hacking in this assistant's preference optimization?
+          zh:
+            - 针对短视频创作者服务助手，SFT 和 DPO 有什么区别？可以先做 DPO 再做 SFT 吗？
+            - 如果要用 DPO 优化助手的首轮回复，你会如何构造偏好数据集？
+            - 针对创作者服务多轮对话，训练数据中单轮和多轮样本应如何分布和配比？
+            - 如何验证增加多轮偏好样本的比例，能否改善 DPO 训练后模型回答追问的效果？
+            - 如何发现并处理这个助手在偏好优化中的奖励投机（reward hacking）？
+  - id: bytedance-ml-06
+    role_tag: AI/ML
+    period: 2026 Q2
+    title:
+      en: Agent Engineering Interview
+      zh: Agent 工程面试
+    rounds:
+      - name:
+          en: Round 1 · Agent Engineering
+          zh: 一面 · Agent 工程
+        questions:
+          en:
+            - How would you keep context coherent when a user shifts between related topics, such as discussing two different short video creators in one session?
+            - How would you reduce perceived wait time when generating a complex video edit that takes several minutes?
+            - How would you inspect an open-source agent framework to determine how its tool selection and planning algorithms are implemented?
+            - How would you prevent agents in a multi-agent workflow from repeatedly handing tasks to one another?
+            - How would you detect a worker agent's hallucinations and prevent the supervisor from acting on them?
+            - Given the prerequisites for each course, determine whether all courses can be completed.
+          zh:
+            - 用户在一次会话中从一位短视频创作者切换到另一位时，怎样保持上下文连贯？
+            - 生成较复杂的视频剪辑需要几分钟时，怎样降低用户感知到的等待时间？
+            - 怎样阅读开源 Agent 框架的源码，判断其工具选择和任务规划算法如何实现？
+            - 多个 Agent 协作时，如何避免它们来回转交同一个任务？
+            - 如何识别执行 Agent 的幻觉，避免主 Agent 据此做出错误决策？
+            - 给定每门课的先修要求，判断能否修完全部课程。
+      - name:
+          en: Round 2 · Agent Architecture
+          zh: 二面 · Agent 架构
+        questions:
+          en:
+            - Describe two architecture decisions in your agent system that you consider most significant, and explain why you made them.
+            - How would you combine conversation memory with RAG, and what would each contribute?
+            - When would you build a custom communication layer between agents instead of using A2A?
+            - How would you compare coordinating agents through shared state with having a supervisor assign tasks?
+          zh:
+            - 介绍你认为 Agent 系统中最关键的两项架构设计，并说明这样决策的原因。
+            - 对话记忆和 RAG 怎么配合？两者各自解决什么问题？
+            - 什么情况下你会自建 Agent 间的通信层，而不直接用 A2A？
+            - 多个 Agent 通过共享状态协作，和由主 Agent 分派任务相比，各有什么优缺点？
+      - name:
+          en: Round 3 · Project Impact & Algorithms
+          zh: 三面 · 项目效果与算法
+        questions:
+          en:
+            - Who uses your project, and what measurable value has it delivered?
+            - Implement a depth-first search with pruning for exploring feasible creator campaign schedules.
+          zh:
+            - 你的项目有哪些用户，带来了哪些可衡量的收益？
+            - 实现带剪枝的深度优先搜索，用于枚举可行的创作者营销活动排期。
+  - id: bytedance-swe-16
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Java Engineer: Core Java, JVM, Concurrency, and Caching"
+      zh: Java 开发：Java 基础、JVM、并发与缓存
+    rounds:
+      - name:
+          en: Round 3 · Java Backend Fundamentals
+          zh: 三面 · Java 后端基础
+        questions:
+          en:
+            - How do String, StringBuilder, and StringBuffer differ, and when would you use each while building a high-volume video metadata pipeline?
+            - How do shallow and deep copies differ, and how would you implement a deep copy for nested objects in a creator profile service?
+            - What roles do the JVM method area, heap, native method stack, and program counter register serve?
+            - How does JVM memory management work, including object allocation and reclamation?
+            - How do HashSet and HashMap differ, and how are hash collisions handled when storing content identifiers?
+            - How did ConcurrentHashMap implementations differ between JDK 7 and JDK 8, and what implementation details would you inspect in a code review?
+            - How can processes and threads communicate in a media processing service?
+            - How do processes and threads differ in resource ownership, isolation, and scheduling?
+            - How do physical and virtual memory differ for a video transcoding service?
+            - What virtual address space can a process use on a 32-bit CPU architecture?
+            - What are Redis cache penetration, breakdown, and avalanche, and how would you mitigate them in a short-video feed service?
+            - What persistence mechanisms does Redis provide, and how would you choose one for a live-stream session cache?
+            - How would you design the architecture for a service that generates personalized creator recommendations, address major engineering challenges, and evaluate its outcome?
+            - How would you reverse a linked list used to maintain a creator's upload order?
+            - How would you subtract two extremely large integers represented as strings, including when the subtrahend is larger than the minuend?
+          zh:
+            - 在高并发视频元数据处理服务中，String、StringBuilder 和 StringBuffer 有什么区别？分别适用于什么场景？
+            - 浅拷贝和深拷贝有什么区别？如何为创作者资料服务中的嵌套对象实现深拷贝？
+            - JVM 的方法区、堆、本地方法栈和程序计数器分别有什么作用？
+            - JVM 如何管理内存，包括对象分配和回收？
+            - 在存储内容标识时，HashSet 和 HashMap 有什么区别？哈希冲突如何处理？
+            - JDK 7 和 JDK 8 中的 ConcurrentHashMap 实现有什么区别？代码评审时会关注哪些实现细节？
+            - 媒体处理服务中的进程和线程可以通过哪些方式通信？
+            - 进程和线程在资源归属、隔离和调度方面有什么区别？
+            - 视频转码服务中的物理内存和虚拟内存有什么区别？
+            - 在 32 位 CPU 架构下，一个进程可使用的虚拟地址空间有多大？
+            - 短视频信息流服务中，Redis 缓存穿透、击穿和雪崩分别是什么？如何缓解？
+            - Redis 有哪些持久化机制？如何为直播间会话缓存选择合适的机制？
+            - 如何设计一个生成个性化创作者推荐内容的服务架构？如何解决主要工程挑战并评估结果？
+            - 如何反转用于记录创作者上传顺序的链表？
+            - 如何用字符串表示并计算两个超大整数的差？需要处理减数大于被减数的情况。
+  - id: bytedance-ml-07
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: LLM training and inference
+      zh: 大模型训练与推理
+    rounds:
+      - name:
+          en: Round 2 · LLM Training & Inference
+          zh: 二面 · 大模型训练与推理
+        questions:
+          en:
+            - For contrastive learning on a creator recommendation task, how would you adjust the loss when hard negatives are difficult to distinguish from positive samples?
+            - How does FlashAttention differ from standard attention, and how are the required matrix operations implemented?
+            - In 3D parallel training, where does data parallelism fit, and when can gradient synchronization become a bottleneck?
+            - How much memory does a 14B parameter model need for FP16 inference and training, and how much memory does INT8 quantization save?
+            - What does Tensor.contiguous() do in PyTorch, and when is it necessary during inference?
+            - Read a 3x3 tic-tac-toe board from a text file and determine whether the current player has won.
+            - How does cross-entropy loss work for classifying short-video topics?
+            - How does stochastic gradient descent fit a linear regression model for estimating video engagement?
+          zh:
+            - 在创作者推荐任务中使用对比学习时，如果难负样本难以与正样本区分，该如何调整损失函数？
+            - FlashAttention 与常规注意力机制有什么区别，所需的矩阵运算如何实现？
+            - 3D 并行训练中，数据并行起什么作用？梯度同步在什么情况下会成为瓶颈？
+            - 14B 参数模型用 FP16 推理和训练分别需要多少显存？采用 INT8 量化后能节省多少显存？
+            - PyTorch 的 Tensor.contiguous() 有什么作用？推理时哪些情况下需要调用它？
+            - 从文本文件读取一个 3×3 井字棋棋盘，判断当前玩家是否获胜。
+            - 用交叉熵损失对短视频内容分类时，损失是如何计算的？
+            - 如何用随机梯度下降拟合线性回归模型，估算视频互动量？
+  - id: bytedance-ml-08
+    role_tag: AI/ML
+    period: 2026 Q1
+    title:
+      en: AI agent engineering and infrastructure
+      zh: AI Agent 工程与基础架构
+    rounds:
+      - name:
+          en: Round 1 · Agent Platform Engineering
+          zh: 一面 · Agent 平台工程
+        questions:
+          en:
+            - How would you build prompt templates for an agent that helps video creators diagnose publishing issues?
+            - When would you use one agent versus multiple agents for creator support, and how would you divide their tasks?
+            - How would you measure branch coverage in generated tests, and how would you implement code instrumentation to collect it?
+            - How would you analyze and validate code before generating tests for a video-processing SDK, and what would you change to improve validity and coverage?
+            - Which patterns in a media upload service make test generation unreliable? How would you handle code that AST and LSP analysis cannot resolve?
+            - How would you implement mocks for tests of a creator analytics service?
+            - How would you rewrite ambiguous queries for a short-video sound library, and how would you implement a flow to ask users for missing details?
+            - How would you recognize user intent in parallel for a video-editing assistant, and what latency or consistency tradeoffs motivate that design?
+            - How would you design retrieval for a knowledge assistant that answers questions about creator publishing policies?
+            - How would you structure context and a task list for an agent that troubleshoots livestream setup, and why might that help it stay focused?
+            - How would you implement reusable skills for an agent that supports video editors?
+            - What data would you send to an LLM to classify short-video comments, and how does the model process that input?
+            - How does self-attention compute Q, K, and V for a sequence of video captions, and do repeated occurrences of the same token always have identical vectors?
+            - How do Python threads, the GIL, and thread locks work in a service that processes creator-upload events? How do Lock and RLock differ?
+            - How is a semaphore implemented, and how could it limit concurrent thumbnail-generation jobs?
+            - What are the stages of compiling and linking a C++ program used in a video-rendering service?
+            - In a video frame, 1 marks a foreground pixel and 0 marks the background. Find the largest foreground area using four-way connectivity.
+          zh:
+            - 如果要做一个帮助创作者排查视频发布问题的 Agent，你会怎么构建提示词模板？
+            - 创作者支持场景下，什么情况下用单 Agent，什么情况下用多 Agent？子 Agent 的任务怎么划分？
+            - 怎么统计生成测试的分支覆盖率？如何通过代码插桩采集覆盖率？
+            - 为视频处理 SDK 生成测试前，怎么分析并校验代码？如果要提升有效性和覆盖率，你会怎么改进？
+            - 媒体上传服务中的哪些代码模式容易让自动生成的测试出错？AST 和 LSP 无法解析的代码怎么处理？
+            - 如何为创作者数据分析服务的测试实现 mock？
+            - 如何改写短视频音效库中的模糊搜索词？需要用户补充信息时，怎么设计交互和技术实现？
+            - 视频编辑助手如何并行识别用户意图？延迟和结果一致性之间有哪些取舍？
+            - 如何设计知识检索，让助手能回答创作者发布规范相关的问题？
+            - 为排查直播配置问题的 Agent 设计上下文和任务清单时，怎么让模型保持聚焦？
+            - 如何为视频编辑助手实现可复用的 Agent 技能？
+            - 如果要对短视频评论分类，你会向大模型输入什么数据？模型会如何处理这些输入？
+            - 针对一组视频字幕，自注意力如何计算 Q、K、V？同一个词多次出现时，向量一定相同吗？
+            - 在处理创作者上传事件的服务中，Python 多线程、GIL 和线程锁分别起什么作用？Lock 和 RLock 有什么区别？
+            - 信号量如何实现？如何用它限制同时生成的缩略图任务数量？
+            - 视频渲染服务中的 C++ 程序经过哪些编译和链接阶段？
+            - 视频帧中 1 表示前景像素，0 表示背景。按上下左右四个方向判断连通性，求最大前景连通区域的面积。
+  - id: bytedance-swe-17
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Backend Engineer, Agent Systems and Distributed Services
+      zh: 后端开发：Agent 系统与分布式服务
+    rounds:
+      - name:
+          en: Round 1 · Agent Systems & Backend Engineering
+          zh: 一面 · Agent 系统与后端工程
+        questions:
+          en:
+            - For an agent that plans and books travel itineraries, what are its main components and how do they interact?
+            - How would you reduce hallucinations in an agent that summarizes short videos for creators, both in the model pipeline and in production?
+            - How would you prevent context contamination when multiple agents handle asynchronous creator-support tasks?
+            - For a travel-planning agent, what belongs in long-term memory and what belongs in short-term memory?
+            - Which agent design patterns would you use to coordinate itinerary research, booking, and user confirmation?
+            - For concurrent media-processing jobs, how do channels differ from mutexes, and when would you use each?
+            - Why does Redis use a largely single-threaded command execution model, and what tradeoffs does it make?
+            - When a Go scheduler's processor has an empty or nonempty local run queue, how does it schedule goroutines?
+            - Which Redis data structures would you choose for storing creator profiles, video feeds, and expiring task state?
+            - Why is Redis fast, and which design choices contribute most to its performance?
+            - How would you build fuzzy, real-time search suggestions for a catalog of travel experiences as a user types?
+            - How does typeahead search differ technically from submitting a completed query?
+            - Which network protocol would you choose for live search suggestions in a travel app, and when would WebSocket be appropriate?
+            - How would you implement QR-code login for a video-editing app, from code generation through session creation and expiration?
+            - How would service discovery and load balancing route requests among video-transcoding services in a microservice system?
+            - How does a service registry such as Nacos or Consul register and monitor instances for a travel-booking platform?
+            - How would you compress an agent's accumulated travel-planning memories while preserving useful details?
+            - When an agent's conversation about a multi-city trip exceeds its context window, how would you handle truncation, summarization, or retrieval?
+            - How would you implement ReAct for an agent that researches transit options, checks availability, and asks before booking?
+            - Given an integer n and a set of allowed digits, find the largest number smaller than n that can be formed using those digits.
+          zh:
+            - 对于一个规划并预订旅行行程的 Agent，主要由哪些部分组成，它们如何协作？
+            - 如何降低为创作者总结短视频的 Agent 产生幻觉的概率？请说明模型流程和线上生产环节的做法。
+            - 多个 Agent 异步处理创作者支持任务时，如何避免上下文相互污染？
+            - 对于旅行规划 Agent，哪些信息适合存入长期记忆，哪些应放在短期记忆？
+            - 如果要协调行程调研、预订和用户确认，你会采用哪些 Agent 设计范式？
+            - 多个媒体处理任务并发执行时，Channel 和 Mutex 有什么区别？各适合什么场景？
+            - Redis 为什么采用以单线程命令执行为主的模型？这种设计有哪些取舍？
+            - Go 调度器中的 P 本地运行队列为空或不为空时，分别如何调度 G？
+            - 如果要存储创作者资料、视频流和带过期时间的任务状态，你会选用哪些 Redis 数据结构？
+            - Redis 为什么速度快？哪些设计选择对性能贡献最大？
+            - 如何为旅行体验商品目录实现模糊实时搜索，让用户输入时就能获得联想结果？
+            - 实时输入联想和提交完整搜索词，在技术实现上有什么区别？
+            - 旅行应用的实时搜索联想适合采用哪种网络协议？什么情况下适合使用 WebSocket？
+            - 如何为视频剪辑应用实现扫码登录？请说明从生成二维码到创建会话和过期处理的流程。
+            - 在微服务系统中，如何通过服务发现和负载均衡将请求路由到视频转码服务实例？
+            - 以旅行预订平台为例，Nacos 或 Consul 这样的注册中心如何注册服务实例并监测实例状态？
+            - 如何压缩 Agent 积累的旅行规划记忆，同时保留有用信息？
+            - Agent 讨论多城市行程时，如果对话超出上下文窗口，你会如何处理截断、摘要或检索？
+            - 如何为一个查询交通方案、检查余票并在预订前征求用户确认的 Agent 实现 ReAct？
+            - 给定整数 n 和一组可用数字，求仅用这些数字组成且小于 n 的最大数。
+  - id: bytedance-ml-09
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: Long-context language model interview
+      zh: 长上下文大模型面试
+    rounds:
+      - name:
+          en: Round 2 · Long-Context Model Architecture
+          zh: 二面 · 长上下文模型架构
+        questions:
+          en:
+            - For a short-video captioning model that needs to process long creator scripts, explain YaRN and compare it with other long-context extension methods.
+            - How would you combine RoPE with MLA to extend context for a model trained only on short sequences?
+            - Which tokenization methods do you know? How would you adapt a BPE tokenizer for mixed Chinese and English text?
+            - Decode nested repetitions such as 2[a3[b]]. Then implement a Transformer feed-forward network.
+          zh:
+            - 短视频字幕模型需要处理很长的创作脚本，请介绍 YaRN 并将它与其他上下文扩展方法比较。
+            - 如何将 RoPE 与 MLA 结合，为只在短序列上训练的模型扩展上下文长度？
+            - 你了解哪些分词方法？如何让 BPE 分词器更好地处理中文和英文混排的文本？
+            - 实现嵌套重复字符串的解码，例如 2[a3[b]]。再手写 Transformer 的前馈网络。

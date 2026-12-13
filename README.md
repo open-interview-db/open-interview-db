@@ -10,7 +10,7 @@ Open Interview DB has interview sessions for software engineers, product manager
 
 <!-- AUTO-STATS:START -->
 
-63 companies and industry groups · 448 sessions · 1645 questions
+75 companies and industry groups · 500 sessions · 2241 questions
 
 ### Global & US
 
@@ -66,20 +66,32 @@ Open Interview DB has interview sessions for software engineers, product manager
 
 | Company | Sector | Sessions | Questions |
 | --- | --- | --- | --- |
-| [ByteDance](companies/bytedance.md) | Social & Short Video | 27 | 100 |
-| [Alibaba](companies/alibaba.md) | E-commerce & Cloud Computing | 4 | 27 |
-| [Tencent](companies/tencent.md) | Messaging & Social Platforms | 5 | 46 |
-| [Meituan](companies/meituan.md) | Local Services & Food Delivery | 6 | 74 |
+| [ByteDance](companies/bytedance.md) | Social & Short Video | 34 | 181 |
+| [Alibaba](companies/alibaba.md) | E-commerce & Cloud Computing | 13 | 142 |
+| [Tencent](companies/tencent.md) | Messaging & Social Platforms | 15 | 143 |
+| [Meituan](companies/meituan.md) | Local Services & Food Delivery | 8 | 106 |
 | [Pinduoduo](companies/pinduoduo.md) | E-commerce | 1 | 12 |
 | [Xiaohongshu](companies/xiaohongshu.md) | Social & Lifestyle | 1 | 12 |
-| [Ant Group](companies/ant-group.md) | Fintech & Digital Payments | 5 | 45 |
+| [Ant Group](companies/ant-group.md) | Fintech & Digital Payments | 9 | 96 |
 | [Huawei](companies/huawei.md) | Telecom, Cloud & Hardware | 4 | 41 |
-| [Kuaishou](companies/kuaishou.md) | Short Video & Live Streaming | 5 | 46 |
-| [Baidu](companies/baidu.md) | Search & AI | 5 | 48 |
+| [Kuaishou](companies/kuaishou.md) | Short Video & Live Streaming | 9 | 108 |
+| [Baidu](companies/baidu.md) | Search & AI | 8 | 72 |
+| [Xiaomi](companies/xiaomi.md) | Consumer Electronics & EV | 1 | 6 |
+| [NetEase](companies/netease.md) | Gaming & Internet | 2 | 27 |
+| [miHoYo](companies/mihoyo.md) | Gaming | 1 | 9 |
+| [Trip.com](companies/trip-com.md) | Online Travel | 1 | 14 |
 | [BYD](companies/byd.md) | Electric Vehicles & Manufacturing | 1 | 12 |
 | [SenseTime](companies/sensetime.md) | AI & Autonomous Driving | 1 | 10 |
+| [iFLYTEK](companies/iflytek.md) | AI & Speech Technology | 1 | 7 |
+| [Megvii](companies/megvii.md) | Computer Vision & AI | 1 | 5 |
 | [Ping An](companies/ping-an.md) | Financial Services & Insurance | 1 | 6 |
 | [Seres](companies/seres.md) | Electric Vehicles & Manufacturing | 1 | 9 |
+| [TAL Education Group](companies/tal.md) | Education Technology | 1 | 16 |
+| [Sangfor Technologies](companies/sangfor.md) | Cybersecurity & Cloud Computing | 1 | 12 |
+| [Tongcheng Travel](companies/tongcheng-travel.md) | Online Travel | 1 | 6 |
+| [Zuoyebang](companies/zuoyebang.md) | Education Technology | 1 | 9 |
+| [Zhuanzhuan](companies/zhuanzhuan.md) | Secondhand E-commerce | 1 | 17 |
+| [Genki Forest](companies/genki-forest.md) | Food & Beverages | 1 | 6 |
 
 ### Industry & cross-company
 

@@ -1,0 +1,36 @@
+company:
+  en: iFLYTEK
+  zh: 科大讯飞
+slug: iflytek
+region: cn
+sector:
+  en: AI & Speech Technology
+  zh: 人工智能与语音技术
+sessions:
+  - id: iflytek-ml-01
+    role_tag: AI/ML
+    period: 2025-2026
+    title:
+      en: Large language model engineering interview
+      zh: 大模型工程面试
+    rounds:
+      - name:
+          en: Round 1 · Model Fundamentals & Implementation
+          zh: 一面 · 模型基础与工程实现
+        questions:
+          en:
+            - Describe a challenging and rewarding problem from an internship, and explain how you approached it.
+            - Explain the attention formula and compare multi-head attention with grouped-query attention.
+            - Explain multi-head latent attention (MLA). What model and infrastructure constraints would you consider when using it in a speech assistant?
+            - Explain the formulas and derivation for cross-entropy and KL divergence, and compare what each measures.
+            - How would you implement a distillation loss to reduce catastrophic forgetting during model adaptation? Describe the loss and its implementation.
+            - Would multiplying the loss by ten have the same effect as multiplying the learning rate by ten? Compare how different optimizers respond, and sketch the relevant trainer logic.
+            - Write Python code to sort speech evaluation records by multiple columns in priority order, breaking ties with each subsequent column, and read and write the records in Excel.
+          zh:
+            - 讲一件实习期间有挑战且让你有成就感的事，并说明你是如何处理的。
+            - 写出注意力机制的公式，并比较多头注意力和分组查询注意力。
+            - 讲讲多头潜在注意力（MLA）。在语音助手中采用 MLA 时，要考虑哪些模型和基础设施限制？
+            - 说明交叉熵和 KL 散度的公式与推导，并比较二者衡量的内容。
+            - 模型适配时如何实现缓解灾难性遗忘的蒸馏损失？请说明损失形式和实现方式。
+            - 把损失放大十倍，效果是否等同于把学习率放大十倍？比较不同优化器的表现，并写出相关 trainer 逻辑。
+            - 用 Python 按优先级对语音评测记录的多列排序，前列相同时依次比较后续列，并实现 Excel 读写。
