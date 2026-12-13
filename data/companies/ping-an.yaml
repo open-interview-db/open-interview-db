@@ -1,0 +1,34 @@
+company:
+  en: Ping An
+  zh: 中国平安
+slug: ping-an
+region: cn
+sector:
+  en: Financial Services & Insurance
+  zh: 金融服务与保险
+sessions:
+  - id: ping-an-ml-01
+    role_tag: AI/ML
+    period: 2025 Q2
+    title:
+      en: "AI/ML Engineer: Model Adaptation and Inference"
+      zh: AI/ML 工程师：模型微调与推理
+    rounds:
+      - name:
+          en: Round 1 · Fine-Tuning & Inference
+          zh: 一面 · 模型微调与推理
+        questions:
+          en:
+            - How would you prepare data, fine-tune a model for insurance claims, and deploy it? How would you test inference before launch?
+            - For adapting a model to financial service workflows, why choose LoRA over full-parameter fine-tuning?
+            - Explain how LoRA and QLoRA work and how their memory use differs.
+            - Explain how DeepSpeed ZeRO partitions training state and how the stages differ.
+            - Explain PPO's objective and the role of its main terms when tuning a model for financial question answering.
+            - Explain the principle behind model quantization and its tradeoffs for financial document inference.
+          zh:
+            - 要微调一个处理保险理赔材料的模型，你会怎么准备数据、训练和部署？上线前怎么测试推理效果？
+            - 为金融服务流程适配模型时，为什么选择 LoRA 而不是全参数微调？
+            - 解释 LoRA 和 QLoRA 的原理，以及两者在显存占用上的区别。
+            - 解释 DeepSpeed ZeRO 如何切分训练状态，以及各阶段的区别。
+            - 解释 PPO 的优化目标及主要公式项，并说明如何用于金融问答模型的调优。
+            - 解释模型量化的原理，以及它在金融文档推理中的效果与代价。

@@ -1,0 +1,202 @@
+company:
+  en: Kuaishou
+  zh: 快手
+slug: kuaishou
+region: cn
+sector:
+  en: Short Video & Live Streaming
+  zh: 短视频与直播
+sessions:
+  - id: kuaishou-ml-01
+    role_tag: AI/ML
+    period: 2024 Q3
+    title:
+      en: LLM evaluation and tokenization
+      zh: 大模型评测与分词
+    rounds:
+      - name:
+          en: Round 1 · LLM Evaluation
+          zh: 一面 · 大模型评测
+        questions:
+          en:
+            - How would you design an evaluation framework for a live-stream highlight summarization model, including metrics for factuality and usefulness?
+            - What are the tradeoffs between automated and human evaluation of short-video content recommendations?
+          zh:
+            - 如何为直播精彩片段摘要模型设计评测体系，并衡量内容准确性和实用性？
+            - 评估短视频内容推荐时，自动评测和人工评测各有什么优缺点？
+      - name:
+          en: Round 2 · Tokenization & Algorithms
+          zh: 二面 · 分词与算法
+        questions:
+          en:
+            - Explain how BPE tokenization builds its vocabulary by iteratively merging frequent adjacent token pairs.
+            - Given a string of brackets, check whether all brackets are correctly matched and nested.
+          zh:
+            - 解释 BPE 分词如何通过迭代合并高频相邻 token 对来构建词表。
+            - 给定一个括号字符串，判断所有括号能否按正确的顺序配对。
+  - id: kuaishou-ml-02
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: "AI/ML Intern: attention, retrieval, and model training"
+      zh: 大模型算法实习生：注意力机制、检索与模型训练
+    rounds:
+      - name:
+          en: Round 1 · Attention & Sequence Modeling
+          zh: 一面 · 注意力机制与序列建模
+        questions:
+          en:
+            - Explain how attention works and what the query, key, and value projections contribute.
+            - What limitations arise in multi-head attention, and what approaches can address them?
+            - How would you handle long sequences in a model serving short-video recommendations?
+            - How would you infer a viewer's intent from interactions in a personalized content memory system?
+            - How would you choose an embedding dimension for a new video retrieval model, and how are embeddings represented in a 4B-parameter language model?
+            - Merge k sorted linked lists into one sorted list.
+          zh:
+            - 讲讲注意力机制的原理，Q、K、V 的线性投影各有什么作用？
+            - 多头注意力有哪些局限？有哪些改进思路？
+            - 面向短视频推荐模型，处理长序列有哪些策略？
+            - 在个性化内容记忆系统中，如何根据用户互动识别其观看意图？
+            - 为新的视频检索模型选择向量维度时要考虑什么？一个 40 亿参数语言模型的词向量是如何表示的？
+            - 合并 k 个升序链表，并返回合并后的有序链表。
+      - name:
+          en: Round 2 · Retrieval & Model Training
+          zh: 二面 · 检索与模型训练
+        questions:
+          en:
+            - How would you use a 34B-parameter model to rerank candidate short videos?
+            - What post-training methods can improve a model after supervised fine-tuning?
+            - For a RAG system that answers questions about video content, how would you evaluate retrieval and generation separately?
+            - Explain the mixture-of-experts architecture and how you would balance expert loads during training.
+            - Design an LRU cache.
+          zh:
+            - 如何用一个 340 亿参数模型对候选短视频进行重排？
+            - 监督微调之后，有哪些后训练方法可以继续提升模型效果？
+            - 对于回答视频内容问题的 RAG 系统，如何分别评估检索和生成效果？
+            - 讲讲混合专家模型的原理，以及训练时如何实现专家负载均衡。
+            - 设计一个 LRU 缓存。
+  - id: kuaishou-ml-03
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: "AI Agent Development Engineer: Agent Architecture and Evaluation"
+      zh: AI Agent 开发工程师：Agent 架构与评估
+    rounds:
+      - name:
+          en: Round 1 · Agent Memory, Planning & Algorithms
+          zh: 一面 · Agent 记忆、规划与算法
+        questions:
+          en:
+            - How would you define an AI agent, and how does your definition shape its design?
+            - How would you implement long-term memory for an agent handling creators’ livestream support requests?
+            - What limitations does attention face in multi-turn agent conversations, and how would you address them?
+            - How would you design multi-step planning and scheduling for a modular agent that coordinates video moderation and support tools?
+            - How would you evaluate an agent that routes creator commerce inquiries, including planning quality and hallucination rate?
+            - How does RoPE encode position, and what problem does it solve in transformer models?
+            - Find the lowest common ancestor of two nodes in a binary tree.
+          zh:
+            - 你如何定义 AI Agent？这个定义会如何影响它的设计？
+            - 如果 Agent 要帮主播处理直播中遇到的问题，你会怎么实现它的长期记忆？
+            - 多轮 Agent 对话中，Attention 有哪些局限？可以如何应对？
+            - 一个模块化 Agent 需要协调视频审核和客服工具，你会怎么设计多步规划和任务调度？
+            - 如何评估一个负责分流创作者电商咨询的 Agent？规划能力和幻觉率怎么衡量？
+            - RoPE 如何编码位置信息？它解决了 Transformer 模型中的什么问题？
+            - 求二叉树中两个节点的最近公共祖先。
+      - name:
+          en: Round 2 · Agent Architecture & Optimization
+          zh: 二面 · Agent 架构与优化
+        questions:
+          en:
+            - How would you design the architecture of an agent that coordinates creator marketing campaigns?
+            - How would you fine-tune a Qwen model for livestream product discovery, including the training stages and loss function selection?
+            - What prompt optimization methods would you use for an agent that helps creators manage product catalogs, and how would you shorten its prompts?
+            - How would you reduce latency in an agent that assists sellers with livestream order issues?
+            - Design an intelligent customer service agent for a short-video platform that handles creator monetization inquiries.
+          zh:
+            - 如果要用 Agent 协调创作者的营销活动，你会怎么设计它的架构？
+            - 怎么微调 Qwen 帮用户在直播间找商品？训练分几个阶段，损失函数怎么选？
+            - 给帮创作者管理商品目录的 Agent 写提示词时，你会怎么优化和压缩提示词？
+            - Agent 帮商家处理直播订单问题时，怎么降低响应延迟？
+            - 给短视频平台设计一个客服 Agent，解答创作者关于变现的问题。
+  - id: kuaishou-ml-04
+    role_tag: AI/ML
+    period: 2024 Q4
+    title:
+      en: "AI Application Engineer: RAG, Model Deployment, and Algorithms"
+      zh: AI 应用开发工程师：RAG、模型部署与算法
+    rounds:
+      - name:
+          en: Round 1 · RAG Evaluation & Model Fundamentals
+          zh: 一面 · RAG 评测与模型基础
+        questions:
+          en:
+            - How would you evaluate a RAG system that answers questions about creator monetization policies? Which quality dimensions and metrics would you use?
+            - How would you reduce hallucinations in an AI assistant that summarizes livestream highlights?
+            - How would you fine-tune a language model to classify short-video moderation appeals, and which framework would you choose?
+            - How would you deploy a language model that generates captions for short videos, covering serving architecture, throughput, and latency?
+            - Given a grid of land and water cells, count the islands using an appropriate traversal algorithm.
+          zh:
+            - 如何评估一个回答创作者收益政策问题的 RAG 系统？你会考察哪些质量维度和指标？
+            - 如何减少 AI 助手在总结直播精彩片段时产生的幻觉？
+            - 如何微调大模型来分类短视频审核申诉？你会选用什么框架？
+            - 如何部署一个为短视频生成字幕的大模型？请考虑服务架构、吞吐量和延迟。
+            - 给定一个由陆地和水域组成的网格，如何用遍历算法统计岛屿数量？
+      - name:
+          en: Round 2 · Customer Support AI & Model Selection
+          zh: 二面 · 智能客服与模型选型
+        questions:
+          en:
+            - How would you design an AI customer support system for merchants handling returns and refunds on Kuaishou's local services platform?
+            - For an assistant that answers merchants' questions about local services policies, how would you decide between RAG and fine-tuning?
+          zh:
+            - 如何为快手本地生活平台的商家设计一个处理退货和退款的 AI 客服系统？
+            - 针对回答本地生活商家政策问题的助手，你会如何决定采用 RAG 还是微调？
+  - id: kuaishou-ml-05
+    role_tag: AI/ML
+    period: 2024 Q4
+    title:
+      en: Large Language Models for Short Video Recommendations
+      zh: 短视频推荐与大模型应用
+    rounds:
+      - name:
+          en: Round 1 · Recommender Systems & LLMs
+          zh: 一面 · 推荐系统与大模型应用
+        questions:
+          en:
+            - Walk me through an LLM system you built. What were its main components and key design decisions?
+            - What are the benefits and drawbacks of synthetic training data for short video recommendations, and where would you use it?
+            - How would you evaluate an LLM that recommends short videos? Which human and automated metrics would you use?
+            - How would you integrate an LLM into a local live-stream recommendation pipeline, from candidate retrieval through ranking?
+            - Find the longest palindromic substring in a given string.
+          zh:
+            - 讲讲你搭建过的一个大模型系统。有哪些核心模块，做过哪些关键设计决策？
+            - 合成数据用于短视频推荐有哪些优缺点？你会在哪些环节使用？
+            - 如何评估一个生成短视频推荐的大模型？人工评估和自动化评估分别可以采用哪些指标？
+            - 如何将大模型接入本地直播推荐链路，覆盖候选召回到排序？
+            - 给定一个字符串，求其中最长的回文子串。
+      - name:
+          en: Round 2 · Retrieval, Fine-Tuning & Alignment
+          zh: 二面 · 检索、微调与对齐
+        questions:
+          en:
+            - How would you design a RAG system that answers questions about local live-stream listings, and what are its main components?
+            - If that system retrieves irrelevant listings, how would you diagnose and improve retrieval quality?
+            - Describe the core SFT workflow for a short video assistant. How would you build and curate its training dataset?
+            - Compare PPO and DPO for aligning a live-stream assistant. What are the tradeoffs of each?
+            - How could LLMs improve the experience of discovering neighborhood services through short videos?
+          zh:
+            - 如何设计一个回答本地直播信息问题的 RAG 系统？它包含哪些核心模块？
+            - 如果系统召回了无关的直播信息，如何定位问题并提升检索质量？
+            - 请说明短视频助手的 SFT 核心流程。训练数据集应如何构建和清洗？
+            - 比较 PPO 和 DPO 在直播助手对齐中的差异，各自有哪些优缺点？
+            - 大模型可以怎样改善用户通过短视频发现周边服务的体验？
+      - name:
+          en: Round 3 · LLM Deployment & Business Priorities
+          zh: 三面 · 大模型落地与业务判断
+        questions:
+          en:
+            - What are the main challenges in deploying LLM features for local creator videos, and how would you address them?
+            - Which LLM applications in short video and live streaming would you prioritize, and why?
+          zh:
+            - 在本地创作者短视频中落地大模型功能，主要挑战有哪些？你会如何解决？
+            - 短视频和直播场景中，哪些大模型应用值得优先推进？为什么？

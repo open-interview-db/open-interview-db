@@ -1,0 +1,46 @@
+company:
+  en: Pinduoduo
+  zh: 拼多多
+slug: pinduoduo
+region: cn
+sector:
+  en: E-commerce
+  zh: 电子商务
+sessions:
+  - id: pinduoduo-ml-01
+    role_tag: AI/ML
+    period: 2024-2026
+    title:
+      en: "AI/ML Engineer: Retail Model Training and Evaluation"
+      zh: 机器学习工程师：零售模型训练与评估
+    rounds:
+      - name:
+          en: Round 1 · Demand Forecasting & Model Training
+          zh: 一面 · 需求预测与模型训练
+        questions:
+          en:
+            - Explain zero-shot, one-shot, and few-shot learning using examples from predicting demand for newly listed household products.
+            - How would you parallelize training a product demand model across multiple GPUs?
+            - After switching a demand forecasting model to multi-GPU training, loss rises or convergence worsens. How would you address this?
+            - Explain the Transformer architecture and multi-head attention using product recommendations as an example. Write out the attention formula and explain what it means.
+            - When tuning a CNN to classify product images, which hyperparameters would you adjust?
+            - How would you evaluate a model that predicts which fresh foods a shopper will buy?
+            - How would you detect and reduce overfitting in a model that forecasts demand for seasonal goods?
+            - How would you collect, clean, and format merchant catalog data for fine-tuning a model that categorizes products?
+            - Which models have you trained, and what fine-tuning details matter for classifying household goods?
+            - How would you estimate the parameter count and amount of effective training data needed to rank fresh foods?
+            - How would you choose a training duration to get the best results for a product recommendation model under a limited compute budget?
+            - Given [1,1,2,3,5] and a target of 7, use depth-first search to find all subsets that sum to 7.
+          zh:
+            - 结合新上架家居用品的需求预测，解释零样本、单样本和少样本学习。
+            - 如何用多张 GPU 并行训练零售商品需求预测模型？
+            - 需求预测模型改成多卡训练后，loss 升高或收敛变差，你会怎么解决？
+            - 结合商品推荐讲讲 Transformer 的结构和多头注意力的原理。写出注意力公式，解释它的含义。
+            - 用 CNN 做商品图片分类时，通常需要调整哪些超参数？
+            - 如何评估一个预测消费者购买哪些生鲜商品的模型？
+            - 如何发现并减少季节性商品需求预测模型的过拟合？
+            - 如何采集、清洗并整理商家商品目录数据，用于微调商品分类模型？
+            - 你训练过哪些模型？做家居用品分类微调时有哪些关键细节？
+            - 如何估算一个用于生鲜商品排序的模型需要多少参数和有效训练数据？
+            - 计算资源有限时，如何确定商品推荐模型的训练时长，以取得尽可能好的效果？
+            - 给定数组 [1,1,2,3,5] 和目标值 7，用深度优先搜索找出所有元素和为 7 的子集。

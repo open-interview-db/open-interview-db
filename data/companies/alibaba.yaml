@@ -59,3 +59,69 @@ sessions:
             - "一串已经 resolve 的 Promise 连着执行，页面上的加载动画一直出不来，结合浏览器事件循环和微任务队列讲讲原因。"
             - "几个团队的微前端子应用挂在同一页，样式怎么隔离？发版后怎么避免缓存的 HTML 引用已经下线的 JS 包？"
             - "商品详情页要用 BFF 聚合价格、库存和促销接口，怎么设计？促销接口超时了，页面怎么展示？"
+  - id: alibaba-swe-01
+    role_tag: SWE
+    period: 2025 Q1
+    title:
+      en: AI agent development and software engineering
+      zh: AI Agent 开发与软件工程
+    rounds:
+      - name:
+          en: Round 1 · Agent Design & Backend Fundamentals
+          zh: 一面 · Agent 设计与后端基础
+        questions:
+          en:
+            - How would you design an AI agent for a seller support workflow, and how would you test its answer quality and reliability?
+            - In a Java inventory service, how do List and ArrayList differ, and why does ArrayList typically grow to 1.5 times its size? What requirements must HashMap keys meet when storing seller inventory?
+            - Which Redis data structures would you use to track live order statuses, and why?
+            - How would you configure Redis persistence and replication to reduce the risk of losing recent order updates?
+            - How would you scale Redis cluster capacity and throughput across regions for high-volume inventory queries?
+            - During a network partition in a distributed inventory service, how would you use CAP to weigh consistency against availability?
+            - Which MySQL transaction isolation levels could prevent conflicting updates to warehouse stock, and what anomalies does each level address?
+          zh:
+            - 如何为商家客服场景设计 AI Agent？你会怎样测试它的回答质量和运行可靠性？
+            - 在 Java 库存服务里，List 和 ArrayList 有什么区别，ArrayList 为什么通常扩容到原来的 1.5 倍？用 HashMap 存商家库存时，键要满足哪些条件？
+            - 要跟踪实时订单状态，你会选用哪些 Redis 数据结构，为什么？
+            - 如何配置 Redis 持久化和复制，降低近期订单更新丢失的风险？
+            - 商品库存查询并发量很高，怎么跨地域扩展 Redis 集群的容量和吞吐量？
+            - 分布式库存服务发生网络分区时，结合 CAP 定理讲讲怎么权衡一致性和可用性。
+            - 多个事务同时更新仓库库存时，哪些 MySQL 隔离级别能防止更新冲突？各自能避免哪些读写异常？
+      - name:
+          en: Round 2 · JVM, Messaging & AI Applications
+          zh: 二面 · JVM、消息队列与 AI 应用
+        questions:
+          en:
+            - In a Java order processing service, how do the heap and stack differ in what they store and how they are managed?
+            - How would you configure Kafka producers, brokers, and consumers to reduce the risk of losing warehouse replenishment events?
+            - For creating connectors to different warehouse systems, how do the factory method and abstract factory patterns differ?
+            - When integrating a Go inventory service with Java services, where is polymorphism useful, and how does each language support it?
+            - How do agents and RAG differ in a merchant policy assistant? When a policy changes, how would you use AI to implement the new requirement reliably?
+          zh:
+            - 在 Java 订单处理服务中，堆和栈分别存放什么，管理方式有什么区别？
+            - 如何配置 Kafka 的生产者、Broker 和消费者，降低仓库补货事件丢失的风险？
+            - 为不同仓储系统创建连接器时，工厂方法模式和抽象工厂模式有什么区别？
+            - Go 库存服务与 Java 服务集成时，多态适用于哪些场景？两种语言分别如何实现多态？
+            - 做商家规则问答助手时，Agent 和 RAG 有什么区别？商家规则有变动时，你会怎么用 AI 把新需求做成可靠的功能？
+  - id: alibaba-swe-02
+    role_tag: SWE
+    period: 2025 Q1
+    title:
+      en: Agent application engineering interview
+      zh: Agent 应用开发面试
+    rounds:
+      - name:
+          en: Round 1 · Projects & Cache Design
+          zh: 一面 · 项目经历与缓存设计
+        questions:
+          en:
+            - Tell me about a concept you struggled to learn on a project. What was difficult, and how did you work through it?
+            - How would you design a workflow engine for supplier catalog updates? Why would you choose that architecture?
+            - How would you keep data consistent across Redis, Caffeine, and a database when updating fulfillment status?
+            - On 100 servers, a popular inventory cache entry expires simultaneously and a traffic surge overwhelms the database. How would you prevent the stampede and protect the database?
+            - Tell me about a difficult task during an internship. How did you handle it?
+          zh:
+            - 讲讲你在项目里学过的一个难懂的概念，卡在哪里，后来是怎么弄明白的？
+            - 如果要用工作流引擎处理供应商的商品目录更新，你会怎么设计？为什么选这种架构？
+            - 更新履约状态时，如何保证 Redis、Caffeine 和数据库之间的数据一致性？
+            - 100 台服务器上的热门库存缓存同时过期，流量激增导致数据库过载。你会如何防止缓存击穿并保护数据库？
+            - 讲讲实习中遇到的一项棘手任务，你是怎么处理的？

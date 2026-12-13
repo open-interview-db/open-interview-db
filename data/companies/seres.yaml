@@ -1,0 +1,46 @@
+company:
+  en: Seres
+  zh: 赛力斯
+slug: seres
+region: cn
+sector:
+  en: Electric Vehicles & Manufacturing
+  zh: 新能源汽车与制造
+sessions:
+  - id: seres-ml-01
+    role_tag: AI/ML
+    period: 2026 Q1
+    title:
+      en: AI agent training, memory, and deployment
+      zh: AI Agent 训练、记忆与部署
+    rounds:
+      - name:
+          en: Round 1 · Agent Projects & Reinforcement Learning
+          zh: 一面 · Agent 项目与强化学习
+        questions:
+          en:
+            - Walk through an AI assistant project you worked on, covering its design and implementation.
+            - Why use reinforcement learning to improve an in-vehicle assistant instead of supervised fine-tuning?
+            - What would you improve in an AI assistant that helps drivers plan vehicle service?
+            - A vehicle troubleshooting assistant gives incorrect answers after launch. How would you diagnose and fix the problem?
+            - How would you design short-term and long-term memory for a vehicle service assistant? What data would you extract for each, and how would you use it?
+          zh:
+            - 介绍一个你参与的 AI 助手项目，讲讲它的设计和实现。
+            - 为什么选择强化学习优化车载助手，而不是监督微调？
+            - 面向车辆维保规划的智能助手还有哪些可以改进的地方？
+            - 车辆故障排查助手上线后出现错误回答，你会如何定位问题并优化？
+            - 如何为车辆维保助手设计短期和长期记忆？各自要提取哪些数据，怎么用？
+      - name:
+          en: Round 2 · Data Modeling & Fine-Tuning
+          zh: 二面 · 数据建模与微调
+        questions:
+          en:
+            - Explain how XGBoost builds an ensemble of decision trees and combines their predictions.
+            - How would you collect data and engineer features to predict when a vehicle component needs maintenance?
+            - Explain LoRA fine-tuning, including its parameterization and the role of its key parameters.
+            - How does LoRA fine-tuning affect inference performance when deploying a vehicle assistant model?
+          zh:
+            - 说明 XGBoost 如何构建决策树集成并组合各棵树的预测结果。
+            - 如何采集数据并构造特征，预测车辆部件何时需要维保？
+            - 说明 LoRA 微调的原理、参数化方式及关键参数的作用。
+            - 部署车载助手模型时，LoRA 微调会如何影响推理性能？

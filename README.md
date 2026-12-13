@@ -10,7 +10,7 @@ Open Interview DB has interview sessions for software engineers, product manager
 
 <!-- AUTO-STATS:START -->
 
-53 companies and industry groups · 413 sessions · 1277 questions
+63 companies and industry groups · 448 sessions · 1645 questions
 
 ### Global & US
 
@@ -66,10 +66,20 @@ Open Interview DB has interview sessions for software engineers, product manager
 
 | Company | Sector | Sessions | Questions |
 | --- | --- | --- | --- |
-| [ByteDance](companies/bytedance.md) | Social & Short Video | 26 | 89 |
-| [Alibaba](companies/alibaba.md) | E-commerce & Cloud Computing | 2 | 10 |
-| [Tencent](companies/tencent.md) | Messaging & Social Platforms | 2 | 11 |
-| [Meituan](companies/meituan.md) | Local Services & Food Delivery | 2 | 10 |
+| [ByteDance](companies/bytedance.md) | Social & Short Video | 27 | 100 |
+| [Alibaba](companies/alibaba.md) | E-commerce & Cloud Computing | 4 | 27 |
+| [Tencent](companies/tencent.md) | Messaging & Social Platforms | 5 | 46 |
+| [Meituan](companies/meituan.md) | Local Services & Food Delivery | 6 | 74 |
+| [Pinduoduo](companies/pinduoduo.md) | E-commerce | 1 | 12 |
+| [Xiaohongshu](companies/xiaohongshu.md) | Social & Lifestyle | 1 | 12 |
+| [Ant Group](companies/ant-group.md) | Fintech & Digital Payments | 5 | 45 |
+| [Huawei](companies/huawei.md) | Telecom, Cloud & Hardware | 4 | 41 |
+| [Kuaishou](companies/kuaishou.md) | Short Video & Live Streaming | 5 | 46 |
+| [Baidu](companies/baidu.md) | Search & AI | 5 | 48 |
+| [BYD](companies/byd.md) | Electric Vehicles & Manufacturing | 1 | 12 |
+| [SenseTime](companies/sensetime.md) | AI & Autonomous Driving | 1 | 10 |
+| [Ping An](companies/ping-an.md) | Financial Services & Insurance | 1 | 6 |
+| [Seres](companies/seres.md) | Electric Vehicles & Manufacturing | 1 | 9 |
 
 ### Industry & cross-company
 

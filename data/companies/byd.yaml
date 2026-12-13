@@ -1,0 +1,52 @@
+company:
+  en: BYD
+  zh: 比亚迪
+slug: byd
+region: cn
+sector:
+  en: Electric Vehicles & Manufacturing
+  zh: 新能源汽车与制造
+sessions:
+  - id: byd-ml-01
+    role_tag: AI/ML
+    period: 2025 Q2
+    title:
+      en: AI and machine learning interview
+      zh: 人工智能与机器学习面试
+    rounds:
+      - name:
+          en: Round 1 · Model Architecture & Projects
+          zh: 一面 · 模型架构与项目经历
+        questions:
+          en:
+            - How does DeepSeek's architecture differ from GPT, and how does GRPO work?
+            - How does DeepSeek's attention design differ from multi-head attention and other attention mechanisms?
+            - Describe a machine learning project you worked on, including the algorithms used and how you applied them.
+            - How would you use a vision-language model to inspect defects on an electric vehicle assembly line?
+            - Merge two sorted linked lists and return the resulting sorted list.
+          zh:
+            - DeepSeek 的架构与 GPT 有哪些不同？GRPO 的原理是什么？
+            - DeepSeek 的注意力设计与多头注意力及其他注意力机制有哪些区别？
+            - 讲讲你做过的一个机器学习项目，用了哪些算法，具体是怎么用的？
+            - 如何使用视觉语言模型检测新能源汽车生产线上的产品缺陷？
+            - 合并两个升序链表，并返回合并后的升序链表。
+      - name:
+          en: Round 2 · Domain Model Training & Inference
+          zh: 二面 · 行业模型训练与推理
+        questions:
+          en:
+            - For a vehicle maintenance support model, when would fine-tuning meet the business need better than retrieval-augmented generation, and why?
+            - What training optimizations would you apply when fine-tuning a model for automotive diagnostic support?
+            - How would you optimize inference for an in-vehicle technical support model?
+            - How do vLLM and SGLang optimize inference for an automotive service assistant?
+            - Explain the DeepSpeed ZeRO stages and how you would use Accelerate to fine-tune a model for vehicle repair guidance.
+            - How does a KV cache speed up autoregressive generation in an automotive troubleshooting assistant?
+            - Explain how model quantization works and how you would apply it to an automotive diagnostic model.
+          zh:
+            - 面向车辆维修咨询模型，什么情况下微调比 RAG 更能满足业务需求？为什么？
+            - 微调汽车故障诊断模型时，可以采用哪些训练优化方法？
+            - 如何优化车载技术支持模型的推理性能？
+            - vLLM 和 SGLang 如何为汽车售后服务助手优化推理？
+            - 讲解 DeepSpeed ZeRO 各阶段的原理，并说明如何用 Accelerate 微调车辆维修指导模型。
+            - KV Cache 如何加速汽车故障排查助手的自回归生成？
+            - 讲解模型量化的原理，以及如何将其用于汽车故障诊断模型。

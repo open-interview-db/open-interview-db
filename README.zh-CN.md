@@ -12,16 +12,26 @@
 
 <!-- AUTO-STATS:START -->
 
-53 个公司和行业分类 · 413 场面试 · 1277 道题
+63 个公司和行业分类 · 448 场面试 · 1645 道题
 
 ### 中国公司
 
 | 公司 / 行业分类 | 领域 | 场次 | 题数 |
 | --- | --- | --- | --- |
-| [字节跳动](companies/zh/bytedance.md) | 社交媒体与短视频 | 26 | 89 |
-| [阿里巴巴](companies/zh/alibaba.md) | 电商与云计算 | 2 | 10 |
-| [腾讯](companies/zh/tencent.md) | 即时通信与社交平台 | 2 | 11 |
-| [美团](companies/zh/meituan.md) | 本地生活与外卖 | 2 | 10 |
+| [字节跳动](companies/zh/bytedance.md) | 社交媒体与短视频 | 27 | 100 |
+| [阿里巴巴](companies/zh/alibaba.md) | 电商与云计算 | 4 | 27 |
+| [腾讯](companies/zh/tencent.md) | 即时通信与社交平台 | 5 | 46 |
+| [美团](companies/zh/meituan.md) | 本地生活与外卖 | 6 | 74 |
+| [拼多多](companies/zh/pinduoduo.md) | 电子商务 | 1 | 12 |
+| [小红书](companies/zh/xiaohongshu.md) | 社交与生活方式 | 1 | 12 |
+| [蚂蚁集团](companies/zh/ant-group.md) | 金融科技与数字支付 | 5 | 45 |
+| [华为](companies/zh/huawei.md) | 通信、云服务与硬件 | 4 | 41 |
+| [快手](companies/zh/kuaishou.md) | 短视频与直播 | 5 | 46 |
+| [百度](companies/zh/baidu.md) | 搜索与人工智能 | 5 | 48 |
+| [比亚迪](companies/zh/byd.md) | 新能源汽车与制造 | 1 | 12 |
+| [商汤科技](companies/zh/sensetime.md) | 人工智能与自动驾驶 | 1 | 10 |
+| [中国平安](companies/zh/ping-an.md) | 金融服务与保险 | 1 | 6 |
+| [赛力斯](companies/zh/seres.md) | 新能源汽车与制造 | 1 | 9 |
 
 ### 海外公司
 

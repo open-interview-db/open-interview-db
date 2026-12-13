@@ -1,0 +1,42 @@
+company:
+  en: SenseTime
+  zh: 商汤科技
+slug: sensetime
+region: cn
+sector:
+  en: AI & Autonomous Driving
+  zh: 人工智能与自动驾驶
+sessions:
+  - id: sensetime-ml-01
+    role_tag: AI/ML
+    period: 2025 Q2
+    title:
+      en: AI and autonomous driving model engineering
+      zh: 人工智能与自动驾驶模型工程
+    rounds:
+      - name:
+          en: Round 1 · Model Architecture & Deployment
+          zh: 一面 · 模型架构与部署
+        questions:
+          en:
+            - How would you design a vision model for in-vehicle scene understanding, and what tradeoffs would guide the architecture?
+            - How would you structure a mixture-of-experts model for traffic-scene recognition, including routing, expert parallelism, and load balancing?
+            - How would you accelerate inference for an in-vehicle perception model through architecture choices and deployment configuration?
+            - Which inference framework would you choose for a roadside camera model, and how would you optimize its execution?
+            - How would you use and manage a KV cache when serving a multimodal assistant for drivers?
+            - Describe a concrete fine-tuning approach for adapting a driving-scene model to new road conditions, including data and training details.
+            - How would you build an agent that helps fleet operators investigate vehicle events?
+            - How would you process maintenance manuals for retrieval-augmented generation, from document parsing and chunking to retrieval and evaluation?
+            - How would you maximize GPU utilization when serving perception models with variable input sizes?
+            - How would you deploy a model across hundreds of machines for a citywide traffic-monitoring system?
+          zh:
+            - 为车载场景理解设计视觉模型时，你会如何搭建架构，并权衡不同方案？
+            - 面向交通场景识别，你会如何设计混合专家模型，包括路由、专家并行和负载均衡？
+            - 如何通过模型架构选择和部署配置，加速车载感知模型的推理？
+            - 为路侧摄像头上的模型选推理框架时，你会怎么选？如何优化推理效率？
+            - 为驾驶员提供多模态助手服务时，你会如何使用和管理 KV Cache？
+            - 请结合路况变化场景，说明如何微调驾驶场景模型，包括数据准备和训练细节。
+            - 你会如何构建一个帮助车队运营人员排查车辆事件的 Agent？
+            - 怎么用车辆维修手册搭建 RAG 系统？讲讲文档解析、切分、检索和效果评估的过程。
+            - 处理输入尺寸不固定的感知模型时，如何尽可能提高 GPU 利用率？
+            - 如何将模型部署到数百台机器上，支撑城市级交通监测系统？

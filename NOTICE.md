@@ -24,5 +24,8 @@ Issue 是公开的，别贴个人信息或保密材料。如果维护者在 GitH
 | --- | --- | --- | --- |
 | [Bilingual practice sessions](data/companies/) | Open Interview DB contributors | [CC BY 4.0](LICENSE-CONTENT) | Original questions, session structure and translations |
 | [Build scripts](scripts/) and [MCP server](mcp/) | Open Interview DB contributors | [MIT](LICENSE-CODE) | Original code |
+| Selected first-person interview logs (2024–2026) | [aceliuchanghong/FAQ_Of_LLM_Interview](https://github.com/aceliuchanghong/FAQ_Of_LLM_Interview) · Copyright (c) 2024 Lawrence kraft | [MIT](https://github.com/aceliuchanghong/FAQ_Of_LLM_Interview/blob/main/LICENSE) | Adapted into 8 bilingual practice sessions |
 
-No third-party adaptations are registered. For reuse, retain the session ID, link to its YAML file and license, credit the contributors and indicate edits. Record any future open-licensed adaptations here with the affected IDs, author, source link, license, notices and changes.
+The adaptations cover `ant-group-ml-05`, `baidu-ml-02`, `byd-ml-01`, `meituan-ml-03`, `pinduoduo-ml-01`, `ping-an-ml-01`, `sensetime-ml-01` and `seres-ml-01`.
+
+For reuse, retain the session ID, link to its YAML file and license, credit the contributors and indicate edits. Record any future open-licensed adaptations here with the affected IDs, author, source link, license, notices and changes.

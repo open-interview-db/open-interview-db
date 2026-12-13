@@ -1,0 +1,46 @@
+company:
+  en: Xiaohongshu
+  zh: 小红书
+slug: xiaohongshu
+region: cn
+sector:
+  en: Social & Lifestyle
+  zh: 社交与生活方式
+sessions:
+  - id: xiaohongshu-ml-01
+    role_tag: AI/ML
+    period: 2025-2026
+    title:
+      en: "AI/ML Engineer: Creator Trend Research Assistant"
+      zh: AI/ML 工程师：创作者趋势研究助手
+    rounds:
+      - name:
+          en: Round 1 · AI Agent Technical
+          zh: 一面 · AI Agent 技术面
+        questions:
+          en:
+            - How would you design a multi-agent assistant that helps creators research emerging content trends?
+            - How would you coordinate agents working on trend discovery, source analysis, and report drafting?
+            - How would you manage context across research steps, and which findings should agents share?
+            - Where would you persist workflow state and shared data so agents can resume and stay consistent?
+            - How would you decide when the assistant has gathered enough evidence to stop searching?
+            - How would you set thresholds for judging source relevance, evidence coverage, and answer confidence?
+            - How would you deploy the assistant for internal research teams, and what would you monitor after launch?
+            - How would you assess request complexity and route requests to different models?
+            - How would you identify request intent and choose a model for each research task?
+            - How would you handle rate limits and graceful degradation when many research teams use the assistant at once?
+            - How would you isolate data and permissions across research teams and their separate applications?
+            - Which programming languages would you use to build the assistant, and why?
+          zh:
+            - 如果要研发一个帮助创作者研究新兴内容趋势的助手，你会怎样设计多 Agent 架构？
+            - 趋势发现、来源分析和报告撰写分别由不同的 Agent 负责，怎么让它们协作？
+            - 调研过程中怎么管理上下文？哪些发现要在 Agent 之间共享？
+            - 你会把工作流状态和共享数据存在哪里，才能支持 Agent 恢复任务并保持结果一致？
+            - 收集到什么程度就可以停止检索？你怎么判断证据是否充分？
+            - 来源相关性、证据覆盖度和答案置信度的阈值分别怎么定？
+            - 你会怎样部署供内部研究团队使用的助手，上线后重点监控什么？
+            - 怎么判断请求的复杂度，并把请求路由到不同的模型？
+            - 你会怎样识别请求意图，并为不同研究任务选择模型？
+            - 多个研究团队同时使用时，你会怎样做限流和降级？
+            - 不同研究团队及各自的应用之间，怎么隔离数据和权限？
+            - 你会用哪些编程语言开发这个助手，为什么？

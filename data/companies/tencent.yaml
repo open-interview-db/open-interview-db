@@ -61,3 +61,142 @@ sessions:
             - "新分享引导让小程序留存涨了，群聊里的投诉也多了，站在微信生态的角度你会全量上线吗？"
             - "某个小程序的访问量一夜之间掉了三分之一，怎么区分是微信入口流量变了，还是埋点出了问题？"
             - "小程序搜索要做商业化，你会把付费推广位放在哪儿？怎么判断用户还信不信搜索结果？"
+  - id: tencent-ml-01
+    role_tag: AI/ML
+    period: 2024 Q3
+    title:
+      en: Large Language Model Inference Optimization
+      zh: 大模型推理优化
+    rounds:
+      - name:
+          en: Round 1 · Inference Frameworks & GPU Fundamentals
+          zh: 一面 · 推理框架与 GPU 基础
+        questions:
+          en:
+            - How does a language model serving runtime such as TensorRT-LLM manage requests? What does continuous batching change about scheduling?
+            - How would you compare GPTQ and AWQ for quantizing a multilingual assistant model, and what tradeoffs affect deployment?
+            - How does speculative decoding reduce generation latency, and when is it useful for an internal code assistant?
+            - In a CUDA kernel for processing chat tokens, what are warps and thread blocks, and how do they affect execution?
+            - Write sinusoidal positional encoding for a sequence of token embeddings.
+          zh:
+            - TensorRT-LLM 这类大模型推理框架如何管理请求？连续批处理会怎样改变调度方式？
+            - 为多语言助手模型做量化时，GPTQ 和 AWQ 有哪些差异？部署时需要权衡什么？
+            - 投机解码如何降低生成延迟？它适用于什么样的内部代码助手场景？
+            - 在处理聊天消息 token 的 CUDA kernel 里，warp 和线程块分别是什么？它们怎么影响执行过程？
+            - 给一段 token 向量序列实现正弦位置编码。
+      - name:
+          en: Round 2 · Inference Performance
+          zh: 二面 · 推理服务性能优化
+        questions:
+          en:
+            - How would you reduce time to first token for a customer support assistant serving long conversation histories? Which parts of the request path would you investigate?
+            - How would you diagnose memory bottlenecks in a service generating summaries from large document collections?
+            - Which developments in large language model inference could most improve a real-time voice assistant, and why?
+          zh:
+            - 如何降低客服助手处理长对话历史时的首 token 延迟？你会排查请求链路中的哪些环节？
+            - 文档批量摘要服务出现内存瓶颈，你会怎么定位？
+            - 大模型推理的哪些发展最可能改善实时语音助手？为什么？
+  - id: tencent-ml-02
+    role_tag: AI/ML
+    period: 2024 Q4
+    title:
+      en: Large language model engineering and training systems
+      zh: 大模型工程与训练系统
+    rounds:
+      - name:
+          en: Round 1 · Model Architecture & Fine-Tuning
+          zh: 一面 · 模型架构与微调
+        questions:
+          en:
+            - How do Llama 2 and Llama 1 differ in architecture, training data, and capabilities?
+            - Explain LoRA and how rank r affects adaptation capacity and compute.
+            - Compare FP16, BF16, and FP8 mixed-precision training in numerical stability, memory use, and throughput.
+            - What are the distinct objectives of pretraining, supervised fine-tuning, and RLHF?
+            - Given a token sequence and a target sequence, find the shortest contiguous span containing every target token at least as many times as it occurs in the target.
+          zh:
+            - Llama 2 与 Llama 1 在架构、训练数据和能力上有哪些主要差异？
+            - 解释 LoRA 的原理，并说明秩 r 如何影响适配能力和计算开销。
+            - 比较 FP16、BF16 和 FP8 混合精度训练在数值稳定性、显存占用和吞吐量上的优缺点。
+            - 预训练、有监督微调和 RLHF 各自的训练目标是什么？
+            - 给定一个 token 序列和一个可包含重复 token 的目标序列，找出能覆盖目标中每个 token 及其出现次数的最短连续片段。
+      - name:
+          en: Round 2 · Inference & Distributed Training
+          zh: 二面 · 推理与分布式训练
+        questions:
+          en:
+            - What methods can compress a transformer model's key-value cache, and what are their trade-offs?
+            - How do PagedAttention and FlashAttention work, and when is each approach useful?
+            - How do tensor parallelism and pipeline parallelism work, and what are their main bottlenecks?
+            - Design a multi-GPU training strategy for a 70B-parameter model, covering parallelism, memory, and communication.
+            - Implement the forward pass of multi-head attention, including head reshaping and output projection.
+          zh:
+            - 有哪些方法可以压缩 Transformer 模型的 KV Cache？各自有什么取舍？
+            - PagedAttention 和 FlashAttention 的设计思路是什么？分别适用于哪些场景？
+            - 张量并行和流水线并行如何实现？各自的主要瓶颈是什么？
+            - 为一个 700 亿参数模型设计多卡训练方案，说明并行策略、显存管理和通信安排。
+            - 手写多头注意力的前向计算，包括多头拆分和输出投影。
+      - name:
+          en: Round 3 · Continual Learning & RAG
+          zh: 三面 · 持续学习与 RAG
+        questions:
+          en:
+            - How would you mitigate catastrophic forgetting in a customer-support language model? Compare EWC, LwF, and replay.
+            - How does GraphRAG differ from conventional RAG in retrieval and answer generation?
+            - Design a RAG pipeline for an insurance claims assistant, from document ingestion and retrieval to grounded responses.
+            - What challenges arise when deploying large language models in a business workflow, and how would you improve reliability and efficiency?
+            - Implement regular-expression matching with support for '.' and '*', where '*' matches zero or more occurrences of the preceding element.
+          zh:
+            - 如何缓解客服大模型的灾难性遗忘？比较 EWC、LwF 和经验回放机制。
+            - GraphRAG 与传统 RAG 在检索和答案生成上有哪些区别？
+            - 为保险理赔助手设计一套 RAG 流水线，涵盖文档入库、检索和基于证据的回答。
+            - 大模型落地业务流程时会遇到哪些问题？如何提升系统的可靠性和效率？
+            - 实现正则表达式匹配，支持“.”和“*”，其中“*”表示前一个元素可以出现零次或多次。
+  - id: tencent-ml-03
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: "AI Agent Development: Product Evaluation, Architecture, and Reliability"
+      zh: AI Agent 开发：产品评估、架构与可靠性
+    rounds:
+      - name:
+          en: Round 1 · Product Evaluation & Agent Fundamentals
+          zh: 一面 · 产品评估与 Agent 基础
+        questions:
+          en:
+            - Evaluate a Tencent AI assistant embedded in QQ group chats. Which capabilities would you compare with other major assistants, and what product differences matter most to users?
+            - Design an AI assistant that answers questions from a company's internal knowledge base. How would you handle retrieval, permissions, and answer quality?
+            - How would you define security boundaries for an agent that can search internal documents and take actions?
+            - How would you monitor and evaluate a deployed LLM to catch declines in response quality and production failures?
+            - Serialize and deserialize a binary tree.
+          zh:
+            - 评估一款接入 QQ 群聊的腾讯 AI 助手。你会拿它的哪些能力跟主流助手对比，用户最看重哪些产品差异？
+            - 设计一个基于企业内部知识库答疑的 AI 助手，如何处理检索、权限控制和回答质量？
+            - 对于能检索内部文档并执行操作的 Agent，如何划定安全边界？
+            - 大模型投入生产后，你会怎么做监控和评测，才能及时发现回答质量下滑或服务故障？
+            - 实现二叉树的序列化与反序列化。
+      - name:
+          en: Round 2 · Agent Reliability & Performance
+          zh: 二面 · Agent 可靠性与性能优化
+        questions:
+          en:
+            - In an agent workflow that uses a calendar and task tools, how would you handle tool call failures and recover safely?
+            - How would you reduce response latency for an agent that searches group chat history and summarizes decisions?
+            - What do you know about Tencent's Hunyuan models, and where might their strengths matter in a customer support assistant?
+            - Design an AI assistant for a QQ group that helps members coordinate shared study sessions while respecting privacy and group permissions.
+            - Implement a trie supporting insertion and prefix search.
+          zh:
+            - 在调用日历和任务工具的 Agent 工作流中，如何处理工具调用失败并安全恢复？
+            - Agent 需要检索群聊记录并总结讨论结论，怎么降低响应延迟？
+            - 你了解腾讯混元大模型哪些特点？这些优势适合用在什么样的客服助手场景？
+            - 设计一个帮助群成员协调自习安排的 QQ 群 AI 助手，如何兼顾隐私和群权限？
+            - 实现支持插入和前缀查询的字典树。
+      - name:
+          en: Round 3 · Technology Trends & Project Review
+          zh: 三面 · 技术趋势与项目复盘
+        questions:
+          en:
+            - What do you see as the long-term direction of AI agents, and which technical or product capabilities will be essential?
+            - If your first project after joining failed to help users coordinate shared tasks in QQ groups, how would you diagnose the causes and decide what to do next?
+          zh:
+            - 你认为 AI Agent 未来会如何发展，哪些技术或产品能力会成为关键？
+            - 如果入职后的第一个项目未能帮助 QQ 群成员协调共享任务，你会如何分析原因并决定后续行动？

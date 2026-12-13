@@ -30,3 +30,69 @@
 2. A new sharing prompt improves retention but drives up group chat complaints. Would you roll it out across WeChat?
 3. Visits to one mini program fell by a third overnight. How would you separate a change in WeChat traffic sources from a tracking issue?
 4. Where would you try a paid placement in mini program search, and how would you check whether users still trust the results?
+
+---
+
+## <a name="tencent-ml-01"></a>Large Language Model Inference Optimization
+`2024 Q3` · `AI/ML`
+
+**Round 1 · Inference Frameworks & GPU Fundamentals**
+1. How does a language model serving runtime such as TensorRT-LLM manage requests? What does continuous batching change about scheduling?
+2. How would you compare GPTQ and AWQ for quantizing a multilingual assistant model, and what tradeoffs affect deployment?
+3. How does speculative decoding reduce generation latency, and when is it useful for an internal code assistant?
+4. In a CUDA kernel for processing chat tokens, what are warps and thread blocks, and how do they affect execution?
+5. Write sinusoidal positional encoding for a sequence of token embeddings.
+
+**Round 2 · Inference Performance**
+1. How would you reduce time to first token for a customer support assistant serving long conversation histories? Which parts of the request path would you investigate?
+2. How would you diagnose memory bottlenecks in a service generating summaries from large document collections?
+3. Which developments in large language model inference could most improve a real-time voice assistant, and why?
+
+---
+
+## <a name="tencent-ml-02"></a>Large language model engineering and training systems
+`2024 Q4` · `AI/ML`
+
+**Round 1 · Model Architecture & Fine-Tuning**
+1. How do Llama 2 and Llama 1 differ in architecture, training data, and capabilities?
+2. Explain LoRA and how rank r affects adaptation capacity and compute.
+3. Compare FP16, BF16, and FP8 mixed-precision training in numerical stability, memory use, and throughput.
+4. What are the distinct objectives of pretraining, supervised fine-tuning, and RLHF?
+5. Given a token sequence and a target sequence, find the shortest contiguous span containing every target token at least as many times as it occurs in the target.
+
+**Round 2 · Inference & Distributed Training**
+1. What methods can compress a transformer model's key-value cache, and what are their trade-offs?
+2. How do PagedAttention and FlashAttention work, and when is each approach useful?
+3. How do tensor parallelism and pipeline parallelism work, and what are their main bottlenecks?
+4. Design a multi-GPU training strategy for a 70B-parameter model, covering parallelism, memory, and communication.
+5. Implement the forward pass of multi-head attention, including head reshaping and output projection.
+
+**Round 3 · Continual Learning & RAG**
+1. How would you mitigate catastrophic forgetting in a customer-support language model? Compare EWC, LwF, and replay.
+2. How does GraphRAG differ from conventional RAG in retrieval and answer generation?
+3. Design a RAG pipeline for an insurance claims assistant, from document ingestion and retrieval to grounded responses.
+4. What challenges arise when deploying large language models in a business workflow, and how would you improve reliability and efficiency?
+5. Implement regular-expression matching with support for '.' and '\*', where '\*' matches zero or more occurrences of the preceding element.
+
+---
+
+## <a name="tencent-ml-03"></a>AI Agent Development: Product Evaluation, Architecture, and Reliability
+`2025 Q1` · `AI/ML`
+
+**Round 1 · Product Evaluation & Agent Fundamentals**
+1. Evaluate a Tencent AI assistant embedded in QQ group chats. Which capabilities would you compare with other major assistants, and what product differences matter most to users?
+2. Design an AI assistant that answers questions from a company's internal knowledge base. How would you handle retrieval, permissions, and answer quality?
+3. How would you define security boundaries for an agent that can search internal documents and take actions?
+4. How would you monitor and evaluate a deployed LLM to catch declines in response quality and production failures?
+5. Serialize and deserialize a binary tree.
+
+**Round 2 · Agent Reliability & Performance**
+1. In an agent workflow that uses a calendar and task tools, how would you handle tool call failures and recover safely?
+2. How would you reduce response latency for an agent that searches group chat history and summarizes decisions?
+3. What do you know about Tencent's Hunyuan models, and where might their strengths matter in a customer support assistant?
+4. Design an AI assistant for a QQ group that helps members coordinate shared study sessions while respecting privacy and group permissions.
+5. Implement a trie supporting insertion and prefix search.
+
+**Round 3 · Technology Trends & Project Review**
+1. What do you see as the long-term direction of AI agents, and which technical or product capabilities will be essential?
+2. If your first project after joining failed to help users coordinate shared tasks in QQ groups, how would you diagnose the causes and decide what to do next?

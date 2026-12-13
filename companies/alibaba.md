@@ -29,3 +29,36 @@
 2. A loading spinner never paints while a chain of resolved promises runs. Walk through the browser event loop and the microtask queue.
 3. Several teams deploy micro-frontends on the same page. How would you isolate styles and keep cached HTML from pointing at missing bundles after a release?
 4. Design a BFF for the product page that fetches prices, inventory and promotions. What should the page show if promotions time out?
+
+---
+
+## <a name="alibaba-swe-01"></a>AI agent development and software engineering
+`2025 Q1` · `SWE`
+
+**Round 1 · Agent Design & Backend Fundamentals**
+1. How would you design an AI agent for a seller support workflow, and how would you test its answer quality and reliability?
+2. In a Java inventory service, how do List and ArrayList differ, and why does ArrayList typically grow to 1.5 times its size? What requirements must HashMap keys meet when storing seller inventory?
+3. Which Redis data structures would you use to track live order statuses, and why?
+4. How would you configure Redis persistence and replication to reduce the risk of losing recent order updates?
+5. How would you scale Redis cluster capacity and throughput across regions for high-volume inventory queries?
+6. During a network partition in a distributed inventory service, how would you use CAP to weigh consistency against availability?
+7. Which MySQL transaction isolation levels could prevent conflicting updates to warehouse stock, and what anomalies does each level address?
+
+**Round 2 · JVM, Messaging & AI Applications**
+1. In a Java order processing service, how do the heap and stack differ in what they store and how they are managed?
+2. How would you configure Kafka producers, brokers, and consumers to reduce the risk of losing warehouse replenishment events?
+3. For creating connectors to different warehouse systems, how do the factory method and abstract factory patterns differ?
+4. When integrating a Go inventory service with Java services, where is polymorphism useful, and how does each language support it?
+5. How do agents and RAG differ in a merchant policy assistant? When a policy changes, how would you use AI to implement the new requirement reliably?
+
+---
+
+## <a name="alibaba-swe-02"></a>Agent application engineering interview
+`2025 Q1` · `SWE`
+
+**Round 1 · Projects & Cache Design**
+1. Tell me about a concept you struggled to learn on a project. What was difficult, and how did you work through it?
+2. How would you design a workflow engine for supplier catalog updates? Why would you choose that architecture?
+3. How would you keep data consistent across Redis, Caffeine, and a database when updating fulfillment status?
+4. On 100 servers, a popular inventory cache entry expires simultaneously and a traffic surge overwhelms the database. How would you prevent the stampede and protect the database?
+5. Tell me about a difficult task during an internship. How did you handle it?

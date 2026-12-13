@@ -167,7 +167,10 @@ const readmes = ["README.md", "README.zh-CN.md"];
 const unescapeMarkdown = (text: string) => text.replace(/\\([\\|`*~\[\]<>])/g, "$1");
 
 test("company files use the assigned regions independently of interview language", () => {
-  const cn = ["bytedance", "alibaba", "tencent", "meituan"];
+  const cn = [
+    "bytedance", "alibaba", "tencent", "meituan", "pinduoduo", "xiaohongshu", "ant-group",
+    "huawei", "kuaishou", "baidu", "byd", "sensetime", "ping-an", "seres",
+  ];
   const general = ["mbb-consulting", "wall-street-ib", "b2b-saas-sales", "hr-and-career"];
   for (const { slug, region } of loadCorpus().companies) {
     assert.equal(region, cn.includes(slug) ? "cn" : general.includes(slug) ? "general" : "global", slug);

@@ -29,3 +29,107 @@
 2. Weekend orders rose after a coupon campaign. How would you estimate the return on subsidies after accounting for orders that would have happened anyway?
 3. Free delivery lifts conversion, but more orders now come from over five kilometers away. How would you weigh the extra cost when setting the free delivery radius?
 4. Lunch orders fell sharply in one district while the rest of the city stayed flat. What data would help you tell a demand drop from a shortage of couriers?
+
+---
+
+## <a name="meituan-ml-01"></a>LLM algorithm engineer: model fundamentals and agent systems
+`2024 Q4` · `AI/ML`
+
+**Screening · Model Fundamentals & Coding**
+1. How does self-attention combine information across tokens, and what determines each token's contribution to the output?
+2. Two Sum: return the indices of two array elements whose values add up to a target.
+
+**Round 1 · Model Architecture & Inference**
+1. Describe a language model system you built, including its architecture choices and the engineering work you personally delivered.
+2. Compare positional encoding approaches for long-context document models. Explain how rotary position embeddings encode relative position and handle context extension.
+3. Compare MHA, MQA, and GQA for serving conversational models. How does GQA reduce KV cache costs while preserving model quality?
+4. Explain scaling laws for training multimodal assistants and how you distinguish a genuine capability transition from gradual improvement.
+5. Which decoding strategies can generate responses from a language model, and how do their quality, diversity, and latency tradeoffs differ?
+6. Design a high-throughput reservation queue for limited appointment slots. How would you handle bursts, ordering, duplicate requests, and recovery after a worker failure?
+
+**Round 2 · Agent Systems & Networking**
+1. What are the main components of an LLM agent? Explain how a ReAct-style loop combines reasoning steps with external actions.
+2. How would you implement tool calling for a travel-planning assistant and improve selection accuracy when several tools have similar descriptions?
+3. How could an agent help users compare and book local leisure activities? Walk through a concrete example and describe the data and permissions it would need.
+4. Design a multi-agent research workflow in which agents gather, verify, and summarize market information. How would they divide work, share state, and resolve conflicting results?
+5. Walk through TCP connection establishment and teardown. Why can closing a connection require four segments?
+6. Given a string, return the length of the longest substring without repeated characters.
+
+**Round 3 · AI Strategy & Project Leadership**
+1. How would you assess Meituan's AI strategy, and where could large models create the most value across its services?
+2. You are leading an AI assistant project for local activity discovery. How would you define the goal, validate demand, choose an approach, and coordinate delivery through launch?
+
+---
+
+## <a name="meituan-ml-02"></a>AI agent evaluation for local service workflows
+`2025 Q1` · `AI/ML`
+
+**Round 1 · Agent Evaluation**
+1. What dimensions would you evaluate for an AI agent helping merchants resolve delivery issues, and why?
+2. How would you build an evaluation plan for an agent that answers questions about service fees? Give a concrete example.
+3. How would you measure whether an agent handles different local service workflows reliably?
+4. After a new agent for restaurant menu updates launches, satisfaction falls by 5%. How would you investigate the cause?
+5. Given a string of parentheses, square brackets, and braces, check whether they are correctly paired and nested.
+
+**Round 2 · Evaluation Tools & Project Review**
+1. Which Linux commands would you use to inspect a service process and monitor GPU utilization while running an agent evaluation job?
+2. Which testing frameworks have you used, and how would you apply one to regression testing for a merchant-facing agent?
+3. How would you reduce subjectivity when reviewers judge whether an agent's responses to courier delay reports are helpful?
+4. Describe a work initiative that did not meet its goal, what you learned, and what you changed afterward.
+
+---
+
+## <a name="meituan-ml-03"></a>AI/ML Engineer: Retrieval, model training, and risk detection
+`2025 Q2` · `AI/ML`
+
+**Round 1 · Retrieval, Modeling & Training Infrastructure**
+1. Walk me through a recommendation project you worked on. What problem did you tackle, how did you approach it, and what were the results?
+2. Where would you store embeddings for a restaurant and merchant knowledge base? What would guide your choice?
+3. Compare LanceDB, Milvus, FAISS, and ChromaDB for a restaurant discovery retrieval workload.
+4. Which embedding models and rerankers would you consider for dish search? How would you select candidates and evaluate which combination performs best?
+5. How would you determine whether fine-tuning a dish search model improved its performance?
+6. How would you detect suspicious or prohibited merchant subsidy transactions?
+7. How would you evaluate that detector when some suspicious cases are absent from the labels, and how would you address low recall?
+8. Which metrics would you use for gradient boosting, random forests, SVM, PCA, and K-means? Which results are directly comparable?
+9. How would you use those evaluation results to decide what to improve in a merchant risk model?
+10. How would you build business trust in a model's findings, and iterate after operations staff report that it misses a type of suspicious merchant activity?
+11. How does DeepSpeed accelerate distributed multi-GPU training, and which parallelism techniques does it use?
+12. How do separate GPU servers communicate during distributed model training?
+13. Explain FlashAttention and how it reduces memory use during long-context restaurant review processing.
+14. Which unsupervised learning algorithms would you use to cluster restaurants or analyze customer behavior?
+15. Explain how a Transformer processes a sequence of customer actions.
+16. How would you optimize a Transformer used to predict demand across restaurants?
+17. What is a KV cache, and how does it speed up autoregressive generation of restaurant service summaries?
+
+**Round 2 · Fine-Tuning, Vision & Merchant Risk**
+1. Describe a question-answering model you fine-tuned. What problem did it solve, and where was it useful?
+2. How does fine-tuning differ from RAG for restaurant policy answers, and when would you choose fine-tuning over RAG?
+3. How would you evaluate whether a fine-tuned model gives good or poor answers about restaurant policies?
+4. How would you improve a vision model that detects damaged food delivery packaging?
+5. How would you turn operations staff's knowledge of prohibited merchant subsidy activity into training data and an anti-abuse model?
+6. How would you explain an anti-abuse model's decisions to operations staff?
+7. Would you model each subsidy transaction independently or represent a merchant's sequence of transactions? How would you encode that sequence?
+8. How would you use a graph neural network to detect coordinated abuse among restaurants, couriers, and customer accounts?
+9. How would you encode customer profiles and behavioral tags as model inputs for restaurant recommendations?
+10. How would you assess a merchant risk model's accuracy and decide which changes could improve it?
+11. Given a list of strings, find their longest common prefix; return an empty string if there is none.
+
+---
+
+## <a name="meituan-ml-04"></a>AI Application Development: Local Services and Delivery
+`2025 Q1` · `AI/ML`
+
+**Round 1 · AI Architecture & Ranking**
+1. How would you architect an LLM application that helps users discover nearby repair services, including its main components and data flow?
+2. How would you evaluate a RAG system that answers questions about service providers, covering retrieval quality and answer quality?
+3. How would you reduce repetitive answers from an LLM assistant while preserving accuracy and consistency?
+4. How do you understand context engineering, and how would you select and organize context for an assistant handling local service queries?
+5. How would you implement a Redis distributed lock for a service-provider booking workflow, and what failure modes and limitations would you address?
+6. Design a Top-K leaderboard that returns the highest-scoring service providers as scores change.
+
+**Round 2 · AI Safety & Java Fundamentals**
+1. What is the most valuable LLM application for a local services platform, and how would you justify its value?
+2. How would you keep an agent safe when it handles merchant refund and complaint inquiries, including limiting actions and handling uncertain cases?
+3. How do G1 and ZGC differ in their collection approach and latency tradeoffs, and when would you choose each?
+4. Which Spring Boot annotations would you use to define a REST endpoint, inject dependencies, and manage application configuration?
+5. Given a set of time intervals for service availability, merge all overlapping intervals.

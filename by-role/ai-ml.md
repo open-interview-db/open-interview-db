@@ -9,47 +9,113 @@
 - [Amazon · AI/ML Research Intern: LLM Concepts and Project Decisions](../companies/amazon.md#amazon-ml-01) · `2025 Q1`
 - [Amazon · Machine learning and coding phone screen](../companies/amazon.md#amazon-ml-02) · `2025-2026`
 - [Amazon · AI/ML internship: algorithms and machine learning fundamentals](../companies/amazon.md#amazon-ml-03) · `2024 Q1`
+- [Ant Group · AI Agent Platform Engineering for Digital Payments](../companies/ant-group.md#ant-group-ml-01) · `2025 Q1`
+- [Ant Group · Large language models for intelligent finance](../companies/ant-group.md#ant-group-ml-02) · `2024 Q4`
+- [Ant Group · LLM Inference Optimization Engineer](../companies/ant-group.md#ant-group-ml-03) · `2024 Q3`
+- [Ant Group · Anti-Money Laundering Machine Learning](../companies/ant-group.md#ant-group-ml-04) · `2025 Q1`
+- [Ant Group · AI/ML fundamentals and model training](../companies/ant-group.md#ant-group-ml-05) · `2024-2026`
 - [Anthropic · Applied AI / Systems Engineer · Technical Loop](../companies/anthropic.md#anthropic-ml-systems-01) · `2026 Q1`
 - [Apple · ML engineering and productization](../companies/apple.md#apple-ml-01) · `2026 Q1`
 - [Apple · Phone interview for evaluation systems](../companies/apple.md#apple-ml-02) · `2025 Q3`
+- [Baidu · AI Application Development Intern: Retrieval and Model Platform](../companies/baidu.md#baidu-ml-01) · `2024 Q3`
+- [Baidu · Machine Learning Engineer: Model Training](../companies/baidu.md#baidu-ml-02) · `2025 Q3`
+- [Baidu · NLP Algorithm Engineer, Search Focus](../companies/baidu.md#baidu-ml-03) · `2025 Q1`
+- [Baidu · Large language model algorithm engineer interview](../companies/baidu.md#baidu-ml-04) · `2024 Q4`
+- [Baidu · Enterprise AI agent platform engineering](../companies/baidu.md#baidu-ml-05) · `2025 Q1`
+- [BYD · AI and machine learning interview](../companies/byd.md#byd-ml-01) · `2025 Q2`
 - [ByteDance · ML Engineer · Video Recommendations & Ads](../companies/bytedance.md#bytedance-ml-recommendations-01) · `2025 Q4`
 - [ByteDance · Machine learning and data science interviews](../companies/bytedance.md#bytedance-ml-01) · `2024 Q1`
 - [ByteDance · Applied ML Engineer Interview](../companies/bytedance.md#bytedance-ml-02) · `2025 Q4`
 - [ByteDance · AI/ML Interview: Short-Video Understanding](../companies/bytedance.md#bytedance-ml-03) · `2025 Q4`
+- [ByteDance · AI Agent Engineer: Multimodal Systems and Retrieval](../companies/bytedance.md#bytedance-ml-04) · `2025 Q1`
 - [Citadel · Quantitative research technical interview](../companies/citadel.md#citadel-ml-01) · `2025 Q4`
 - [Coinbase · Machine Learning Engineer assessment](../companies/coinbase.md#coinbase-ml-01) · `2026 Q1`
+- [Huawei · AI Agent Engineer: Cloud Platform and Model Systems](../companies/huawei.md#huawei-ml-01) · `2024 Q4`
+- [Huawei · Large language model engineering and algorithm interview](../companies/huawei.md#huawei-ml-02) · `2024 Q3`
+- [Huawei · AI Software Engineer: Model Training and Engineering](../companies/huawei.md#huawei-ml-03) · `2024 Q4`
+- [Huawei · Large language model algorithm engineering](../companies/huawei.md#huawei-ml-04) · `2025 Q1`
+- [Kuaishou · LLM evaluation and tokenization](../companies/kuaishou.md#kuaishou-ml-01) · `2024 Q3`
+- [Kuaishou · AI/ML Intern: attention, retrieval, and model training](../companies/kuaishou.md#kuaishou-ml-02) · `2025 Q1`
+- [Kuaishou · AI Agent Development Engineer: Agent Architecture and Evaluation](../companies/kuaishou.md#kuaishou-ml-03) · `2025 Q1`
+- [Kuaishou · AI Application Engineer: RAG, Model Deployment, and Algorithms](../companies/kuaishou.md#kuaishou-ml-04) · `2024 Q4`
+- [Kuaishou · Large Language Models for Short Video Recommendations](../companies/kuaishou.md#kuaishou-ml-05) · `2024 Q4`
 - [LinkedIn · Staff AI Engineer Interview](../companies/linkedin.md#linkedin-ml-01) · `2025 Q4`
+- [Meituan · LLM algorithm engineer: model fundamentals and agent systems](../companies/meituan.md#meituan-ml-01) · `2024 Q4`
+- [Meituan · AI agent evaluation for local service workflows](../companies/meituan.md#meituan-ml-02) · `2025 Q1`
+- [Meituan · AI/ML Engineer: Retrieval, model training, and risk detection](../companies/meituan.md#meituan-ml-03) · `2025 Q2`
+- [Meituan · AI Application Development: Local Services and Delivery](../companies/meituan.md#meituan-ml-04) · `2025 Q1`
 - [Microsoft · AI Platform Engineer · Design + Hiring Manager](../companies/microsoft.md#microsoft-ai-platform-01) · `2025 Q4`
 - [Microsoft · LLM Evaluation for Enterprise Knowledge Search](../companies/microsoft.md#microsoft-ml-01) · `2025 Q3`
 - [OpenAI · AI/ML Engineer · Inference and Evaluation Loop](../companies/openai.md#openai-ml-inference-01) · `2025 Q4`
 - [OpenAI · Machine learning engineering and assistant experience](../companies/openai.md#openai-ml-01) · `2025 Q4`
 - [OpenAI · AI Engineer: Transformer Debugging and KV Cache](../companies/openai.md#openai-ml-02) · `2026 Q1`
+- [Pinduoduo · AI/ML Engineer: Retail Model Training and Evaluation](../companies/pinduoduo.md#pinduoduo-ml-01) · `2024-2026`
+- [Ping An · AI/ML Engineer: Model Adaptation and Inference](../companies/ping-an.md#ping-an-ml-01) · `2025 Q2`
+- [SenseTime · AI and autonomous driving model engineering](../companies/sensetime.md#sensetime-ml-01) · `2025 Q2`
+- [Seres · AI agent training, memory, and deployment](../companies/seres.md#seres-ml-01) · `2026 Q1`
 - [Snap · Machine Learning Engineer Onsite: ML Fundamentals and Coding](../companies/snapchat.md#snapchat-ml-01) · `2025 Q4`
 - [Snap · Machine Learning and Coding Interviews](../companies/snapchat.md#snapchat-ml-02) · `2026 Q1`
+- [Tencent · Large Language Model Inference Optimization](../companies/tencent.md#tencent-ml-01) · `2024 Q3`
+- [Tencent · Large language model engineering and training systems](../companies/tencent.md#tencent-ml-02) · `2024 Q4`
+- [Tencent · AI Agent Development: Product Evaluation, Architecture, and Reliability](../companies/tencent.md#tencent-ml-03) · `2025 Q1`
 - [Walmart · Machine learning system design and LLM foundations](../companies/walmart.md#walmart-ml-01) · `2025 Q4`
 - [Waymo · Machine learning and prediction interviews](../companies/waymo.md#waymo-ml-01) · `2025 Q4`
+- [Xiaohongshu · AI/ML Engineer: Creator Trend Research Assistant](../companies/xiaohongshu.md#xiaohongshu-ml-01) · `2025-2026`
 
 ## 中文
 
 - [亚马逊 · AI/ML 研究实习：大语言模型概念与项目决策](../companies/zh/amazon.md#amazon-ml-01) · `2025 Q1`
 - [亚马逊 · 机器学习与编程电话面试](../companies/zh/amazon.md#amazon-ml-02) · `2025-2026`
 - [亚马逊 · AI/ML 实习：算法与机器学习基础](../companies/zh/amazon.md#amazon-ml-03) · `2024 Q1`
+- [蚂蚁集团 · 数字支付场景下的 AI Agent 平台工程](../companies/zh/ant-group.md#ant-group-ml-01) · `2025 Q1`
+- [蚂蚁集团 · 智能金融大模型算法](../companies/zh/ant-group.md#ant-group-ml-02) · `2024 Q4`
+- [蚂蚁集团 · 大模型算法工程师（推理加速）](../companies/zh/ant-group.md#ant-group-ml-03) · `2024 Q3`
+- [蚂蚁集团 · 反洗钱机器学习](../companies/zh/ant-group.md#ant-group-ml-04) · `2025 Q1`
+- [蚂蚁集团 · 机器学习基础与模型训练](../companies/zh/ant-group.md#ant-group-ml-05) · `2024-2026`
 - [Anthropic · 应用 AI / 系统工程师 · 两轮技术面](../companies/zh/anthropic.md#anthropic-ml-systems-01) · `2026 Q1`
 - [苹果 · 机器学习工程与产品落地](../companies/zh/apple.md#apple-ml-01) · `2026 Q1`
 - [苹果 · 评估系统电话面试](../companies/zh/apple.md#apple-ml-02) · `2025 Q3`
+- [百度 · 大模型应用开发实习生：检索与模型平台](../companies/zh/baidu.md#baidu-ml-01) · `2024 Q3`
+- [百度 · 机器学习工程师：模型训练](../companies/zh/baidu.md#baidu-ml-02) · `2025 Q3`
+- [百度 · NLP 算法工程师（搜索方向）](../companies/zh/baidu.md#baidu-ml-03) · `2025 Q1`
+- [百度 · 大模型算法工程师面试](../companies/zh/baidu.md#baidu-ml-04) · `2024 Q4`
+- [百度 · 企业级 Agent 平台研发](../companies/zh/baidu.md#baidu-ml-05) · `2025 Q1`
+- [比亚迪 · 人工智能与机器学习面试](../companies/zh/byd.md#byd-ml-01) · `2025 Q2`
 - [字节跳动 · 算法工程师 · 短视频推荐与广告](../companies/zh/bytedance.md#bytedance-ml-recommendations-01) · `2025 Q4`
 - [字节跳动 · 机器学习与数据科学面试](../companies/zh/bytedance.md#bytedance-ml-01) · `2024 Q1`
 - [字节跳动 · 应用机器学习工程师面试](../companies/zh/bytedance.md#bytedance-ml-02) · `2025 Q4`
 - [字节跳动 · AI/ML 面试：短视频理解](../companies/zh/bytedance.md#bytedance-ml-03) · `2025 Q4`
+- [字节跳动 · AI Agent 工程师：多模态系统与检索](../companies/zh/bytedance.md#bytedance-ml-04) · `2025 Q1`
 - [城堡投资 (Citadel) · 量化研究技术面试](../companies/zh/citadel.md#citadel-ml-01) · `2025 Q4`
 - [Coinbase · 机器学习工程师评估](../companies/zh/coinbase.md#coinbase-ml-01) · `2026 Q1`
+- [华为 · AI Agent 研发工程师：云平台与模型系统](../companies/zh/huawei.md#huawei-ml-01) · `2024 Q4`
+- [华为 · 大模型工程与算法面试](../companies/zh/huawei.md#huawei-ml-02) · `2024 Q3`
+- [华为 · AI 软件开发工程师：模型训练与工程实践](../companies/zh/huawei.md#huawei-ml-03) · `2024 Q4`
+- [华为 · 大模型算法工程](../companies/zh/huawei.md#huawei-ml-04) · `2025 Q1`
+- [快手 · 大模型评测与分词](../companies/zh/kuaishou.md#kuaishou-ml-01) · `2024 Q3`
+- [快手 · 大模型算法实习生：注意力机制、检索与模型训练](../companies/zh/kuaishou.md#kuaishou-ml-02) · `2025 Q1`
+- [快手 · AI Agent 开发工程师：Agent 架构与评估](../companies/zh/kuaishou.md#kuaishou-ml-03) · `2025 Q1`
+- [快手 · AI 应用开发工程师：RAG、模型部署与算法](../companies/zh/kuaishou.md#kuaishou-ml-04) · `2024 Q4`
+- [快手 · 短视频推荐与大模型应用](../companies/zh/kuaishou.md#kuaishou-ml-05) · `2024 Q4`
 - [领英 · 资深人工智能工程师面试](../companies/zh/linkedin.md#linkedin-ml-01) · `2025 Q4`
+- [美团 · 大模型算法工程师：模型基础与 Agent 系统](../companies/zh/meituan.md#meituan-ml-01) · `2024 Q4`
+- [美团 · 本地生活 Agent 评测](../companies/zh/meituan.md#meituan-ml-02) · `2025 Q1`
+- [美团 · AI/ML 工程师：检索、模型训练与风险识别](../companies/zh/meituan.md#meituan-ml-03) · `2025 Q2`
+- [美团 · AI 应用开发：本地生活与外卖](../companies/zh/meituan.md#meituan-ml-04) · `2025 Q1`
 - [微软 · AI 平台工程师 · 架构面 + 主管面](../companies/zh/microsoft.md#microsoft-ai-platform-01) · `2025 Q4`
 - [微软 · 企业知识检索的 LLM 评估](../companies/zh/microsoft.md#microsoft-ml-01) · `2025 Q3`
 - [OpenAI · 机器学习工程师 · 推理与评测面试](../companies/zh/openai.md#openai-ml-inference-01) · `2025 Q4`
 - [OpenAI · 机器学习工程与助手体验](../companies/zh/openai.md#openai-ml-01) · `2025 Q4`
 - [OpenAI · 人工智能工程师：Transformer 调试与 KV Cache](../companies/zh/openai.md#openai-ml-02) · `2026 Q1`
+- [拼多多 · 机器学习工程师：零售模型训练与评估](../companies/zh/pinduoduo.md#pinduoduo-ml-01) · `2024-2026`
+- [中国平安 · AI/ML 工程师：模型微调与推理](../companies/zh/ping-an.md#ping-an-ml-01) · `2025 Q2`
+- [商汤科技 · 人工智能与自动驾驶模型工程](../companies/zh/sensetime.md#sensetime-ml-01) · `2025 Q2`
+- [赛力斯 · AI Agent 训练、记忆与部署](../companies/zh/seres.md#seres-ml-01) · `2026 Q1`
 - [Snap · 机器学习工程师现场面试：机器学习基础与编程](../companies/zh/snapchat.md#snapchat-ml-01) · `2025 Q4`
 - [Snap · 机器学习与编程面试](../companies/zh/snapchat.md#snapchat-ml-02) · `2026 Q1`
+- [腾讯 · 大模型推理优化](../companies/zh/tencent.md#tencent-ml-01) · `2024 Q3`
+- [腾讯 · 大模型工程与训练系统](../companies/zh/tencent.md#tencent-ml-02) · `2024 Q4`
+- [腾讯 · AI Agent 开发：产品评估、架构与可靠性](../companies/zh/tencent.md#tencent-ml-03) · `2025 Q1`
 - [沃尔玛 · 机器学习系统设计与大语言模型基础](../companies/zh/walmart.md#walmart-ml-01) · `2025 Q4`
 - [Waymo · 机器学习与预测面试](../companies/zh/waymo.md#waymo-ml-01) · `2025 Q4`
+- [小红书 · AI/ML 工程师：创作者趋势研究助手](../companies/zh/xiaohongshu.md#xiaohongshu-ml-01) · `2025-2026`

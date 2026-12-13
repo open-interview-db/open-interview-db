@@ -1,0 +1,179 @@
+company:
+  en: Huawei
+  zh: 华为
+slug: huawei
+region: cn
+sector:
+  en: Telecom, Cloud & Hardware
+  zh: 通信、云服务与硬件
+sessions:
+  - id: huawei-ml-01
+    role_tag: AI/ML
+    period: 2024 Q4
+    title:
+      en: "AI Agent Engineer: Cloud Platform and Model Systems"
+      zh: AI Agent 研发工程师：云平台与模型系统
+    rounds:
+      - name:
+          en: Round 1 · Agents & Cloud Fundamentals
+          zh: 一面 · Agent 与云计算基础
+        questions:
+          en:
+            - What is an AI agent, and which cloud infrastructure operations could it support?
+            - Explain the ReAct framework and how it coordinates reasoning with tool use.
+            - How could a knowledge graph be integrated with a large language model for cloud resource troubleshooting?
+            - How would you briefly trace the development of artificial intelligence?
+            - Implement level-order traversal of a binary tree.
+          zh:
+            - 什么是 AI Agent？它可以支持哪些云基础设施运维场景？
+            - 讲讲 ReAct 框架，以及它如何协调推理与工具调用。
+            - 如何将知识图谱与大模型结合，用于云资源故障排查？
+            - 简要回顾人工智能的发展历程。
+            - 实现二叉树的层序遍历。
+      - name:
+          en: Round 2 · Agent Evaluation & ML Infrastructure
+          zh: 二面 · Agent 评测与模型基础设施
+        questions:
+          en:
+            - Describe a technical challenge you encountered while building a service. How did you solve it?
+            - How would you evaluate an agent that diagnoses cloud storage performance issues, considering task success rate and operational risk?
+            - Explain distributed training and its main scaling challenges.
+            - Compare Huawei Ascend and NVIDIA GPU architectures and their implications for training and deployment.
+            - Implement an LRU cache.
+          zh:
+            - 讲讲你在开发一个服务时遇到的技术难题，你是怎么解决的？
+            - 如何评估一个诊断云存储性能问题的 Agent？请考虑任务成功率和运维风险。
+            - 讲讲分布式训练及其主要扩展难点。
+            - 比较华为昇腾与 NVIDIA GPU 的架构，以及它们对训练和部署的影响。
+            - 实现一个 LRU 缓存。
+      - name:
+          en: Round 3 · Culture & Project Decisions
+          zh: 三面 · 团队文化与项目决策
+        questions:
+          en:
+            - How would you describe Huawei's workplace culture?
+            - A cloud security release is approaching, but the technical design is unresolved. How would you decide what to do next?
+          zh:
+            - 你如何看待华为的企业文化？
+            - 云安全版本发布临近，但技术方案尚未确定，你会如何决策和推进？
+  - id: huawei-ml-02
+    role_tag: AI/ML
+    period: 2024 Q3
+    title:
+      en: Large language model engineering and algorithm interview
+      zh: 大模型工程与算法面试
+    rounds:
+      - name:
+          en: Round 1 · LLM Projects & Fundamentals
+          zh: 一面 · 大模型项目与基础
+        questions:
+          en:
+            - Walk me through an LLM application you helped build. What were you responsible for, and what were the main technical challenges?
+            - How would you add domain knowledge to an LLM for equipment maintenance? Compare the available methods and their tradeoffs.
+            - Explain the principles and differences among prompt tuning, prefix tuning, and adapter tuning for a telecom support model.
+            - How does rotary positional encoding work, and what advantages does it offer for long network incident reports?
+            - What causes vanishing or exploding gradients, and how can you address them when training a fault diagnosis model?
+            - Implement quicksort.
+          zh:
+            - 介绍一个你参与的大模型落地项目，讲清你负责的部分和主要技术难点。
+            - 如何为设备维护场景的大模型注入领域知识？请比较可用方法及其优缺点。
+            - 给电信客服模型做微调时，Prompt Tuning、Prefix Tuning 和 Adapter 各自的原理是什么？三者有什么区别？
+            - 旋转位置编码如何工作？它在处理较长的网络故障报告时有哪些优势？
+            - 训练故障诊断模型时，梯度消失或爆炸的原因是什么？如何解决？
+            - 实现快速排序。
+      - name:
+          en: Round 2 · Transformers & Model Optimization
+          zh: 二面 · Transformer 与模型优化
+        questions:
+          en:
+            - Write the self-attention expression used in a Transformer and explain its terms.
+            - What role does the [CLS] token play in BERT, and how does an attention mask affect processing maintenance records?
+            - Which inference acceleration techniques have you used? Which would suit telecom network analysis?
+            - How can you reduce catastrophic forgetting when adapting a general model to network operations?
+            - Implement heapsort.
+          zh:
+            - 写出 Transformer 中自注意力的表达式，并说明各项含义。
+            - BERT 中的 [CLS] token 有什么作用？Attention mask 如何影响设备维护记录的处理？
+            - 你用过哪些推理加速方法？哪些适合用在电信网络分析里？
+            - 将通用模型适配到网络运维场景时，如何减少灾难性遗忘？
+            - 实现堆排序。
+      - name:
+          en: Round 3 · LLM Platforms & Industry Applications
+          zh: 三面 · 大模型平台与行业应用
+        questions:
+          en:
+            - What do you know about Huawei's LLM ecosystem, and how could it support industrial equipment inspections?
+          zh:
+            - 你对华为的大模型生态了解多少？其能力如何支持工业设备巡检？
+  - id: huawei-ml-03
+    role_tag: AI/ML
+    period: 2024 Q4
+    title:
+      en: "AI Software Engineer: Model Training and Engineering"
+      zh: AI 软件开发工程师：模型训练与工程实践
+    rounds:
+      - name:
+          en: Round 1 · AI & Software Fundamentals
+          zh: 一面 · AI 与软件基础
+        questions:
+          en:
+            - Walk through the stages of training a large language model, from data preparation to evaluation.
+            - Compare LoRA with full fine-tuning. When would you choose each approach?
+            - How would you clean and validate telemetry data collected from cloud infrastructure before using it for model training?
+            - Compare TCP with UDP, then HTTP/1.1 with HTTP/2, including the tradeoffs relevant to streaming device diagnostics.
+            - Reverse a linked list.
+          zh:
+            - 请介绍大模型从数据准备到效果评估的训练流程。
+            - 请比较 LoRA 和全量微调，并说明分别适用于什么场景。
+            - 将云基础设施采集的遥测数据用于模型训练前，你会如何清洗和校验？
+            - 请比较 TCP 与 UDP、HTTP/1.1 与 HTTP/2，并说明它们在设备诊断数据传输中的取舍。
+            - 请反转一个链表。
+      - name:
+          en: Round 2 · Teamwork & Product Knowledge
+          zh: 二面 · 团队协作与产品理解
+        questions:
+          en:
+            - Tell me about a serious setback while shipping a feature. How did you recover?
+            - If your technical approach to improving device fault diagnosis differs from your team lead's, how would you work through the disagreement?
+            - Which Huawei cloud or device offering interests you most, and why?
+          zh:
+            - 讲讲你在交付一个功能时遇到的重大挫折，后来是怎么解决的？
+            - 如果你和组长对设备故障诊断方案的改进方向有分歧，你会怎么沟通并推进？
+            - 你最感兴趣的华为云服务或设备产品是什么？为什么？
+  - id: huawei-ml-04
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: Large language model algorithm engineering
+      zh: 大模型算法工程
+    rounds:
+      - name:
+          en: Round 1 · Neural Networks & Algorithms
+          zh: 一面 · 神经网络基础与算法
+        questions:
+          en:
+            - For a model that classifies equipment faults, explain the Batch Normalization formula and how it affects training.
+            - How does Softmax convert equipment fault scores into probabilities, and how do you make its computation numerically stable?
+            - Explain how the chain rule is used to backpropagate gradients through a neural network.
+            - What do emergent abilities in large language models mean, and how would you distinguish them from effects of scaling or evaluation?
+            - Generate all permutations of a list of distinct integers.
+          zh:
+            - 用神经网络识别设备故障时，Batch Normalization 的公式是什么？它会怎样影响训练？
+            - Softmax 如何把设备故障分类得分转换为概率？怎样保证计算的数值稳定性？
+            - 神经网络如何利用链式法则反向传播梯度？
+            - 你如何理解大模型的涌现能力？怎样判断它是真正的涌现，而非规模扩大或评测方式带来的现象？
+            - 给定一个由互不相同整数构成的列表，生成它的所有排列。
+      - name:
+          en: Round 2 · Model Training & Agent Design
+          zh: 二面 · 模型训练与 Agent 设计
+        questions:
+          en:
+            - Sketch an LSTM cell and explain the role of each gate.
+            - What technical characteristics of Huawei's large language models would you consider when selecting one for an enterprise application?
+            - How would you diagnose and address instability during large language model training?
+            - Design an agent that helps telecom operators diagnose network faults using equipment telemetry and maintenance records. How would it retrieve evidence, recommend actions, and handle uncertainty?
+          zh:
+            - 画出 LSTM 单元结构，并说明各个门的作用。
+            - 为企业应用选型时，你会关注华为大模型的哪些技术特点？
+            - 如何定位并处理大模型训练过程中的不稳定问题？
+            - 给电信运营商设计一个网络故障诊断 Agent。它怎么从设备遥测数据和维修记录中查找依据、推荐处置措施，并处理不确定的情况？

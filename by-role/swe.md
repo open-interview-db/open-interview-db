@@ -15,6 +15,8 @@
 - [Akuna Capital · Software Engineering Online Assessment](../companies/akuna-capital.md#akuna-capital-swe-02) · `2025 Q3`
 - [Akuna Capital · Software engineering phone screen](../companies/akuna-capital.md#akuna-capital-swe-03) · `2025 Q4`
 - [Alibaba · Java Backend Engineer · Round 1 + Round 2](../companies/alibaba.md#alibaba-swe-java-01) · `2026 Q1`
+- [Alibaba · AI agent development and software engineering](../companies/alibaba.md#alibaba-swe-01) · `2025 Q1`
+- [Alibaba · Agent application engineering interview](../companies/alibaba.md#alibaba-swe-02) · `2025 Q1`
 - [Amazon · Software Development Engineer · Onsite Loop](../companies/amazon.md#amazon-swe-fulfillment-01) · `2026 Q1`
 - [Amazon · Senior Software Engineer · Design + Bar Raiser](../companies/amazon.md#amazon-swe-delivery-01) · `2025-2026`
 - [Amazon · Software Engineer interview on customer support and organizational hierarchies](../companies/amazon.md#amazon-swe-01) · `2025 Q3`
@@ -307,6 +309,8 @@
 - [Akuna Capital · 软件工程在线测评](../companies/zh/akuna-capital.md#akuna-capital-swe-02) · `2025 Q3`
 - [Akuna Capital · 软件工程电话初筛](../companies/zh/akuna-capital.md#akuna-capital-swe-03) · `2025 Q4`
 - [阿里巴巴 · Java 后端开发（社招）· 一面 + 二面](../companies/zh/alibaba.md#alibaba-swe-java-01) · `2026 Q1`
+- [阿里巴巴 · AI Agent 开发与软件工程](../companies/zh/alibaba.md#alibaba-swe-01) · `2025 Q1`
+- [阿里巴巴 · Agent 应用开发面试](../companies/zh/alibaba.md#alibaba-swe-02) · `2025 Q1`
 - [亚马逊 · 软件开发工程师 · 现场面试](../companies/zh/amazon.md#amazon-swe-fulfillment-01) · `2026 Q1`
 - [亚马逊 · 高级软件工程师 · 设计面 + Bar Raiser 面试](../companies/zh/amazon.md#amazon-swe-delivery-01) · `2025-2026`
 - [亚马逊 · 软件工程师面试：客户支持与组织层级](../companies/zh/amazon.md#amazon-swe-01) · `2025 Q3`

@@ -59,3 +59,219 @@ sessions:
             - "周末发券后单量涨了，怎么扣掉本来就会下的订单，算出补贴的实际 ROI？"
             - "免配送费后转化率涨了，但五公里以外的订单也多了。考虑配送成本，你会把免配送费的范围定在几公里内？"
             - "全市其他地方单量没变，只有一个区的午高峰订单大跌，看哪些数据能分清是需求少了还是骑手不够？"
+  - id: meituan-ml-01
+    role_tag: AI/ML
+    period: 2024 Q4
+    title:
+      en: "LLM algorithm engineer: model fundamentals and agent systems"
+      zh: 大模型算法工程师：模型基础与 Agent 系统
+    rounds:
+      - name:
+          en: Screening · Model Fundamentals & Coding
+          zh: 初筛 · 模型基础与编程
+        questions:
+          en:
+            - How does self-attention combine information across tokens, and what determines each token's contribution to the output?
+            - "Two Sum: return the indices of two array elements whose values add up to a target."
+          zh:
+            - 自注意力如何整合不同位置的信息？模型依据什么计算各位置对输出的影响？
+            - 两数之和：给定数组和目标值，返回相加等于目标值的两个元素下标。
+      - name:
+          en: Round 1 · Model Architecture & Inference
+          zh: 一面 · 模型架构与推理
+        questions:
+          en:
+            - Describe a language model system you built, including its architecture choices and the engineering work you personally delivered.
+            - Compare positional encoding approaches for long-context document models. Explain how rotary position embeddings encode relative position and handle context extension.
+            - Compare MHA, MQA, and GQA for serving conversational models. How does GQA reduce KV cache costs while preserving model quality?
+            - Explain scaling laws for training multimodal assistants and how you distinguish a genuine capability transition from gradual improvement.
+            - Which decoding strategies can generate responses from a language model, and how do their quality, diversity, and latency tradeoffs differ?
+            - Design a high-throughput reservation queue for limited appointment slots. How would you handle bursts, ordering, duplicate requests, and recovery after a worker failure?
+          zh:
+            - 请介绍一个你参与搭建的语言模型系统，说明架构取舍，并讲清你亲自完成的工程工作。
+            - 面向长文档模型，比较不同的位置编码方案。请说明旋转位置编码如何表示相对位置，以及怎样扩展上下文长度。
+            - 对话模型推理时，MHA、MQA 和 GQA 有什么区别？GQA 怎么在降低 KV Cache 开销的同时兼顾模型效果？
+            - 讲讲多模态助手训练中的 Scaling Law。怎么判断模型能力是突然跃升，还是逐步提升？
+            - 语言模型有哪些生成解码方法？它们在输出质量、多样性和延迟上各有什么取舍？
+            - 为限量预约时段设计一个高吞吐排队系统。如何处理流量突增、排队顺序、重复请求，以及工作进程故障后的恢复？
+      - name:
+          en: Round 2 · Agent Systems & Networking
+          zh: 二面 · Agent 系统与网络
+        questions:
+          en:
+            - What are the main components of an LLM agent? Explain how a ReAct-style loop combines reasoning steps with external actions.
+            - How would you implement tool calling for a travel-planning assistant and improve selection accuracy when several tools have similar descriptions?
+            - How could an agent help users compare and book local leisure activities? Walk through a concrete example and describe the data and permissions it would need.
+            - Design a multi-agent research workflow in which agents gather, verify, and summarize market information. How would they divide work, share state, and resolve conflicting results?
+            - Walk through TCP connection establishment and teardown. Why can closing a connection require four segments?
+            - Given a string, return the length of the longest substring without repeated characters.
+          zh:
+            - 基于大模型的 Agent 通常由哪些部分组成？ReAct 循环怎么把推理和外部操作串起来？
+            - 为旅行规划助手实现工具调用：当多个工具的描述相近时，怎样提高工具选择准确率？
+            - Agent 怎么帮用户比较和预订本地休闲活动？讲一个具体流程，说明需要哪些数据和操作权限。
+            - 设计一个多 Agent 市场调研流程，分别负责收集、核验和汇总信息。各个 Agent 怎么分工、共享状态和处理结论冲突？
+            - 请说明 TCP 建立连接和释放连接的过程。关闭连接为什么可能需要四个报文段？
+            - 给定一个字符串，求不含重复字符的最长连续子串的长度。
+      - name:
+          en: Round 3 · AI Strategy & Project Leadership
+          zh: 三面 · AI 战略与项目推进
+        questions:
+          en:
+            - How would you assess Meituan's AI strategy, and where could large models create the most value across its services?
+            - You are leading an AI assistant project for local activity discovery. How would you define the goal, validate demand, choose an approach, and coordinate delivery through launch?
+          zh:
+            - 你如何评估美团的 AI 战略？大模型在哪些业务环节最有可能创造价值？
+            - 如果由你负责本地活动发现助手项目，你会怎样明确目标、验证需求、选择技术方案，并协调团队推进上线？
+  - id: meituan-ml-02
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: AI agent evaluation for local service workflows
+      zh: 本地生活 Agent 评测
+    rounds:
+      - name:
+          en: Round 1 · Agent Evaluation
+          zh: 一面 · Agent 评测方案
+        questions:
+          en:
+            - What dimensions would you evaluate for an AI agent helping merchants resolve delivery issues, and why?
+            - How would you build an evaluation plan for an agent that answers questions about service fees? Give a concrete example.
+            - How would you measure whether an agent handles different local service workflows reliably?
+            - After a new agent for restaurant menu updates launches, satisfaction falls by 5%. How would you investigate the cause?
+            - Given a string of parentheses, square brackets, and braces, check whether they are correctly paired and nested.
+          zh:
+            - 评测一个协助商家处理配送异常的 Agent，你会考察哪些维度，为什么？
+            - 如何为解答服务费问题的 Agent 制定评测方案？请给出一个具体例子。
+            - 怎样衡量 Agent 能否稳定处理不同的本地生活业务流程？
+            - 帮餐厅更新菜单的 Agent 上线后，满意度下降了 5%。你会怎么定位原因？
+            - 给定一个包含圆括号、方括号和花括号的字符串，判断括号是否正确配对和嵌套。
+      - name:
+          en: Round 2 · Evaluation Tools & Project Review
+          zh: 二面 · 评测工具与项目复盘
+        questions:
+          en:
+            - Which Linux commands would you use to inspect a service process and monitor GPU utilization while running an agent evaluation job?
+            - Which testing frameworks have you used, and how would you apply one to regression testing for a merchant-facing agent?
+            - How would you reduce subjectivity when reviewers judge whether an agent's responses to courier delay reports are helpful?
+            - Describe a work initiative that did not meet its goal, what you learned, and what you changed afterward.
+          zh:
+            - 运行 Agent 评测任务时，你会用哪些 Linux 命令查看服务进程和 GPU 利用率？
+            - 你用过哪些测试框架？会怎样把其中一种用于商家端 Agent 的回归测试？
+            - 人工评审 Agent 对骑手延误反馈的回复时，怎么减少评审员在判断回复是否有帮助时的主观偏差？
+            - 讲一次工作中没达到预期目标的经历。你学到了什么，后来做了哪些调整？
+  - id: meituan-ml-03
+    role_tag: AI/ML
+    period: 2025 Q2
+    title:
+      en: "AI/ML Engineer: Retrieval, model training, and risk detection"
+      zh: AI/ML 工程师：检索、模型训练与风险识别
+    rounds:
+      - name:
+          en: Round 1 · Retrieval, Modeling & Training Infrastructure
+          zh: 一面 · 检索、建模与训练基础设施
+        questions:
+          en:
+            - Walk me through a recommendation project you worked on. What problem did you tackle, how did you approach it, and what were the results?
+            - Where would you store embeddings for a restaurant and merchant knowledge base? What would guide your choice?
+            - Compare LanceDB, Milvus, FAISS, and ChromaDB for a restaurant discovery retrieval workload.
+            - Which embedding models and rerankers would you consider for dish search? How would you select candidates and evaluate which combination performs best?
+            - How would you determine whether fine-tuning a dish search model improved its performance?
+            - How would you detect suspicious or prohibited merchant subsidy transactions?
+            - How would you evaluate that detector when some suspicious cases are absent from the labels, and how would you address low recall?
+            - Which metrics would you use for gradient boosting, random forests, SVM, PCA, and K-means? Which results are directly comparable?
+            - How would you use those evaluation results to decide what to improve in a merchant risk model?
+            - How would you build business trust in a model's findings, and iterate after operations staff report that it misses a type of suspicious merchant activity?
+            - How does DeepSpeed accelerate distributed multi-GPU training, and which parallelism techniques does it use?
+            - How do separate GPU servers communicate during distributed model training?
+            - Explain FlashAttention and how it reduces memory use during long-context restaurant review processing.
+            - Which unsupervised learning algorithms would you use to cluster restaurants or analyze customer behavior?
+            - Explain how a Transformer processes a sequence of customer actions.
+            - How would you optimize a Transformer used to predict demand across restaurants?
+            - What is a KV cache, and how does it speed up autoregressive generation of restaurant service summaries?
+          zh:
+            - 讲讲你做过的一个推荐优化项目。要解决什么问题，用了什么方法，结果怎么样？
+            - 餐厅和商家知识库的向量数据存在哪里合适？选型时会考虑哪些因素？
+            - 针对餐厅搜索场景，比较一下 LanceDB、Milvus、FAISS 和 ChromaDB。
+            - 做菜品搜索时，你会考虑哪些向量模型和重排模型？怎么选型，怎么评出效果最好的组合？
+            - 怎么判断菜品搜索模型微调后确实有提升？
+            - 怎么识别商家补贴交易中的可疑或违规行为？
+            - 如果标注数据漏掉了一些可疑案例，怎么评估识别效果并改善召回率？
+            - 梯度提升、随机森林、SVM、PCA 和 K-means 分别适合用哪些指标评估？哪些结果可以直接比较？
+            - 如何根据评估结果决定下一步优化商家风控模型的方向？
+            - 怎样让业务团队信任模型结论？如果运营反馈模型漏掉了一类可疑商家活动，你会怎么迭代？
+            - DeepSpeed 如何加速多卡分布式训练？它用了哪些并行策略？
+            - 多台 GPU 服务器在分布式模型训练中如何通信？
+            - 解释 FlashAttention，并说明它如何降低处理长餐厅评论时的显存占用。
+            - 餐厅聚类或顾客行为分析中，可以用哪些无监督学习算法？
+            - 解释 Transformer 如何处理顾客行为序列。
+            - 如何优化用于预测各餐厅需求的 Transformer？
+            - 什么是 KV Cache？用自回归模型生成餐厅服务摘要时，它怎么加速推理？
+      - name:
+          en: Round 2 · Fine-Tuning, Vision & Merchant Risk
+          zh: 二面 · 微调、视觉识别与商家风控
+        questions:
+          en:
+            - Describe a question-answering model you fine-tuned. What problem did it solve, and where was it useful?
+            - How does fine-tuning differ from RAG for restaurant policy answers, and when would you choose fine-tuning over RAG?
+            - How would you evaluate whether a fine-tuned model gives good or poor answers about restaurant policies?
+            - How would you improve a vision model that detects damaged food delivery packaging?
+            - How would you turn operations staff's knowledge of prohibited merchant subsidy activity into training data and an anti-abuse model?
+            - How would you explain an anti-abuse model's decisions to operations staff?
+            - Would you model each subsidy transaction independently or represent a merchant's sequence of transactions? How would you encode that sequence?
+            - How would you use a graph neural network to detect coordinated abuse among restaurants, couriers, and customer accounts?
+            - How would you encode customer profiles and behavioral tags as model inputs for restaurant recommendations?
+            - How would you assess a merchant risk model's accuracy and decide which changes could improve it?
+            - Given a list of strings, find their longest common prefix; return an empty string if there is none.
+          zh:
+            - 讲讲你做过的一个问答模型微调项目。它解决了什么问题，适用于什么场景？
+            - 针对餐厅规则问答，微调和 RAG 有什么区别？什么情况下会选微调而不是 RAG？
+            - 如何评估微调模型对餐厅规则问题的回答质量？
+            - 如何优化识别外卖包装破损的视觉模型？
+            - 如何把运营人员对商家补贴违规行为的经验转成训练数据和反作弊模型？
+            - 如何向运营人员解释反作弊模型的判断依据？
+            - 补贴交易应该逐笔建模，还是表示为商家的连续交易序列？如何编码这个序列？
+            - 如何用图神经网络识别餐厅、骑手和顾客账号之间的协同作弊？
+            - 如何把顾客画像和行为标签编码成餐厅推荐模型的输入？
+            - 如何评估商家风控模型的准确率，并判断哪些调整能改善效果？
+            - 给定一组字符串，找出它们的最长公共前缀；如果没有公共前缀，返回空字符串。
+  - id: meituan-ml-04
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: "AI Application Development: Local Services and Delivery"
+      zh: AI 应用开发：本地生活与外卖
+    rounds:
+      - name:
+          en: Round 1 · AI Architecture & Ranking
+          zh: 一面 · AI 应用架构与排序
+        questions:
+          en:
+            - How would you architect an LLM application that helps users discover nearby repair services, including its main components and data flow?
+            - How would you evaluate a RAG system that answers questions about service providers, covering retrieval quality and answer quality?
+            - How would you reduce repetitive answers from an LLM assistant while preserving accuracy and consistency?
+            - How do you understand context engineering, and how would you select and organize context for an assistant handling local service queries?
+            - How would you implement a Redis distributed lock for a service-provider booking workflow, and what failure modes and limitations would you address?
+            - Design a Top-K leaderboard that returns the highest-scoring service providers as scores change.
+          zh:
+            - 设计一个帮用户查找附近维修服务的大模型应用。有哪些主要组件，数据怎么流转？
+            - 如何评估回答服务商相关问题的 RAG 系统？请分别说明检索质量和答案质量的评估方法。
+            - 怎么减少大模型助手的重复回答，同时保证答案准确、一致？
+            - 你如何理解上下文工程？如何为处理本地服务咨询的助手筛选和组织上下文？
+            - 如何为服务商预约流程实现 Redis 分布式锁？需要考虑哪些故障模式和局限？
+            - 设计一个服务商排行榜，分数动态变化时，怎么查出得分最高的 K 家服务商？
+      - name:
+          en: Round 2 · AI Safety & Java Fundamentals
+          zh: 二面 · AI 安全与 Java 基础
+        questions:
+          en:
+            - What is the most valuable LLM application for a local services platform, and how would you justify its value?
+            - How would you keep an agent safe when it handles merchant refund and complaint inquiries, including limiting actions and handling uncertain cases?
+            - How do G1 and ZGC differ in their collection approach and latency tradeoffs, and when would you choose each?
+            - Which Spring Boot annotations would you use to define a REST endpoint, inject dependencies, and manage application configuration?
+            - Given a set of time intervals for service availability, merge all overlapping intervals.
+          zh:
+            - 你认为大模型在本地生活平台最有价值的应用是什么？你会如何论证它的价值？
+            - 如何保障处理商家退款和投诉咨询的 Agent 安全？请说明如何限制操作并处理不确定情况。
+            - G1 和 ZGC 在垃圾回收方式及延迟取舍上有什么区别？分别适用于什么场景？
+            - 定义 REST 接口、注入依赖和管理应用配置时，常用哪些 Spring Boot 注解？
+            - 给定一组服务可用时间区间，合并所有重叠区间。

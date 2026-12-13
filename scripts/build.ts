@@ -11,7 +11,8 @@ const generatedAt = "2026-12-12T00:00:00.000Z";
 const indexOrder = [
   "openai", "anthropic", "stripe", "meta", "google", "amazon", "microsoft", "apple",
   "uber", "doordash", "databricks", "airbnb", "coinbase", "capital-one",
-  "bytedance", "alibaba", "tencent", "meituan",
+  "bytedance", "alibaba", "tencent", "meituan", "pinduoduo", "xiaohongshu", "ant-group",
+  "huawei", "kuaishou", "baidu", "byd", "sensetime", "ping-an", "seres",
   "mbb-consulting", "wall-street-ib", "b2b-saas-sales", "hr-and-career",
 ];
 

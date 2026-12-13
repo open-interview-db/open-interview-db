@@ -1,0 +1,200 @@
+company:
+  en: Ant Group
+  zh: 蚂蚁集团
+slug: ant-group
+region: cn
+sector:
+  en: Fintech & Digital Payments
+  zh: 金融科技与数字支付
+sessions:
+  - id: ant-group-ml-01
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: AI Agent Platform Engineering for Digital Payments
+      zh: 数字支付场景下的 AI Agent 平台工程
+    rounds:
+      - name:
+          en: Round 1 · Agent Design & Inference
+          zh: 一面 · Agent 设计与模型推理
+        questions:
+          en:
+            - How do you define an AI agent, and what capabilities should an agent for a digital wallet support?
+            - How does function calling work, from model output through tool execution and result handling?
+            - How would you coordinate multiple agents handling customer support for a digital wallet?
+            - How does PagedAttention in vLLM manage the KV cache, and what problem does it solve?
+            - Given the bar heights of a histogram, find the area of its largest rectangle.
+          zh:
+            - 你怎么理解 AI Agent？面向数字钱包服务的 Agent 应具备哪些能力？
+            - 讲讲 Function Calling 的完整流程，从模型生成调用请求到工具执行，再到返回结果的处理。
+            - 如果要让多个 Agent 协作处理钱包客服任务，你会怎么设计？
+            - vLLM 中的 PagedAttention 如何管理 KV Cache，解决了什么问题？
+            - 给定柱状图中各柱的高度，求图中最大矩形的面积。
+      - name:
+          en: Round 2 · Agent Memory & Retrieval
+          zh: 二面 · Agent 记忆与检索
+        questions:
+          en:
+            - In a travel booking assistant, how would you resolve conflicting facts in its long-term memory?
+            - For a multilingual merchant support assistant, how would you choose between RAG and fine-tuning, and when would you use each?
+            - If a product catalog retriever and reranker assign nearly identical scores to poor matches, how would you improve ranking reliability?
+            - How would you secure an agent that helps small businesses reconcile invoices and payments?
+            - How would you modify the loss function to improve expert load balance in a mixture-of-experts model?
+          zh:
+            - 在旅行预订助手中，长期记忆里的信息互相冲突时，你会怎么处理？
+            - 面向多语言商户客服，RAG 和微调该怎么选，分别适合什么情况？
+            - 商品目录检索器和重排模型对不相关结果打分很接近时，怎么提高排序可靠性？
+            - 如果 Agent 帮助小微商户核对发票和收付款，你会如何保障安全？
+            - 怎么调整 MoE 的损失函数，让各个专家的负载更均衡？
+      - name:
+          en: Round 3 · Financial Agents & Platform Architecture
+          zh: 三面 · 金融 Agent 与平台架构
+        questions:
+          en:
+            - How do you see AI agents developing in personal finance and household budgeting?
+            - How would you build an agent platform from scratch for a digital banking service, including its core services and deployment architecture?
+          zh:
+            - 你怎么看 AI Agent 在个人理财和家庭预算管理领域的发展？
+            - 如果从零搭建面向数字银行服务的 Agent 平台，你会如何设计核心服务和部署架构？
+  - id: ant-group-ml-02
+    role_tag: AI/ML
+    period: 2024 Q4
+    title:
+      en: Large language models for intelligent finance
+      zh: 智能金融大模型算法
+    rounds:
+      - name:
+          en: Round 1 · Projects & Retrieval
+          zh: 一面 · 项目经历与检索
+        questions:
+          en:
+            - Walk me through an LLM project you know well. What were the goals, design choices, and results?
+            - How would you improve a RAG system for financial disclosures? What would you change if retrieval precision were low?
+            - Explain BM25 and how it ranks passages in a financial document search system.
+            - Compare MHA, MQA, and GQA in attention computation and key-value cache use.
+            - Compare dense and mixture-of-experts models, and explain how routing selects experts for financial text.
+            - Given an integer array, find all unique triplets that sum to zero, using distinct indices within each triplet.
+          zh:
+            - 介绍一个你熟悉的大模型项目，讲讲项目目标、技术方案和最终效果。
+            - 金融公告问答的 RAG 系统怎么提升效果？检索精度不够时，你会怎么优化？
+            - 讲解 BM25 原理，以及它如何为金融文档检索结果排序。
+            - 比较 MHA、MQA 和 GQA 在注意力计算与 KV 缓存使用上的区别。
+            - 比较 Dense 模型和 MoE 模型，并说明金融文本场景下如何通过路由选择专家。
+            - 给定一个整数数组，找出所有和为零且不重复的三元组，每个下标最多用一次。
+      - name:
+          en: Round 2 · LLM Fine-Tuning & Alignment
+          zh: 二面 · 大模型微调与对齐
+        questions:
+          en:
+            - How would you initialize the A and B matrices when fine-tuning a financial assistant with LoRA? Explain how LoRA works and why you chose that initialization.
+            - When would you use SFT versus reinforcement learning to improve a financial assistant's responses?
+            - Explain and compare DPO, PPO, and GRPO, and write the DPO loss function for aligning a financial assistant.
+            - Does a larger SFT dataset always improve a financial model? Explain how scaling laws inform the tradeoff.
+            - How would you mitigate catastrophic forgetting when fine-tuning a model on financial terminology and tasks?
+          zh:
+            - 给金融助手做 LoRA 微调时，A、B 矩阵怎么初始化？结合 LoRA 的原理解释一下。
+            - 提升金融助手回答效果时，哪些场景适合用 SFT，哪些适合用强化学习？
+            - 讲解并比较 DPO、PPO 和 GRPO 的原理，并写出金融助手对齐任务中的 DPO 损失函数。
+            - SFT 数据集越大，金融模型效果就一定越好吗？结合 Scaling Law 说明其中的权衡。
+            - 针对金融术语和任务进行微调时，如何缓解灾难性遗忘？
+      - name:
+          en: Round 3 · Model Evaluation & Career Goals
+          zh: 三面 · 模型评测与职业规划
+        questions:
+          en:
+            - What strengths would you bring to a financial LLM team, and where would you need to improve?
+            - How would you evaluate a large language model for financial analysis across factuality, safety, and task performance?
+            - How would you plan your development over the next five years in a financial AI role?
+          zh:
+            - 加入金融大模型研发团队，你能带来哪些优势，还需要补足哪些能力？
+            - 如何从事实准确性、安全性和任务效果等方面评估金融分析大模型？
+            - 未来五年，你计划如何在金融 AI 岗位上发展？
+  - id: ant-group-ml-03
+    role_tag: AI/ML
+    period: 2024 Q3
+    title:
+      en: LLM Inference Optimization Engineer
+      zh: 大模型算法工程师（推理加速）
+    rounds:
+      - name:
+          en: Round 1 · Inference Fundamentals
+          zh: 一面 · 推理优化基础
+        questions:
+          en:
+            - What is a KV cache, and why is it needed during autoregressive generation?
+            - What methods can compress a KV cache, and what tradeoffs do they introduce?
+            - What are the three ZeRO stages in DeepSpeed, and how does each reduce training memory?
+            - How do pre-norm and post-norm differ in transformer blocks, and why is pre-norm commonly used?
+            - Given an array of bar heights, compute how much rainwater it traps.
+          zh:
+            - 什么是 KV Cache？自回归生成时为什么需要它？
+            - KV Cache 有哪些压缩方法？各自会带来什么取舍？
+            - DeepSpeed ZeRO 的三个阶段分别是什么？各自如何降低训练显存占用？
+            - Transformer 模块中的 Pre-norm 和 Post-norm 有什么区别？为什么现在更常用 Pre-norm？
+            - 给定一组柱子的高度，计算它们能接住多少雨水。
+      - name:
+          en: Round 2 · Inference & Distributed Training
+          zh: 二面 · 模型推理与分布式训练
+        questions:
+          en:
+            - How does FlashAttention reduce memory traffic while computing attention?
+            - How does speculative decoding use a draft model to speed up generation, and how are draft tokens verified?
+            - How would you train a 70B model across multiple GPUs, balancing parallelism, memory use, and communication overhead?
+            - For a real-time merchant risk model served on GPUs, how would you investigate and improve inference latency and throughput under memory constraints?
+          zh:
+            - FlashAttention 如何在计算注意力时减少显存读写？
+            - 投机解码如何利用草稿模型加速生成？草稿 token 如何验证？
+            - 如何在多张 GPU 上训练 70B 模型，并平衡并行策略、显存占用和通信开销？
+            - 面向实时商户风险识别的 GPU 推理服务，如何在显存受限时定位并优化延迟和吞吐量？
+  - id: ant-group-ml-04
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: Anti-Money Laundering Machine Learning
+      zh: 反洗钱机器学习
+    rounds:
+      - name:
+          en: Round 1 · Machine Learning & Coding
+          zh: 一面 · 机器学习与编程
+        questions:
+          en:
+            - Explain how gradient-boosted decision trees build an ensemble and improve predictive performance.
+            - How would you apply a large language model to detect suspicious merchant activity while controlling false positives?
+            - How do self-attention and cross-attention differ in Transformer models, and when would you use each?
+            - How would you implement a simple hidden Markov model in Python to identify suspicious transaction sequences?
+            - Given an integer array, return the length of its longest strictly increasing subsequence.
+          zh:
+            - 请解释梯度提升决策树如何构建集成模型并提升预测效果。
+            - 如何将大模型用于识别可疑商户行为，同时控制误报？
+            - Transformer 中的自注意力和交叉注意力有什么区别，分别适用于什么场景？
+            - 如何用 Python 实现一个简单的隐马尔可夫模型，用于识别可疑交易序列？
+            - 给定一个整数数组，返回其最长严格递增子序列的长度。
+  - id: ant-group-ml-05
+    role_tag: AI/ML
+    period: 2024-2026
+    title:
+      en: AI/ML fundamentals and model training
+      zh: 机器学习基础与模型训练
+    rounds:
+      - name:
+          en: Round 1 · Algorithms & Coding
+          zh: 一面 · 算法与编程
+        questions:
+          en:
+            - How would you determine whether a binary tree is symmetric around its root?
+          zh:
+            - 如何判断一棵二叉树是否关于根节点对称？
+      - name:
+          en: Round 2 · Modeling & Training
+          zh: 二面 · 建模与训练
+        questions:
+          en:
+            - For payment fraud detection, how do classification and regression differ in their prediction targets and outputs?
+            - For transaction risk segmentation, what algorithms could you use, and what challenges arise when assigning risk categories?
+            - When training a transaction anomaly model, how does gradient descent update the model parameters?
+            - When predicting repayment behavior from account activity, how would using a traditional ML model differ from using a deep neural network?
+          zh:
+            - 在支付欺诈识别中，分类和回归的预测目标与输出结果有什么区别？
+            - 对交易风险进行分层时，可以选用哪些算法？划分风险类别会遇到什么困难？
+            - 训练交易异常识别模型时，梯度下降如何更新模型参数？
+            - 用账户活动数据预测还款行为，选传统机器学习模型和选深度神经网络有什么不同？

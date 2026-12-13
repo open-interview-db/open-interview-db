@@ -312,3 +312,21 @@
 **First round: creator marketplace safety cases**
 1. For a creator marketplace moderation model, which short-term user-level metrics would you use in an A/B test to detect changes in user experience, given that fraudulent listings are uncommon?
 2. How would you evaluate whether a creator support chatbot's knowledge base provides accurate and useful answers?
+
+---
+
+## <a name="bytedance-ml-04"></a>AI Agent Engineer: Multimodal Systems and Retrieval
+`2025 Q1` · `AI/ML`
+
+**Round 1 · AI Agent Technical**
+1. How would you structure a multimodal model that helps creators search and organize short-video assets? Explain the roles of its vision, audio, and language components.
+2. How would you store and use a creator's text, image, and video preferences for personalized asset recommendations while controlling access and retention?
+3. Design a retrieval-augmented assistant that answers creator questions using internal editing guides. Walk through ingestion, indexing, retrieval, and answer generation.
+4. How would you adapt a large language model to recognize editing commands with LoRA, and how does QLoRA reduce training memory?
+5. How would you evaluate whether an assistant that suggests edits is useful? Choose metrics that balance suggestion quality, creator effort, and latency.
+6. How would you search a short-video library using both visuals and speech? Explain how you would index the clips and rank the results.
+7. How would you connect a retrieval-augmented assistant to editing tools through MCP, and what responsibilities would each component have?
+8. How would you handle long creator conversations and large collections of reference material when they exceed the model's context window?
+9. How would you choose an agent framework for a creator editing assistant? Explain the tradeoffs among orchestration, tool integration, and observability.
+10. How do A2A and MCP differ, and when would you use each to connect editing assistants with other agents and tools?
+11. How would you use AI coding tools to build a subtitle review feature, and verify generated code for correctness, security, and maintainability?
