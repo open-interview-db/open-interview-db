@@ -2,6 +2,7 @@ company:
   en: Nvidia
   zh: 英伟达
 slug: nvidia
+region: global
 sector:
   en: Semiconductors & AI Computing
   zh: 芯片与 AI 算力

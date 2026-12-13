@@ -12,6 +12,8 @@ Open Interview DB has interview sessions for software engineers, product manager
 
 53 companies and industry groups · 413 sessions · 1277 questions
 
+### Global & US
+
 | Company | Sector | Sessions | Questions |
 | --- | --- | --- | --- |
 | [OpenAI](companies/openai.md) | AI Research Lab | 22 | 53 |
@@ -28,14 +30,6 @@ Open Interview DB has interview sessions for software engineers, product manager
 | [Airbnb](companies/airbnb.md) | Travel & Lodging | 6 | 20 |
 | [Coinbase](companies/coinbase.md) | Digital Assets | 10 | 32 |
 | [Capital One](companies/capital-one.md) | Consumer Banking | 15 | 54 |
-| [ByteDance](companies/bytedance.md) | Social & Short Video | 26 | 89 |
-| [Alibaba](companies/alibaba.md) | E-commerce & Cloud Computing | 2 | 10 |
-| [Tencent](companies/tencent.md) | Messaging & Social Platforms | 2 | 11 |
-| [Meituan](companies/meituan.md) | Local Services & Food Delivery | 2 | 10 |
-| [McKinsey / BCG / Bain](companies/mbb-consulting.md) | Management Consulting | 3 | 12 |
-| [Wall Street IB](companies/wall-street-ib.md) | Investment Banking & Private Equity | 2 | 10 |
-| [B2B SaaS Sales](companies/b2b-saas-sales.md) | Enterprise Software | 3 | 11 |
-| [HR & Career](companies/hr-and-career.md) | Recruiting & Compensation | 2 | 9 |
 | [Akuna Capital](companies/akuna-capital.md) | Quantitative Trading | 4 | 8 |
 | [Applied Intuition](companies/applied-intuition.md) | Autonomous Vehicle Software | 6 | 11 |
 | [Atlassian](companies/atlassian.md) | Developer & Collaboration SaaS | 2 | 4 |
@@ -68,6 +62,24 @@ Open Interview DB has interview sessions for software engineers, product manager
 | [Walmart](companies/walmart.md) | Retail & E-commerce | 4 | 29 |
 | [Waymo](companies/waymo.md) | Autonomous Driving | 2 | 4 |
 
+### China tech & AI
+
+| Company | Sector | Sessions | Questions |
+| --- | --- | --- | --- |
+| [ByteDance](companies/bytedance.md) | Social & Short Video | 26 | 89 |
+| [Alibaba](companies/alibaba.md) | E-commerce & Cloud Computing | 2 | 10 |
+| [Tencent](companies/tencent.md) | Messaging & Social Platforms | 2 | 11 |
+| [Meituan](companies/meituan.md) | Local Services & Food Delivery | 2 | 10 |
+
+### Industry & cross-company
+
+| Company | Sector | Sessions | Questions |
+| --- | --- | --- | --- |
+| [McKinsey / BCG / Bain](companies/mbb-consulting.md) | Management Consulting | 3 | 12 |
+| [Wall Street IB](companies/wall-street-ib.md) | Investment Banking & Private Equity | 2 | 10 |
+| [B2B SaaS Sales](companies/b2b-saas-sales.md) | Enterprise Software | 3 | 11 |
+| [HR & Career](companies/hr-and-career.md) | Recruiting & Compensation | 2 | 9 |
+
 ## By role
 
 [SWE](by-role/swe.md) · [AI/ML](by-role/ai-ml.md) · [Frontend](by-role/frontend.md) · [Data](by-role/data.md) · [PM](by-role/pm.md) · [Behavioral](by-role/behavioral.md) · [Consulting](by-role/consulting.md) · [Finance](by-role/finance.md) · [Sales](by-role/sales.md) · [HR](by-role/hr.md)
@@ -99,7 +111,7 @@ With Node.js 22, run `npm ci` once in the repository root. Add this configuratio
 
 | Tool | Example |
 | --- | --- |
-| `list_companies` | `{}` |
+| `list_companies` | `{"region":"global"}` |
 | `get_company_sessions` | `{"slug":"openai","role_tag":"SWE","period":"2026 Q1","lang":"en"}` |
 | `search_sessions` | `{"query":"webhook","company":"stripe","limit":3}` |
 

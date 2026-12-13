@@ -2,6 +2,7 @@ company:
   en: Microsoft
   zh: 微软
 slug: microsoft
+region: global
 sector:
   en: Software & Cloud
   zh: 软件与云服务

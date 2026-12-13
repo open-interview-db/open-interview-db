@@ -53,10 +53,10 @@ test("lookup intersects role and period, projecting every localized field withou
 });
 
 test("search combines terms across rounds and matches only the requested language and filters", () => {
-  const { slug, company, sector, sessions } = getCompanySessions(companies, { ...lookup, slug: "openai" });
+  const { slug, region, company, sector, sessions } = getCompanySessions(companies, { ...lookup, slug: "openai" });
   const infra = sessions.find(s => s.id === "openai-swe-infra-01");
   assert.ok(infra);
-  assert.deepEqual(searchSessions(companies, search), { total: 1, results: [{ slug, company, sector, ...infra }] });
+  assert.deepEqual(searchSessions(companies, search), { total: 1, results: [{ slug, region, company, sector, ...infra }] });
   for (const change of [
     { lang: "en" }, { company: "stripe" }, { role_tag: "Data" }, { period: "2024 Q2" }, { query: "GPU 不存在" },
   ] as const) {
@@ -85,6 +85,22 @@ test("a session appears once regardless of matches, and total precedes the defau
     assert.equal(result.total, ids.length);
     assert.deepEqual(result.results.map(s => s.id), ids.slice(0, limit ?? 10));
   }
+});
+
+test("region filters precede totals and search limits and are excluded from company lookup", () => {
+  const cn = companies.filter(c => c.region === "cn");
+  assert.equal(cn.length, 4);
+  assert.deepEqual(callTool(companies, "list_companies", { region: "cn" }), listCompanies(cn));
+  assert.equal(getCompanySessions(companies, lookup).region, "cn");
+  const args = { query: "SWE", role_tag: "SWE", limit: 1 } as const;
+  const expected = searchSessions(cn, args);
+  assert.ok(expected.total > 1);
+  assert.equal(expected.results.length, 1);
+  assert.equal(expected.results[0]!.region, "cn");
+  assert.deepEqual(callTool(companies, "search_sessions", { ...args, region: "cn" }), expected);
+  assert.throws(() => callTool(companies, "get_company_sessions", { ...lookup, region: "cn" }), /Invalid/);
+  assert.throws(() => callTool(companies, "list_companies", { region: "us" }), /Invalid/);
+  assert.throws(() => callTool(companies, "search_sessions", { ...args, region: "us" }), /Invalid/);
 });
 
 test("tool dispatch rejects invalid arguments, unknown companies and obsolete tools", () => {

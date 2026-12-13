@@ -2,6 +2,7 @@ company:
   en: Amazon
   zh: 亚马逊
 slug: amazon
+region: global
 sector:
   en: E-commerce & Cloud Computing
   zh: 电子商务与云计算

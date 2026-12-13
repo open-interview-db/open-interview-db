@@ -2,6 +2,7 @@ company:
   en: Salesforce
   zh: Salesforce
 slug: salesforce
+region: global
 sector:
   en: Enterprise CRM & Cloud
   zh: 企业云与 CRM

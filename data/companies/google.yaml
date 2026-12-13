@@ -2,6 +2,7 @@ company:
   en: Google
   zh: 谷歌
 slug: google
+region: global
 sector:
   en: Search & Cloud Computing
   zh: 搜索与云计算

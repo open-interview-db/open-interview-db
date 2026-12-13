@@ -2,6 +2,7 @@ company:
   en: Stripe
   zh: Stripe
 slug: stripe
+region: global
 sector:
   en: Payments & Fintech
   zh: 支付与金融科技

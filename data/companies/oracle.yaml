@@ -2,6 +2,7 @@ company:
   en: Oracle
   zh: 甲骨文
 slug: oracle
+region: global
 sector:
   en: Database & Cloud Infrastructure
   zh: 数据库与云基础设施

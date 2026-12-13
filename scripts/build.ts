@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import {
-  isMain, languages, questionCount, roles, root, type CompanyFile, type Corpus, type Language, type Session,
+  isMain, languages, questionCount, regions, roles, root, type CompanyFile, type Corpus, type Language, type Region, type Session,
 } from "./model.js";
 import { loadCorpus } from "./validate.js";
 
@@ -66,17 +66,24 @@ function updateStats(source: string, corpus: Corpus, activeRoles: Role[], lang: 
   const total = zh ? `${company_count} 个公司和行业分类 · ${session_count} 场面试 · ${question_count} 道题`
     : `${company_count} companies and industry groups · ${session_count} sessions · ${question_count} questions`;
   const rank = (slug: string) => indexOrder.includes(slug) ? indexOrder.indexOf(slug) : indexOrder.length;
-  const rows = [...companies].sort((a, b) => rank(a.slug) - rank(b.slug)).map(c => {
-    const link = `[${plain(c.company[lang])}](${companyPath(c.slug, lang)})`;
-    return `| ${link} | ${plain(c.sector[lang])} | ${c.sessions.length} | ${questionCount(c.sessions)} |`;
+  const order: Region[] = zh ? ["cn", "global", "general"] : ["global", "cn", "general"];
+  const tables = order.flatMap(region => {
+    const group = companies.filter(c => c.region === region);
+    if (!group.length) return [];
+    group.sort((a, b) => rank(a.slug) - rank(b.slug) || a.slug.localeCompare(b.slug, "en"));
+    const rows = group.map(c => {
+      const link = `[${plain(c.company[lang])}](${companyPath(c.slug, lang)})`;
+      return `| ${link} | ${plain(c.sector[lang])} | ${c.sessions.length} | ${questionCount(c.sessions)} |`;
+    });
+    return [
+      `### ${regions[region][lang]}`, "",
+      zh ? "| 公司 / 行业分类 | 领域 | 场次 | 题数 |" : "| Company | Sector | Sessions | Questions |",
+      "| --- | --- | --- | --- |", ...rows,
+    ].join("\n");
   });
-  const index = [
-    zh ? "| 公司 / 行业分类 | 领域 | 场次 | 题数 |" : "| Company | Sector | Sessions | Questions |",
-    "| --- | --- | --- | --- |", ...rows,
-  ].join("\n");
   const links = activeRoles.map(role =>
     `[${zh ? roles[role] : role}](${rolePath(role)}${zh ? "#中文" : ""})`).join(" · ");
-  const block = [total, index, zh ? "## 按岗位浏览" : "## By role", links].join("\n\n");
+  const block = [total, ...tables, zh ? "## 按岗位浏览" : "## By role", links].join("\n\n");
   return `${before[0]}${start}\n\n${block}\n\n${end}${after[1]}`;
 }
 

@@ -28,6 +28,7 @@ test("scaffold writes one valid V3 starter session and preserves existing files"
   assert.equal(corpus.session_count, 1);
   assert.equal(corpus.question_count, 1);
   const company = corpus.companies[0]!;
+  assert.equal(company.region, "global");
   assert.equal(company.slug, "example-1");
   assert.deepEqual(company.company, { en: "Example: Labs #1", zh: "示例实验室" });
   assert.deepEqual(company.sector, { en: "R&D", zh: "研发" });
@@ -37,6 +38,18 @@ test("scaffold writes one valid V3 starter session and preserves existing files"
   assert.equal(duplicate.status, 1);
   assert.match(duplicate.stderr, /already exists/);
   assert.equal(readFileSync(file, "utf8"), "existing edits");
+});
+
+test("scaffold validates the region before writing and places it after the slug", t => {
+  const { dir, run } = workspace(t);
+  const invalid = run(...args, "--region", "asia");
+  assert.equal(invalid.status, 1);
+  assert.match(invalid.stderr, /--region.*global.*cn.*general/);
+  assert.deepEqual(readdirSync(dir), []);
+  const result = run(...args, "--region", "cn");
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(readFileSync(join(dir, "data/companies/example-1.yaml"), "utf8"), /slug: example-1\nregion: cn\n/);
+  assert.equal(loadCorpus(dir).companies[0]!.region, "cn");
 });
 
 test("scaffold rejects invalid slugs and metadata before writing", t => {

@@ -3,10 +3,11 @@
   "title": "Open Interview DB company file v3",
   "type": "object",
   "additionalProperties": false,
-  "required": ["company", "slug", "sector", "sessions"],
+  "required": ["company", "slug", "region", "sector", "sessions"],
   "properties": {
     "company": { "$ref": "#/definitions/label" },
     "slug": { "$ref": "#/definitions/identifier" },
+    "region": { "type": "string", "enum": ["global", "cn", "general"] },
     "sector": { "$ref": "#/definitions/label" },
     "sessions": {
       "type": "array",

@@ -9,14 +9,14 @@ import { duplexPair, Readable } from "node:stream";
 import test, { type TestContext } from "node:test";
 import { setTimeout as delay } from "node:timers/promises";
 import { parse, stringify } from "yaml";
-import { runBatch } from "../scripts/batch-draft.js";
+import { detectSourceLang, runBatch } from "../scripts/batch-draft.js";
 import { discoverInputs } from "../scripts/batch-input.js";
-import { companyOf, parseDraft, type Draft } from "../scripts/batch-store.js";
+import { companyOf, digest, parseDraft, type Draft } from "../scripts/batch-store.js";
 import { validateRepository } from "../scripts/validate.js";
 
 function draft(slug = "sample", en = "How would you recover a stalled transfer?", zh = "卡住的转账怎么恢复？"): Draft {
   return {
-    company_en: slug.toUpperCase(), company_zh: "示例", slug, sector_en: "Payments", sector_zh: "支付",
+    company_en: slug.toUpperCase(), company_zh: "示例", slug, region: "global", sector_en: "Payments", sector_zh: "支付",
     session: {
       id: slug + "-swe-01", role_tag: "SWE", period: "2025 Q4",
       title: { en: "Backend Engineer", zh: "后端工程师" },
@@ -289,6 +289,7 @@ for (const mode of ["--apply", "--apply-only"]) {
   test(`${mode} preserves existing YAML, assigns unique sequential IDs, creates a new company and safely resumes`, async t => {
     const { base, write, read, run, logs } = workspace(t);
     const old = companyOf(draft("sample", "How would you deduplicate scheduled payments?", "如何避免定时付款重复扣款？"));
+    old.region = "cn";
     old.company.en = "Original name";
     old.sector.zh = "金融服务";
     old.sessions[0]!.id = "sample-swe-07";
@@ -319,6 +320,7 @@ for (const mode of ["--apply", "--apply-only"]) {
     assert.deepEqual(created!.company, companyOf(other).company);
     assert.deepEqual(created!.sector, companyOf(other).sector);
     assert.equal(created!.sessions[0]!.id, "new-firm-ml-01");
+    assert.equal(updated!.region, "cn");
     assert.deepEqual(updated!.company, old.company);
     assert.deepEqual(updated!.sector, old.sector);
     assert.deepEqual(updated!.sessions.map(s => s.id), ["sample-swe-07", "sample-swe-08", "sample-swe-09"]);
@@ -430,4 +432,115 @@ test("global IDs also reserve numeric suffixes owned by a shorter company slug",
   const { env } = await endpoint(t, () => stringify(draft("group-pay")));
   assert.equal(await run(["--apply"], env), 0);
   assert.equal(validateRepository(base).companies.find(c => c.slug === "group-pay")!.sessions[0]!.id, "group-pay-swe-02");
+});
+
+test("source detection requires 15 Han characters and at least as many as Latin or numeric tokens", () => {
+  assert.equal(detectSourceLang("怎么处理热键？"), "en");
+  assert.equal(detectSourceLang("题".repeat(14)), "en");
+  assert.equal(detectSourceLang("题".repeat(15)), "zh");
+  assert.equal(detectSourceLang("Redis 集群扩容期间如何保证缓存数据一致性和 API 可用性？"), "zh");
+  assert.equal(detectSourceLang("题".repeat(15) + " SQL v2 123".repeat(5)), "zh");
+  assert.equal(detectSourceLang("题".repeat(15) + " SQL v2 123".repeat(5) + " 42"), "en");
+});
+
+test("preflight validates source and region before requests and preserves old hashes", async t => {
+  const { base, write, run } = workspace(t);
+  const file = "inbox/notes.json";
+  write(file, '[{"text":"Retry","slug":"sample"}]');
+  assert.equal(discoverInputs(join(base, file))[0]!.hash, digest('{"text":"Retry","slug":"sample"}'));
+  await assert.rejects(run(["--source-lang", "fr"]), /--source-lang/);
+  for (const field of ["region", "source_lang"]) {
+    for (const value of ["invalid", "", null]) {
+      write(file, JSON.stringify([{ text: "Valid" }, { text: "Retry", [field]: value }]));
+      await assert.rejects(run(), new RegExp("notes.json:2: .*" + field));
+    }
+  }
+  assert.ok(!existsSync(join(base, "outbox")));
+});
+
+test("source language priority is CLI, note, detection and region overrides the model independently", async t => {
+  const { write, read, run, report } = workspace(t);
+  const { env, calls } = await endpoint(t, () => stringify(draft()));
+  write("inbox/a.md", "region: CN\nsource_lang: ZH\n\nRetries");
+  write("inbox/b.txt", "如何在分布式环境下确保订单只扣款一次？");
+  assert.equal(await run([], env), 0);
+  assert.equal(calls.length, 2);
+  for (const { prompt } of calls) {
+    assert.match(prompt, /region: "global"/);
+    assert.match(prompt, /Mainland China/);
+  }
+  const [a, b] = report().results;
+  assert.equal(parse(read("outbox/" + a.draft)).region, "cn");
+  assert.equal(parse(read("outbox/" + b.draft)).region, "global");
+  assert.equal(await run(["--source-lang", "en"], env), 0);
+  assert.equal(calls.length, 4);
+  for (const call of calls.slice(2)) assert.doesNotMatch(call.prompt, /Mainland China/);
+  assert.equal(await run(["--source-lang", "auto"], env), 0);
+  assert.equal(calls.length, 5);
+  assert.match(calls[4]!.prompt, /Mainland China/);
+  assert.equal(report().results[0].hash, a.hash);
+  assert.equal(report().results[1].reason, "cached ok");
+});
+
+test("ok and skipped cache entries retain legacy auto hits and refresh on explicit language mismatch", async t => {
+  const { base, write, read, run, report } = workspace(t);
+  const { env, calls } = await endpoint(t, (call, n) =>
+    call.prompt.includes("low-signal") ? "skip: true" : stringify(draft(n === 1 ? "first" : "second")));
+  write("inbox/notes.json", JSON.stringify(["Retry", "low-signal"].map(text => ({ text, source_lang: "zh" }))));
+  assert.equal(await run([], env), 0);
+  const keys = report().results.map((r: { hash: string }) => r.hash);
+  const path = "outbox/.state.json";
+  const legacy = JSON.parse(read(path));
+  for (const hash of keys) {
+    assert.equal(legacy[hash].sourceLang, "zh");
+    delete legacy[hash].sourceLang;
+  }
+  write(path, JSON.stringify(legacy));
+  assert.equal(await run(), 0);
+  assert.equal(calls.length, 2);
+  for (const [lang, count] of [["zh", 4], ["zh", 4], ["en", 6], ["auto", 8]] as const) {
+    assert.equal(await run(["--source-lang", lang], env), 0);
+    assert.equal(calls.length, count);
+    const state = JSON.parse(read(path));
+    assert.deepEqual(Object.keys(state), keys);
+    for (const hash of keys) assert.equal(state[hash].sourceLang, lang === "auto" ? "zh" : lang);
+  }
+  assert.equal(await run(["--apply-only"]), 0);
+  assert.deepEqual(validateRepository(base).companies.map(c => c.slug), ["second"]);
+});
+
+test("only legacy cached drafts for existing companies inherit region without rewriting the cache", async t => {
+  const { base, write, read, run } = workspace(t);
+  const { region, ...withoutRegion } = draft();
+  const raw = stringify(withoutRegion);
+  assert.ok("errors" in parseDraft(raw));
+  assert.deepEqual(parseDraft(raw, { region: "cn" }), { draft: { ...withoutRegion, region: "cn" } });
+  assert.ok("errors" in parseDraft(stringify({ ...withoutRegion, region: "invalid" })));
+  const hash = digest("legacy");
+  const path = "drafts/sample/" + hash + ".yaml";
+  const state = JSON.stringify({ [hash]: { status: "ok", draft: path, digest: digest(raw), maxOverlap: 0 } });
+  write("outbox/" + path, raw);
+  write("outbox/.state.json", state);
+  await assert.rejects(run(["--apply-only"]), /region.*--force/);
+  assert.ok(!existsSync(join(base, "data")));
+  const existing = companyOf(draft("sample", "How do you index orders?", "订单表怎么建索引？"));
+  existing.region = "cn";
+  write("data/companies/sample.yaml", stringify(existing));
+  assert.equal(await run(["--apply-only"]), 0);
+  const updated = validateRepository(base).companies[0]!;
+  assert.equal(updated.region, "cn");
+  assert.equal(updated.sessions.length, 2);
+  assert.equal(read("outbox/" + path), raw);
+  assert.equal(read("outbox/.state.json"), state);
+  write("outbox/" + path, raw + "\n");
+  await assert.rejects(run(["--apply-only"]), /draft changed/);
+});
+
+test("conflicting regions for a new slug block the entire apply even for duplicate sessions", async t => {
+  const { base, write, run } = workspace(t);
+  const { env } = await endpoint(t, (_, n) => stringify(n === 1 ? draft("alpha")
+    : { ...draft(), region: n === 2 ? "cn" : "global" }));
+  write("inbox/notes.json", JSON.stringify(["one", "two", "three"].map(text => ({ text }))));
+  await assert.rejects(run(["--apply"], env), /sample: conflicting region/);
+  assert.ok(!existsSync(join(base, "data")));
 });

@@ -2,6 +2,7 @@ company:
   en: Susquehanna (SIG)
   zh: 海纳国际 (SIG)
 slug: sig
+region: global
 sector:
   en: Quantitative Trading
   zh: 量化交易

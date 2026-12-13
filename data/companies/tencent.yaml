@@ -2,6 +2,7 @@ company:
   en: Tencent
   zh: 腾讯
 slug: tencent
+region: cn
 sector:
   en: Messaging & Social Platforms
   zh: 即时通信与社交平台

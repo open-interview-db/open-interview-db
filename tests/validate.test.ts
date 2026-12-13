@@ -16,7 +16,7 @@ const session: Session = {
   title: { en: "Backend Engineer", zh: "后端开发" }, rounds: [round],
 };
 const company: CompanyFile = {
-  company: { en: "Sample", zh: "示例" }, slug: "sample",
+  company: { en: "Sample", zh: "示例" }, slug: "sample", region: "global",
   sector: { en: "Payments", zh: "支付" }, sessions: [session],
 };
 
@@ -36,7 +36,7 @@ test("company, session, round and bilingual objects reject missing, extra or mal
   assert.deepEqual(validateCompany(company, "sample.yaml"), []);
   assert.match(validateCompany(company, "other.yaml").join(), /expected filename sample.yaml/);
   for (const change of [{ questions: [] }, { company: "Sample" }, { sector: { en: "Tech" } },
-    { slug: "../unsafe" }, { sessions: [] }, { sessions: undefined }]) {
+    { region: undefined }, { region: "us" }, { slug: "../unsafe" }, { sessions: [] }, { sessions: undefined }]) {
     assert.ok(validateCompany({ ...company, ...change }).length);
   }
   for (const change of [{ id: "other-swe-01" }, { id: "sample-#1" }, { role_tag: "Developer" },
@@ -166,6 +166,14 @@ function outputs(dir: string) {
 const readmes = ["README.md", "README.zh-CN.md"];
 const unescapeMarkdown = (text: string) => text.replace(/\\([\\|`*~\[\]<>])/g, "$1");
 
+test("company files use the assigned regions independently of interview language", () => {
+  const cn = ["bytedance", "alibaba", "tencent", "meituan"];
+  const general = ["mbb-consulting", "wall-street-ib", "b2b-saas-sales", "hr-and-career"];
+  for (const { slug, region } of loadCorpus().companies) {
+    assert.equal(region, cn.includes(slug) ? "cn" : general.includes(slug) ? "general" : "global", slug);
+  }
+});
+
 test("rebuilds are byte-identical and both indexes, role links and numbered rounds match the snapshot", t => {
   const base = workspace(t, ["data", ...readmes]);
   const corpus = loadCorpus(base);
@@ -192,6 +200,17 @@ test("rebuilds are byte-identical and both indexes, role links and numbered roun
       ? `${company_count} 个公司和行业分类 · ${session_count} 场面试 · ${question_count} 道题`
       : `${company_count} companies and industry groups · ${session_count} sessions · ${question_count} questions`);
 
+    const headings = zh ? ["中国公司", "海外公司", "通用行业与跨公司岗位"]
+      : ["Global & US", "China tech & AI", "Industry & cross-company"];
+    const groups = index.split(/^## /m)[0]!.split(/^### /m).slice(1);
+    assert.deepEqual(groups.map(group => group.split("\n")[0]), headings);
+    const order = zh ? ["cn", "global", "general"] : ["global", "cn", "general"];
+    for (const [i, group] of groups.entries()) {
+      const slugs = [...group.matchAll(/\]\(companies\/(?:zh\/)?([\w-]+)\.md\)/g)].map(m => m[1]!);
+      const expected = corpus.companies.filter(c => c.region === order[i]).map(c => c.slug);
+      assert.deepEqual(slugs.sort(), expected.sort());
+    }
+
     for (const c of corpus.companies) {
       const path = `companies/${zh ? "zh/" : ""}${c.slug}.md`;
       const count = c.sessions.flatMap(s => s.rounds.flatMap(r => r.questions[lang])).length;
@@ -217,6 +236,21 @@ test("rebuilds are byte-identical and both indexes, role links and numbered roun
         assert.deepEqual(section.split("\n").filter(line => /^(\*\*|\d+\. )/.test(line)), lines, s.id);
       }
     }
+  }
+});
+
+test("indexes omit empty regions and sort ranked companies before unlisted slugs", t => {
+  const base = workspace(t, readmes);
+  for (const slug of ["zoo", "anthropic", "alpha", "openai"]) {
+    const data = { ...company, slug, sessions: [{ ...session, id: slug + "-swe-01" }] };
+    writeFileSync(join(base, "data/companies", slug + ".yaml"), stringify(data));
+  }
+  build(base);
+  for (const file of readmes) {
+    const index = readFileSync(join(base, file), "utf8").split("<!-- AUTO-STATS:START -->")[1]!.split(/^## /m)[0]!;
+    assert.deepEqual(index.match(/^### .+$/gm), [file === "README.md" ? "### Global & US" : "### 海外公司"]);
+    const slugs = [...index.matchAll(/\/([\w-]+)\.md\)/g)].map(m => m[1]);
+    assert.deepEqual(slugs, ["openai", "anthropic", "alpha", "zoo"]);
   }
 });
 

@@ -6,6 +6,17 @@ export function isMain(meta: ImportMeta) {
   return meta.main ?? (process.argv[1] != null && pathToFileURL(process.argv[1]).href === meta.url);
 }
 
+export const regions = {
+  global: { en: "Global & US", zh: "海外公司" },
+  cn: { en: "China tech & AI", zh: "中国公司" },
+  general: { en: "Industry & cross-company", zh: "通用行业与跨公司岗位" },
+} as const;
+export type Region = keyof typeof regions;
+
+export function isRegion(value: string): value is Region {
+  return Object.keys(regions).includes(value);
+}
+
 export const roles = {
   SWE: "软件工程", "AI/ML": "人工智能与机器学习", Frontend: "前端", Data: "数据", PM: "产品经理",
   Behavioral: "行为面试", Consulting: "咨询", Finance: "金融", Sales: "销售", HR: "人力资源",
@@ -30,6 +41,7 @@ export interface Session {
 export interface CompanyFile {
   company: Bilingual<string>;
   slug: string;
+  region: Region;
   sector: Bilingual<string>;
   sessions: Session[];
 }

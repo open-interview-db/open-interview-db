@@ -3,13 +3,14 @@ import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, renameSync
 import { basename, dirname, extname, join, relative } from "node:path";
 import { Document, parseDocument } from "yaml";
 import { jaccard, ngrams } from "./check-overlap.js";
-import { languages, type CompanyFile, type Session } from "./model.js";
+import { isRegion, languages, type CompanyFile, type Language, type Region, type Session } from "./model.js";
 import { safetyIssues, validateCompany, validateRepository } from "./validate.js";
 
 export interface Draft {
   company_en: string;
   company_zh: string;
   slug: string;
+  region: Region;
   sector_en: string;
   sector_zh: string;
   session: Session;
@@ -17,16 +18,16 @@ export interface Draft {
 
 export function companyOf(d: Draft): CompanyFile {
   return {
-    company: { en: d.company_en, zh: d.company_zh }, slug: d.slug,
+    company: { en: d.company_en, zh: d.company_zh }, slug: d.slug, region: d.region,
     sector: { en: d.sector_en, zh: d.sector_zh }, sessions: [d.session],
   };
 }
 
 type Parsed = { draft: Draft } | { skip: string } | { errors: string[] };
-const companyFields = ["slug", "company_en", "company_zh", "sector_en", "sector_zh"] as const;
+const companyFields = ["slug", "region", "company_en", "company_zh", "sector_en", "sector_zh"] as const;
 
 // Use the same validation path for model responses and files read back during apply.
-export function parseDraft(raw: string, metadata: Record<string, string | undefined> = {}): Parsed {
+export function parseDraft(raw: string, metadata: Record<string, string | undefined> = {}, fallbackRegion?: Region): Parsed {
   const doc = parseDocument(raw, { prettyErrors: false });
   const errors = [...doc.errors, ...doc.warnings].map(e => `Invalid YAML: ${e.message} at offset ${e.pos[0]}`);
   if (errors.length) return { errors };
@@ -48,8 +49,14 @@ export function parseDraft(raw: string, metadata: Record<string, string | undefi
   const draft = value as Draft;
   const originalSlug = draft.slug;
   for (const key of companyFields) {
-    if (metadata[key] !== undefined) draft[key] = metadata[key];
+    const override = metadata[key];
+    if (override === undefined) continue;
+    if (key === "region") {
+      if (!isRegion(override)) return { errors: ["Invalid region override"] };
+      draft.region = override;
+    } else draft[key] = override;
   }
+  if (draft.region === undefined && fallbackRegion) draft.region = fallbackRegion;
   const id = draft.session?.id;
   if (metadata.slug && typeof originalSlug === "string" && typeof id === "string" &&
       id.startsWith(originalSlug + "-") && !id.startsWith(metadata.slug + "-")) {
@@ -66,7 +73,8 @@ export function parseDraft(raw: string, metadata: Record<string, string | undefi
 }
 
 export type State = Record<string,
-  { status: "ok"; draft: string; digest: string; maxOverlap: number } | { status: "skipped" | "failed" }>;
+  { status: "ok"; draft: string; digest: string; maxOverlap: number; sourceLang?: Language }
+  | { status: "skipped"; sourceLang?: Language } | { status: "failed" }>;
 
 export const digest = (text: string) => createHash("sha256").update(text).digest("hex");
 
@@ -85,7 +93,9 @@ export function readState(file: string): State {
     const state: State = JSON.parse(readFileSync(file, "utf8"));
     if (state && typeof state === "object" && !Array.isArray(state) && Object.entries(state).every(([hash, entry]) => {
       if (!sha256.test(hash)) return false;
-      if (entry.status !== "ok") return entry.status === "skipped" || entry.status === "failed";
+      if (entry.status === "failed") return true;
+      if (entry.sourceLang !== undefined && !languages.includes(entry.sourceLang)) return false;
+      if (entry.status !== "ok") return entry.status === "skipped";
       return typeof entry.digest === "string" && sha256.test(entry.digest)
         && typeof entry.maxOverlap === "number" && entry.maxOverlap >= 0 && entry.maxOverlap <= 1
         && typeof entry.draft === "string" && entry.draft === join("drafts", basename(dirname(entry.draft)), hash + ".yaml");
@@ -108,7 +118,7 @@ export function writeAtomic(path: string, content: string, mode = 0o600) {
   }
 }
 
-function readDrafts(out: string, state: State, threshold: number) {
+function readDrafts(out: string, state: State, threshold: number, existing: Map<string, CompanyFile>) {
   const dir = join(out, "drafts");
   rejectLinks(dir);
   const groups = new Map<string, Draft[]>();
@@ -123,8 +133,10 @@ function readDrafts(out: string, state: State, threshold: number) {
     // A forced rewrite can skip a note, fail, or change its company. Ignore superseded files.
     if (entry && (entry.status !== "ok" || entry.draft !== label)) continue;
     const raw = readFileSync(file, "utf8");
-    const parsed = parseDraft(raw);
-    if ("errors" in parsed) throw Error(`${label}: ${parsed.errors.join("\n")}`);
+    const parsed = parseDraft(raw, {}, existing.get(basename(dirname(file)))?.region);
+    if ("errors" in parsed) {
+      throw Error(`${label}: ${parsed.errors.join("\n")} Re-run batch-draft with --force to regenerate the draft.`);
+    }
     if ("skip" in parsed) throw Error(`${label}: expected a session draft`);
     if (basename(dirname(file)) !== parsed.draft.slug) throw Error(`${label}: draft directory must match its slug`);
     if (!entry) throw Error(`${label}: missing overlap check. Reprocess the note before applying.`);
@@ -161,11 +173,13 @@ function duplicate(a: ReturnType<typeof questionSets>, b: ReturnType<typeof ques
 }
 
 export function applyDrafts(base: string, out: string, state: State, threshold: number) {
-  const groups = readDrafts(out, state, threshold);
   const dir = join(base, "data/companies");
   rejectLinks(join(base, "data"), dir);
   const populated = existsSync(dir) && readdirSync(dir).some(name => /\.ya?ml$/i.test(name));
   const companies = populated ? validateRepository(base).companies : [];
+
+  const existing = new Map(companies.map(c => [c.slug, c]));
+  const groups = readDrafts(out, state, threshold, existing);
 
   // IDs are unique repository-wide, including when one company slug prefixes another.
   const last = new Map<string, bigint>();
@@ -184,7 +198,10 @@ export function applyDrafts(base: string, out: string, state: State, threshold: 
     const stat = lstatSync(path, { throwIfNoEntry: false });
     if (stat && !stat.isFile()) throw Error(`Expected a regular file: ${path}`);
     const before = stat ? readFileSync(path, "utf8") : undefined;
-    const current = companies.find(c => c.slug === slug);
+    const current = existing.get(slug);
+    if (!current && drafts.some(d => d.region !== drafts[0]!.region)) {
+      throw Error(`${slug}: conflicting region values for a new company. Resolve the drafts before applying.`);
+    }
     const company = current ?? { ...companyOf(drafts[0]!), sessions: [] };
     // Retain existing comments, quoted scalars, metadata and session order.
     const doc = before === undefined ? new Document(company) : parseDocument(before);

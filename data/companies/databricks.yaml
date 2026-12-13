@@ -2,6 +2,7 @@ company:
   en: Databricks
   zh: Databricks
 slug: databricks
+region: global
 sector:
   en: Data Infrastructure
   zh: 数据基础设施

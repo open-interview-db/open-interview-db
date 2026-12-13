@@ -2,6 +2,7 @@ company:
   en: Netflix
   zh: 奈飞
 slug: netflix
+region: global
 sector:
   en: Streaming & Entertainment
   zh: 流媒体与娱乐

@@ -2,6 +2,7 @@ company:
   en: Dropbox
   zh: Dropbox
 slug: dropbox
+region: global
 sector:
   en: Cloud Storage & Productivity
   zh: 云存储与效率工具

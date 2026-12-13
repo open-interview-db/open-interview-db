@@ -40,6 +40,8 @@ Put one session per `.md` or `.txt` file in `inbox/`. Optional headers such as `
 
 For batches, use a JSON array or JSONL with one object per line. Each object needs `text`, `body` or `content` and can include `slug`, `company_en`, `company_zh`, `sector_en`, `sector_zh`, `role`, `stage`, `period` and `title`. Supplied company names, slug and sectors override the model's suggestions.
 
+Set `region` to `global`, `cn` or `general` in headers or JSON to classify a new company independently of the interview language or office. The default `--source-lang auto` uses each note's `source_lang` (`en` or `zh`), then falls back to text detection. Use `--source-lang zh` or `--source-lang en` to override the whole batch and reprocess entries without a matching cached language.
+
 1. Preview pending notes with `npm run batch-draft -- --dry-run`. This works without credentials.
 2. Run `npm run batch-draft -- --limit 1`. Check the bilingual YAML in `outbox/drafts/` and the results in `outbox/report.json`. Run `npm run batch-draft` to continue.
 3. Review every draft before running `npm run batch-draft -- --apply-only`. This offline step checks drafts against `outbox/.state.json` and adds sessions to the YAML files without changing existing company details. Keep the state file with the drafts.

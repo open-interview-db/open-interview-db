@@ -33,6 +33,8 @@ npm run scaffold -- --slug example-pay --en "Example Pay" --zh "示例支付" \
   --sector-en "Payments" --sector-zh "支付"
 ```
 
+Use the optional `--region <global|cn|general>` flag for the company group. The default is `global`. Choose `cn` for Chinese companies and `general` for industry or cross-company tracks.
+
 This creates `data/companies/example-pay.yaml` unless the file already exists. Replace the sample session and remove the template comment.
 
 ### YAML example
@@ -44,6 +46,7 @@ company:
   en: Example Pay
   zh: 示例支付
 slug: example-pay
+region: global
 sector:
   en: Payments
   zh: 支付

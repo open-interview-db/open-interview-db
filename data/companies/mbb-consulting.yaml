@@ -2,6 +2,7 @@ company:
   en: McKinsey / BCG / Bain
   zh: 麦肯锡 / 波士顿咨询 / 贝恩
 slug: mbb-consulting
+region: general
 sector:
   en: Management Consulting
   zh: 管理咨询

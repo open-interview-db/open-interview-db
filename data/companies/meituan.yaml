@@ -2,6 +2,7 @@ company:
   en: Meituan
   zh: 美团
 slug: meituan
+region: cn
 sector:
   en: Local Services & Food Delivery
   zh: 本地生活与外卖

@@ -14,6 +14,17 @@
 
 53 个公司和行业分类 · 413 场面试 · 1277 道题
 
+### 中国公司
+
+| 公司 / 行业分类 | 领域 | 场次 | 题数 |
+| --- | --- | --- | --- |
+| [字节跳动](companies/zh/bytedance.md) | 社交媒体与短视频 | 26 | 89 |
+| [阿里巴巴](companies/zh/alibaba.md) | 电商与云计算 | 2 | 10 |
+| [腾讯](companies/zh/tencent.md) | 即时通信与社交平台 | 2 | 11 |
+| [美团](companies/zh/meituan.md) | 本地生活与外卖 | 2 | 10 |
+
+### 海外公司
+
 | 公司 / 行业分类 | 领域 | 场次 | 题数 |
 | --- | --- | --- | --- |
 | [OpenAI](companies/zh/openai.md) | 人工智能研究实验室 | 22 | 53 |
@@ -30,14 +41,6 @@
 | [爱彼迎](companies/zh/airbnb.md) | 旅行住宿 | 6 | 20 |
 | [Coinbase](companies/zh/coinbase.md) | 加密资产 | 10 | 32 |
 | [Capital One](companies/zh/capital-one.md) | 零售银行 | 15 | 54 |
-| [字节跳动](companies/zh/bytedance.md) | 社交媒体与短视频 | 26 | 89 |
-| [阿里巴巴](companies/zh/alibaba.md) | 电商与云计算 | 2 | 10 |
-| [腾讯](companies/zh/tencent.md) | 即时通信与社交平台 | 2 | 11 |
-| [美团](companies/zh/meituan.md) | 本地生活与外卖 | 2 | 10 |
-| [麦肯锡 / 波士顿咨询 / 贝恩](companies/zh/mbb-consulting.md) | 管理咨询 | 3 | 12 |
-| [华尔街投行](companies/zh/wall-street-ib.md) | 投资银行与私募股权 | 2 | 10 |
-| [B2B SaaS 销售](companies/zh/b2b-saas-sales.md) | 企业软件 | 3 | 11 |
-| [HR 与职业发展](companies/zh/hr-and-career.md) | 招聘与薪酬 | 2 | 9 |
 | [Akuna Capital](companies/zh/akuna-capital.md) | 量化交易 | 4 | 8 |
 | [Applied Intuition](companies/zh/applied-intuition.md) | 自动驾驶软件 | 6 | 11 |
 | [Atlassian](companies/zh/atlassian.md) | 研发协作软件 | 2 | 4 |
@@ -70,6 +73,15 @@
 | [沃尔玛](companies/zh/walmart.md) | 零售与电商 | 4 | 29 |
 | [Waymo](companies/zh/waymo.md) | 自动驾驶 | 2 | 4 |
 
+### 通用行业与跨公司岗位
+
+| 公司 / 行业分类 | 领域 | 场次 | 题数 |
+| --- | --- | --- | --- |
+| [麦肯锡 / 波士顿咨询 / 贝恩](companies/zh/mbb-consulting.md) | 管理咨询 | 3 | 12 |
+| [华尔街投行](companies/zh/wall-street-ib.md) | 投资银行与私募股权 | 2 | 10 |
+| [B2B SaaS 销售](companies/zh/b2b-saas-sales.md) | 企业软件 | 3 | 11 |
+| [HR 与职业发展](companies/zh/hr-and-career.md) | 招聘与薪酬 | 2 | 9 |
+
 ## 按岗位浏览
 
 [软件工程](by-role/swe.md#中文) · [人工智能与机器学习](by-role/ai-ml.md#中文) · [前端](by-role/frontend.md#中文) · [数据](by-role/data.md#中文) · [产品经理](by-role/pm.md#中文) · [行为面试](by-role/behavioral.md#中文) · [咨询](by-role/consulting.md#中文) · [金融](by-role/finance.md#中文) · [销售](by-role/sales.md#中文) · [人力资源](by-role/hr.md#中文)
@@ -101,7 +113,7 @@
 
 | 工具 | 调用示例 |
 | --- | --- |
-| `list_companies` | `{}` |
+| `list_companies` | `{"region":"cn"}` |
 | `get_company_sessions` | `{"slug":"bytedance","role_tag":"SWE","period":"2026 Q1","lang":"zh"}` |
 | `search_sessions` | `{"query":"热 Key","company":"字节跳动","lang":"zh","limit":3}` |
 

@@ -2,6 +2,7 @@ company:
   en: DoorDash
   zh: DoorDash
 slug: doordash
+region: global
 sector:
   en: Food Delivery
   zh: 外卖配送

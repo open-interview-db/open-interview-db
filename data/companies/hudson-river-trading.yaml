@@ -2,6 +2,7 @@ company:
   en: Hudson River Trading
   zh: Hudson River Trading
 slug: hudson-river-trading
+region: global
 sector:
   en: Quantitative Trading
   zh: 量化交易

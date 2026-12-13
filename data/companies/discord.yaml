@@ -2,6 +2,7 @@ company:
   en: Discord
   zh: Discord
 slug: discord
+region: global
 sector:
   en: Real-Time Communication
   zh: 实时语音与社区

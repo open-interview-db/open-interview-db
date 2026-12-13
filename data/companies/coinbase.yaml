@@ -2,6 +2,7 @@ company:
   en: Coinbase
   zh: Coinbase
 slug: coinbase
+region: global
 sector:
   en: Digital Assets
   zh: 加密资产

@@ -1,16 +1,17 @@
 import { createHash } from "node:crypto";
 import { lstatSync, readFileSync, readdirSync } from "node:fs";
 import { basename, extname, join, relative } from "node:path";
+import { isRegion, type Language } from "./model.js";
 
 export interface BatchItem {
   source: string;
   filename: string;
   hash: string;
-  note: { text: string; [key: string]: string | undefined };
+  note: { text: string; source_lang?: Language; [key: string]: string | undefined };
 }
 
 const fields = [
-  "id", "slug", "company", "company_en", "company_zh", "sector_en", "sector_zh", "role", "stage", "period", "title",
+  "id", "slug", "company", "company_en", "company_zh", "sector_en", "sector_zh", "role", "stage", "period", "title", "region", "source_lang",
 ];
 const supported = /\.(md|txt|json|jsonl)$/i;
 
@@ -60,11 +61,16 @@ function item(value: unknown, source: string, filename: string): BatchItem {
   const note: BatchItem["note"] = { text: normalize(body) };
   for (const field of fields) {
     const v = record[field];
-    if (v == null) continue;
+    if (v === undefined || (v === null && field !== "region" && field !== "source_lang")) continue;
     if (typeof v !== "string" && !(field === "id" && typeof v === "number")) {
       throw Error(`${source}: expected a string for ${field}`);
     }
-    const cleaned = normalize(String(v));
+    let cleaned = normalize(String(v));
+    if (field === "region" || field === "source_lang") cleaned = cleaned.toLowerCase();
+    if (field === "region" && !isRegion(cleaned)) throw Error(`${source}: expected region to be global, cn or general`);
+    if (field === "source_lang" && cleaned !== "en" && cleaned !== "zh") {
+      throw Error(`${source}: expected source_lang to be en or zh`);
+    }
     if (cleaned) note[field] = cleaned;
   }
   // The filename can be the only clue to the company in a free-form note.

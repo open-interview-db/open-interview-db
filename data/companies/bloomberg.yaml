@@ -2,6 +2,7 @@ company:
   en: Bloomberg
   zh: 彭博
 slug: bloomberg
+region: global
 sector:
   en: Financial Data & Media
   zh: 金融数据与媒体

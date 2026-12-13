@@ -1,10 +1,11 @@
 import type { Tool } from "@modelcontextprotocol/sdk/types.js";
 import { Ajv } from "ajv";
-import { languages, questionCount, roles, type CompanyFile, type Language, type Session } from "../scripts/model.js";
+import { languages, questionCount, regions, roles, type CompanyFile, type Language, type Region, type Session } from "../scripts/model.js";
 import { periodPattern } from "../scripts/validate.js";
 
 type Filters = Partial<Pick<Session, "role_tag" | "period">> & { lang?: Language | "both" };
-type Search = Filters & { query: string; company?: string; limit?: number };
+type RegionFilter = { region?: Region };
+type Search = Filters & RegionFilter & { query: string; company?: string; limit?: number };
 
 function matches(s: Session, { role_tag, period }: Filters) {
   return (!role_tag || s.role_tag === role_tag) && (!period || s.period === period);
@@ -16,8 +17,8 @@ function localize<T>(value: Record<Language, T>, lang: Filters["lang"]) {
   return value;
 }
 
-function metadata({ slug, company, sector }: CompanyFile, lang: Filters["lang"]) {
-  return { slug, company: localize(company, lang), sector: localize(sector, lang) };
+function metadata({ slug, region, company, sector }: CompanyFile, lang: Filters["lang"]) {
+  return { slug, region, company: localize(company, lang), sector: localize(sector, lang) };
 }
 
 function project({ title, rounds, ...session }: Session, lang: Filters["lang"]) {
@@ -29,7 +30,8 @@ function project({ title, rounds, ...session }: Session, lang: Filters["lang"]) 
   };
 }
 
-export function listCompanies(companies: CompanyFile[]) {
+export function listCompanies(companies: CompanyFile[], { region }: RegionFilter = {}) {
+  if (region) companies = companies.filter(c => c.region === region);
   return {
     total: companies.length,
     companies: companies.map(({ sessions, ...company }) => ({
@@ -53,6 +55,7 @@ export function searchSessions(companies: CompanyFile[], args: Search) {
   const companyFilter = args.company && normalize(args.company);
   const selected = languages.filter(lang => !args.lang || args.lang === "both" || args.lang === lang);
   const found = companies.flatMap(c => {
+    if (args.region && c.region !== args.region) return [];
     if (args.company && ![c.slug, c.company.en, c.company.zh].some(name => normalize(name) === companyFilter)) return [];
     return c.sessions.filter(s => {
       if (!matches(s, args)) return false;
@@ -75,6 +78,7 @@ export function searchSessions(companies: CompanyFile[], args: Search) {
 // Publish and enforce the same argument schemas.
 const ajv = new Ajv({ allErrors: true });
 const text = { type: "string", pattern: "\\S" };
+const region = { type: "string", enum: Object.keys(regions) };
 const filters = {
   role_tag: { type: "string", enum: Object.keys(roles) },
   period: { type: "string", pattern: periodPattern },
@@ -102,11 +106,11 @@ function tool<T>(
 
 const tools = [
   tool("list_companies", "List companies and industry groups with slugs, sectors, session counts and question counts.",
-    {}, [], listCompanies),
+    { region }, [], listCompanies),
   tool("get_company_sessions", "Read complete practice sessions by company slug. Filter by role tag and hiring period.",
     { slug: text, ...filters }, ["slug"], getCompanySessions),
   tool("search_sessions", "Find sessions matching all query terms across rounds and metadata in the selected language(s). Filter by company slug or name.", {
-    query: text, company: text, ...filters,
+    query: text, company: text, region, ...filters,
     limit: { type: "integer", minimum: 1, maximum: 100, default: 10 },
   }, ["query"], searchSessions),
 ];

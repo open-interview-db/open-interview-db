@@ -2,6 +2,7 @@ company:
   en: Waymo
   zh: Waymo
 slug: waymo
+region: global
 sector:
   en: Autonomous Driving
   zh: 自动驾驶
