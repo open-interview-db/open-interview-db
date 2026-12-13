@@ -1,0 +1,88 @@
+company:
+  en: Akuna Capital
+  zh: Akuna Capital
+slug: akuna-capital
+sector:
+  en: Quantitative Trading
+  zh: 量化交易
+sessions:
+  - id: akuna-capital-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer: Trade Feed Reconciliation"
+      zh: 软件工程师：交易数据对账
+    rounds:
+      - name:
+          en: Trade Feed Reconciliation
+          zh: 交易数据对账
+        questions:
+          en:
+            - Given two lists of trade execution records, how would you reconcile them and identify discrepancies between the feeds?
+          zh:
+            - 给定两份交易执行记录，如何对账并找出两个数据源之间的差异？
+  - id: akuna-capital-swe-02
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineering Online Assessment
+      zh: 软件工程在线测评
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Given an array of project net profits and a threshold, sort the values and use two pointers to count pairs whose combined profit exceeds the threshold.
+          zh:
+            - 给定一组项目净利润和一个阈值，请对数值排序并使用双指针，统计合计利润超过阈值的项目对数。
+  - id: akuna-capital-finance-01
+    role_tag: Finance
+    period: 2025 Q4
+    title:
+      en: Quantitative trading internship assessment
+      zh: 量化交易实习评估
+    rounds:
+      - name:
+          en: Mental calculation and sequence patterns
+          zh: 心算与数列规律
+        questions:
+          en:
+            - Solve rapid mental arithmetic problems, including large numbers, and identify patterns in arithmetic, geometric, fractional, and letter sequences.
+          zh:
+            - 快速完成心算题（包括较大的数字），并找出等差、等比、分数及字母数列的规律。
+      - name:
+          en: Probability and bet sizing
+          zh: 概率与下注金额计算
+        questions:
+          en:
+            - Given event probabilities and betting odds, calculate the stake needed to win $1,000 if the bet succeeds.
+          zh:
+            - 根据事件概率和赔率，计算下注成功时净赢 1,000 美元所需的下注金额。
+      - name:
+          en: Commodity options market making and recall
+          zh: 大宗商品期权做市与记忆
+        questions:
+          en:
+            - Set bid and ask prices for options on coded commodity contracts in a market-making scenario, then recall the first contract code shown.
+          zh:
+            - 在做市情境中为编码的大宗商品合约期权设定买卖报价，并回忆最先出现的合约代码。
+  - id: akuna-capital-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering phone screen
+      zh: 软件工程电话初筛
+    rounds:
+      - name:
+          en: Company, project, and engineering discussion
+          zh: 公司、项目与工程经验
+        questions:
+          en:
+            - What does Akuna Capital do, and what aspects of its company culture stand out to you?
+            - Describe a project building an internal trading tool, a major challenge you faced, and how you resolved a disagreement with teammates.
+            - Describe a programming library you used to build a market data validation tool and explain how it helped.
+          zh:
+            - Akuna Capital 的业务是什么？公司的哪些文化特点让你印象深刻？
+            - 请介绍一个构建内部交易工具的项目、遇到的主要挑战，以及你如何解决与队友的分歧。
+            - 请介绍一个你用于构建市场数据校验工具的编程库，并说明它如何帮助你完成工作。

@@ -1,0 +1,244 @@
+company:
+  en: Coinbase
+  zh: Coinbase
+slug: coinbase
+sector:
+  en: Digital Assets
+  zh: 加密资产
+sessions:
+  - id: coinbase-swe-trading-01
+    role_tag: SWE
+    period: "2026 Q1"
+    title:
+      en: "Core Backend Engineer · Trading Systems Loop"
+      zh: "核心后端工程师 · 交易系统面试"
+    rounds:
+      - name:
+          en: "Matching engine and debugging"
+          zh: "撮合引擎与排障"
+        questions:
+          en:
+            - "Code an in-memory limit order book with price-time priority. A buy order can fill against several asks and leave a remainder on the book."
+            - "Two concurrent orders each reserved 80 dollars when only 100 were available. How would you reproduce the race and fix the balance update?"
+          zh:
+            - "手写一个内存限价订单簿，按价格优先、同价时间优先撮合。一笔买单可以吃掉多笔卖单，剩余部分继续挂单。"
+            - "账户可用余额只有 100 美元，两笔并发订单却各冻结了 80 美元。这个竞态怎么复现，余额更新逻辑怎么改？"
+      - name:
+          en: "Market data"
+          zh: "实时行情"
+        questions:
+          en:
+            - "Design WebSocket fan-out for order book updates on a busy trading pair. How does a reconnecting client know whether it needs a fresh snapshot?"
+          zh:
+            - "设计热门交易对的 WebSocket 盘口推送服务。客户端断线重连后，怎么判断要不要重新拉一份快照？"
+      - name:
+          en: "Ledger design"
+          zh: "账本设计"
+        questions:
+          en:
+            - "Design a crypto deposit and withdrawal ledger. What entries would you make if a chain reorg reverses a deposit after the user has withdrawn some of it?"
+          zh:
+            - "设计一套数字资产充提账本。用户充值后已经提走了一部分，链上重组又撤销了原来的充值，这笔账怎么记？"
+  - id: coinbase-data-risk-01
+    role_tag: Data
+    period: "2025 Q4"
+    title:
+      en: "Risk Data Engineer · Technical Screen"
+      zh: "风控数据工程师 · 技术初面"
+    rounds:
+      - name:
+          en: "SQL and money movement (60 min)"
+          zh: "SQL 与资金流水（60 分钟）"
+        questions:
+          en:
+            - "Write SQL to group users by signup week and measure conversion from signup to first deposit to first trade within seven days."
+            - "For each cohort, how would you calculate first-week trading volume in USD without counting the same fill twice when events are replayed?"
+            - "Design an idempotent fiat deposit pipeline. The bank can report the same transfer through a webhook and a nightly settlement file."
+            - "A long-time customer suddenly requests a much larger withdrawal than usual. What other signals would you use to decide whether to flag it for fraud review?"
+          zh:
+            - "按注册周给用户分组，写 SQL 算注册后七天内，从注册到首次入金、再到首次交易的各步转化率。"
+            - "再按组汇总用户注册后七天内的美元交易额。事件重放时怎么避免同一笔成交算两次？"
+            - "银行可能通过回调和夜间结算文件各报一次同一笔转账。法币入金流程怎么做幂等？"
+            - "老用户突然发起一笔远超平时金额的提现。还要结合哪些信号，才能决定是否转给反欺诈团队复核？"
+  - id: coinbase-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer interview on order processing, token issuance, and AI projects
+      zh: 软件工程师面试：订单处理、代币发行与 AI 项目
+    rounds:
+      - name:
+          en: Order processing coding
+          zh: 订单处理编程
+        questions:
+          en:
+            - Parse transaction input and implement order state transitions across active, suspended, and voided states. Choose data structures that support the required operations and write tests for the edge cases.
+          zh:
+            - 解析交易输入，实现订单在进行中、暂停和作废状态间的转换。选择支持所需操作的数据结构，并为边界情况编写测试。
+      - name:
+          en: Token issuance coding
+          zh: 代币发行编程
+        questions:
+          en:
+            - Parse JSON requests and implement rules for issuing digital collectibles and aggregating issuance records. Handle invalid input and debug the implementation.
+          zh:
+            - 解析 JSON 请求，实现数字藏品发行及发行记录汇总规则。处理无效输入并调试实现。
+      - name:
+          en: Hiring manager behavioral
+          zh: 招聘经理行为面试
+        questions:
+          en:
+            - Describe an AI or LLM project you worked on, your contributions, and a difficult technical decision or trade-off you handled.
+          zh:
+            - 介绍一个你参与的 AI 或大语言模型项目、你的贡献，以及你处理过的一项技术难题或取舍。
+  - id: coinbase-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer: dependency-constrained transaction fee optimization"
+      zh: 软件工程师：依赖约束下的交易手续费优化
+    rounds:
+      - name:
+          en: Technical interview
+          zh: 技术面试
+        questions:
+          en:
+            - Given a tree of transactions with sizes and fees, select a set that maximizes total fees within a block size limit, where each included transaction requires all its ancestors. How would you handle scalability?
+          zh:
+            - 给定一棵包含交易大小和手续费的树，在区块大小限制内选择手续费总额最大的交易集合；每笔入选交易都必须包含其所有祖先。如何处理规模扩展？
+  - id: coinbase-swe-03
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer Online Assessment
+      zh: 软件工程师在线测评
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Implement a crypto wallet ledger that creates wallets and transfers funds between them.
+            - Return the wallets with the top k total outgoing transfer amounts.
+            - Implement scheduled transfers and process them in order using a queue.
+            - Merge two wallets and support balance queries at a given timestamp; after a merge, remove the old wallet from active use but retain its history for queries before the merge.
+          zh:
+            - 实现一个加密资产钱包账本，支持创建钱包和在钱包之间转账。
+            - 返回累计转出金额排名前 k 的钱包。
+            - 使用队列实现定时转账，并按顺序处理。
+            - 合并两个钱包并支持查询指定时间点的余额；合并后旧钱包不再活跃，但须保留历史记录以处理合并前的查询。
+  - id: coinbase-ml-01
+    role_tag: AI/ML
+    period: 2026 Q1
+    title:
+      en: Machine Learning Engineer assessment
+      zh: 机器学习工程师评估
+    rounds:
+      - name:
+          en: Transaction risk modeling and coding assessment
+          zh: 交易风险建模与编程评估
+        questions:
+          en:
+            - For crypto transaction risk scoring, what benefits can an ensemble of models offer over a single model?
+            - Given weights and inputs for a fully connected network used to classify wallet activity, calculate its output after applying the sigmoid activation.
+            - Given a list of values, find a local maximum.
+            - Implement a bagging classifier using the provided base classifier and training inputs and outputs.
+            - Implement k-means clustering using the provided distance function.
+          zh:
+            - 在加密交易风险评分中，集成多个模型相比单个模型有哪些优势？
+            - 给定用于分类钱包活动的全连接网络权重和输入，计算经过 sigmoid 激活函数后的输出。
+            - 给定一个数列，找出一个局部最大值。
+            - 使用给定的基分类器、训练输入和输出，实现一个 bagging 分类器。
+            - 使用给定的距离函数实现 k-means 聚类。
+  - id: coinbase-swe-04
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineering technical interviews
+      zh: 软件工程技术面试
+    rounds:
+      - name:
+          en: Marketplace and trade analytics
+          zh: 交易市场与成交分析
+        questions:
+          en:
+            - Given a user's location and crypto assets offered by different exchange venues at different prices, write functions to find the lowest price for an asset and the nearest venue offering it.
+            - Given trade records with trade IDs, assets, total values, and timestamps, calculate the trade count, total value, and average trade value within a time range.
+            - Using those trade records and a time range, return the K trades with the highest values; implement the selection with a max heap.
+          zh:
+            - 给定用户位置及不同交易场所提供的加密资产和价格，编写函数，分别查找某资产的最低价格，以及提供该资产且距离用户最近的场所。
+            - 给定包含成交编号、资产、成交总额和时间戳的记录，计算指定时间范围内的成交笔数、总成交额和平均每笔成交额。
+            - 根据这些成交记录和指定时间范围，返回金额最高的 K 笔成交；使用最大堆实现筛选。
+      - name:
+          en: Interleaved market data iterators
+          zh: 交错读取市场数据的迭代器
+        questions:
+          en:
+            - Given a two-dimensional array of market updates, return its elements in interleaved order, taking one from each array in turn until all are exhausted.
+            - Define an iterator interface with hasNext and getNext, then implement list-backed and numeric range iterators.
+            - Combine the market update arrays and iterator implementations to build an iterator that returns elements in interleaved order.
+          zh:
+            - 给定二维市场更新数组，按交错顺序返回元素，每轮从各数组依次取一个，直到全部取完。
+            - 定义包含 hasNext 和 getNext 方法的迭代器接口，并实现基于列表和数值范围的迭代器。
+            - 结合市场更新数组和迭代器实现，构建按交错顺序返回元素的迭代器。
+  - id: coinbase-swe-05
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer technical interview
+      zh: 软件工程师技术面试
+    rounds:
+      - name:
+          en: Crypto asset discovery system design
+          zh: 加密资产发现系统设计
+        questions:
+          en:
+            - Design a discovery page for a crypto wallet that helps users find tokens and market insights. Cover the interface, backend services, data flow, performance, scalability, and reliability.
+          zh:
+            - 为加密钱包设计一个帮助用户发现代币和市场资讯的页面，说明界面、后端服务、数据流以及性能、扩展性和可靠性设计。
+  - id: coinbase-swe-06
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software Engineer interview: object-oriented design and React"
+      zh: 软件工程师面试：面向对象设计与 React
+    rounds:
+      - name:
+          en: Object-oriented design
+          zh: 面向对象设计
+        questions:
+          en:
+            - Design a portfolio map that supports creating and retrieving immutable snapshots of an account's asset balances.
+          zh:
+            - 设计一个资产组合映射结构，支持创建并读取账户资产余额的不可变快照。
+      - name:
+          en: React form
+          zh: React 表单
+        questions:
+          en:
+            - Build a React form for submitting a token transfer, with fields for the asset, destination address, and amount.
+          zh:
+            - 用 React 构建代币转账表单，包含资产、收款地址和金额字段。
+  - id: coinbase-pm-01
+    role_tag: PM
+    period: 2024 Q2
+    title:
+      en: Product Manager Logic and Personality Screening
+      zh: 产品经理逻辑与性格测评
+    rounds:
+      - name:
+          en: Logic and Pattern Recognition Test
+          zh: 逻辑与规律识别测评
+        questions:
+          en:
+            - Solve pattern recognition, arithmetic, and fill-in-the-blank questions.
+          zh:
+            - 完成规律识别、算术和填空题。
+      - name:
+          en: Personality Assessment
+          zh: 性格测评
+        questions:
+          en:
+            - Complete a personality assessment covering workplace preferences and behaviors.
+          zh:
+            - 完成一项考察职场偏好与行为方式的性格测评。

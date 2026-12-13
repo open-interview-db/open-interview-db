@@ -1,0 +1,120 @@
+company:
+  en: Applied Intuition
+  zh: Applied Intuition
+slug: applied-intuition
+sector:
+  en: Autonomous Vehicle Software
+  zh: 自动驾驶软件
+sessions:
+  - id: applied-intuition-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software engineering phone screen: parsing nested vehicle configuration messages"
+      zh: 软件工程电话面试：解析嵌套车辆配置消息
+    rounds:
+      - name:
+          en: "Phone screen: nested vehicle configuration parser"
+          zh: 电话面试：嵌套车辆配置解析器
+        questions:
+          en:
+            - Implement a parser for nested vehicle configuration messages, then provide functions to return a message's size and a field's type.
+          zh:
+            - 实现嵌套车辆配置消息解析器，并提供函数返回消息大小和字段类型。
+  - id: applied-intuition-swe-02
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineering interview
+      zh: 软件工程面试
+    rounds:
+      - name:
+          en: Recruiter call
+          zh: 招聘沟通
+        questions:
+          en:
+            - Introduce yourself and describe your most recent internship experience. Why are you interested in Applied Intuition, and which role are you pursuing?
+          zh:
+            - 请介绍自己和最近一次实习经历。你为什么对 Applied Intuition 感兴趣，想申请什么岗位？
+  - id: applied-intuition-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer Algorithm Interview
+      zh: 软件工程师算法面试
+    rounds:
+      - name:
+          en: Onsite Coding
+          zh: 现场编程
+        questions:
+          en:
+            - Given a grid of buildings and empty cells, find the empty cell with minimum total distance to all buildings; buildings can be traversed, and the new house may be built on an existing house.
+          zh:
+            - 给定由建筑物和空地组成的网格，找到到所有建筑物总距离最小的空地；可以穿过建筑物，也可以在已有建筑物上建新房。
+  - id: applied-intuition-swe-04
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer coding interview
+      zh: 软件工程师编程面试
+    rounds:
+      - name:
+          en: Onsite coding
+          zh: 现场编程
+        questions:
+          en:
+            - Merge overlapping 2D line segment point sets. The points within each segment are sorted, but the segments are not.
+          zh:
+            - 合并有重叠的二维线段点集。每条线段内的点已排序，但线段之间未排序。
+  - id: applied-intuition-swe-05
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer: product knowledge and work expectations"
+      zh: 软件工程师：产品认知与工作预期
+    rounds:
+      - name:
+          en: "HR: product knowledge and work expectations"
+          zh: HR：产品认知与工作预期
+        questions:
+          en:
+            - How does Applied Intuition's software support autonomous vehicle development, and where might customers use it in their workflows?
+            - Can you work from the office every day as part of an engineering team that values transparency?
+            - Can you meet an expectation of at least 50 working hours per week?
+          zh:
+            - Applied Intuition 的软件如何支持自动驾驶汽车开发？客户可能会在工作流程的哪些环节使用它？
+            - 你能否接受每天到办公室工作，并融入重视透明沟通的工程团队？
+            - 你能否接受每周至少工作 50 小时的要求？
+  - id: applied-intuition-swe-06
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering technical interview
+      zh: 软件工程技术面试
+    rounds:
+      - name:
+          en: Coding and geometric reasoning
+          zh: 编程与几何推理
+        questions:
+          en:
+            - Given a collection of simulator asset paths with embedded sizes and contents, group files that are duplicates. How would you use size to narrow comparisons before checking content hashes?
+            - Given two line segments in a road map, determine whether they intersect, including cases with vertical segments and shared endpoints.
+          zh:
+            - 给定一组包含大小和内容信息的仿真资源路径，如何找出重复文件？如何先按大小缩小比较范围，再检查内容哈希？
+            - 给定道路地图中的两条线段，判断它们是否相交，并处理垂直线段和端点重合的情况。
+      - name:
+          en: Language tooling
+          zh: 语言工具
+        questions:
+          en:
+            - Implement a small compiler for a configuration language used to describe vehicle scenarios.
+          zh:
+            - 为描述车辆场景的配置语言实现一个小型编译器。
+      - name:
+          en: Storage system design
+          zh: 存储系统设计
+        questions:
+          en:
+            - Design a key-value store for simulation settings with transaction support.
+          zh:
+            - 设计一个用于存储仿真设置、支持事务的键值存储系统。

@@ -1,0 +1,331 @@
+company:
+  en: Stripe
+  zh: Stripe
+slug: stripe
+sector:
+  en: Payments & Fintech
+  zh: 支付与金融科技
+sessions:
+  - id: stripe-swe-integration-01
+    role_tag: SWE
+    period: "2026 Q1"
+    title:
+      en: "Backend Engineer · Integration and Debugging Loop"
+      zh: "后端工程师 · 接口集成与排障面试"
+    rounds:
+      - name:
+          en: "Coding screen"
+          zh: "编程初面"
+        questions:
+          en:
+            - "Parse Accept-Language and pick the best locale we support. Handle wildcards, tied weights and languages the client explicitly rejects."
+          zh:
+            - "解析 Accept-Language，从服务端支持的语言里选出最匹配的一种。要考虑通配符、权重相同和客户端明确拒绝的语言。"
+      - name:
+          en: "API integration"
+          zh: "接口集成"
+        questions:
+          en:
+            - "Use this FX rates endpoint to convert an invoice from euros to yen. It only quotes pairs against the US dollar."
+            - "Match payment and refund webhooks to invoices and report what's still due. Events may arrive twice or in reverse order."
+          zh:
+            - "用这个汇率接口把一张欧元账单换算成日元，接口只提供各种货币对美元的报价。"
+            - "把支付和退款 webhook 跟账单对上，算出每张账单还欠多少。事件可能重复，也可能先收到退款再收到付款。"
+      - name:
+          en: "Debugging in an existing repo"
+          zh: "现场排查代码问题"
+        questions:
+          en:
+            - "The payment API rejects a valid partial refund on a yen charge. Reproduce it in this repo and fix the failing path."
+            - "What regression test would catch the same bug for other currencies with no minor unit?"
+          zh:
+            - "一笔日元支付的部分退款金额明明合法，API 却报错。用这份代码复现一下，找到问题并修好。"
+            - "其他不设小数位的币种也可能出同样的问题，回归测试怎么写？"
+  - id: stripe-swe-billing-01
+    role_tag: SWE
+    period: "2025 Q4"
+    title:
+      en: "Senior Backend Engineer · Billing and System Design"
+      zh: "高级后端工程师 · 计费与系统设计"
+    rounds:
+      - name:
+          en: "Round 1 · Pricing and payments"
+          zh: "一面 · 计价与支付"
+        questions:
+          en:
+            - "Write a shipping calculator with a different rate table per destination. The first three items ship at one rate and each extra item at a lower rate."
+            - "A merchant changes the tiers next week. How would you make sure rerunning last month's invoices gives the original totals?"
+            - "A charge request timed out after it reached the bank. How would you handle a retry with the same idempotency key while the first request is still pending?"
+          zh:
+            - "写一个按目的地查价的运费计算器。前三件按一个单价收，超出三件的部分按更低的单价收。"
+            - "商家下周要改计费阶梯，怎么保证重算上个月的账单时金额跟原来一样？"
+            - "扣款请求发到银行后超时了，第一笔结果还没回来，商户就带着同一个幂等键重试了。怎么处理？"
+      - name:
+          en: "Round 2 · Merchant infrastructure"
+          zh: "二面 · 商户基础设施"
+        questions:
+          en:
+            - "Design webhook delivery for thousands of merchants. How do you retry a day's backlog for one merchant without delaying fresh events for others?"
+            - "Design the payout ledger for a marketplace. Where would you record a refund that comes in after the seller has been paid?"
+          zh:
+            - "给几千家商户设计一套 webhook 投递系统。一家商户积压了一整天的事件，怎么重试才不会拖慢其他商户的新消息？"
+            - "设计电商平台给卖家打款的结算账本。货款已经打给卖家了，之后又来了笔退款，这笔账怎么记？"
+  - id: stripe-swe-product-01
+    role_tag: SWE
+    period: "2025 Q3"
+    title:
+      en: "Product Engineer (Full Stack) · Onsite Loop"
+      zh: "产品研发工程师（全栈）· 现场面试"
+    rounds:
+      - name:
+          en: "API design and refactoring"
+          zh: "API 设计与重构"
+        questions:
+          en:
+            - "Refactor this checkout endpoint so new clients get an itemized tax breakdown and older clients still receive a single amount."
+            - "A merchant upgrades the API but keeps its old webhook version. Which payloads should your compatibility tests cover?"
+          zh:
+            - "重构这个结账接口，让新客户端能拿到分项税费，旧客户端仍然只收到税费总额。"
+            - "商户升级了 API，webhook 还用旧版本。兼容性测试要覆盖哪些报文？"
+      - name:
+          en: "Production debugging"
+          zh: "线上排障"
+        questions:
+          en:
+            - "Checkout takes two seconds longer on mobile, but the payment API is just as fast. Walk me through how you'd use a browser trace to narrow it down."
+          zh:
+            - "移动端结账慢了两秒，支付 API 耗时没变。拿到浏览器的性能记录后，你会怎么缩小排查范围？"
+      - name:
+          en: "Incident review"
+          zh: "故障复盘"
+        questions:
+          en:
+            - "Tell me about an outage you reviewed with another team. What changed in both teams' release processes afterward?"
+          zh:
+            - "讲一次你和其他团队一起复盘的线上故障。复盘后，两边的发布流程分别改了什么？"
+  - id: stripe-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer phone screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Payment reconciliation coding
+          zh: 支付对账编程
+        questions:
+          en:
+            - Given a merchant payout and a list of settlement records, find the record ID that exactly matches the payout.
+            - Using the matching record, if the amounts agree, find the earliest settlement date.
+          zh:
+            - 给定一笔商户结算款和一组结算记录，找出金额完全匹配的记录 ID。
+            - 基于匹配记录，在金额一致时找出最早的结算日期。
+  - id: stripe-frontend-01
+    role_tag: Frontend
+    period: 2025 Q3
+    title:
+      en: "Frontend phone screen: regional payment reference validation"
+      zh: 前端电话面试：地区支付参考号校验
+    rounds:
+      - name:
+          en: "Frontend coding: payment reference form"
+          zh: 前端编程：支付参考号表单
+        questions:
+          en:
+            - Build a form that selects a region and validates a payment reference against its letter and digit format. Reset the form when the region changes and clear errors when the reference changes; explain accessibility and production readiness.
+          zh:
+            - 构建一个可选择地区并按字母和数字格式校验支付参考号的表单。切换地区时重置表单，参考号变化时清除错误；说明无障碍设计和生产环境准备工作。
+  - id: stripe-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer, Payments Platform and Behavioral Interview
+      zh: 软件工程师：支付平台与行为面试
+    rounds:
+      - name:
+          en: Merchant Onboarding Verification
+          zh: 商户入驻验证
+        questions:
+          en:
+            - How would you design a merchant verification flow for a payments platform, balancing compliance, fraud prevention, data collection, and a low-friction onboarding experience?
+          zh:
+            - 如何为支付平台设计商户验证流程，在满足合规要求、防范欺诈、收集必要资料的同时，降低入驻流程的操作成本？
+      - name:
+          en: Wallet Team Behavioral Interview
+          zh: 钱包团队行为面试
+        questions:
+          en:
+            - Describe a project where you made a measurable technical impact. What was the goal, what did you do, and what changed as a result?
+            - Describe a consequential decision you made with incomplete information. What options did you weigh, and what was the outcome?
+            - What interests you about building a cross-merchant wallet at Stripe?
+            - What kind of work environment helps you do your best work, and what conditions make it harder?
+          zh:
+            - 请介绍一个你带来可衡量技术成果的项目：目标是什么，你做了什么，最终产生了什么变化？
+            - 请讲述一次你在信息不完整时作出重要决策的经历：你权衡了哪些方案，结果如何？
+            - Stripe 的跨商户钱包业务有哪些方面吸引你？
+            - 什么样的工作环境有助于你发挥所长，什么情况会让工作变得更困难？
+  - id: stripe-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering interview
+      zh: 软件工程面试
+    rounds:
+      - name:
+          en: Technical interview
+          zh: 技术面试
+        questions:
+          en:
+            - "Given a package's weight and destination region, calculate its shipping cost: $10 for the first 100 grams, $2 per additional 100 grams, plus the region surcharge."
+          zh:
+            - 给定包裹重量和目的地区域，计算运费：首 100 克收费 10 美元，每增加 100 克加收 2 美元，并加上相应的地区附加费。
+  - id: stripe-swe-04
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering phone screen
+      zh: 软件工程电话面试
+    rounds:
+      - name:
+          en: Coding screen
+          zh: 编程面试
+        questions:
+          en:
+            - Given a CSV string of subscription billing records, calculate each payment provider's fee and print the record ID, transaction type, provider, and fee. How do country-specific rates and merchant-level volume discounts above a threshold affect the calculation?
+          zh:
+            - 给定订阅账单记录组成的 CSV 字符串，计算各支付服务商的手续费，并输出记录 ID、交易类型、服务商和手续费。如何处理按国家区分的费率，以及商户累计交易额超过阈值后的折扣？
+  - id: stripe-swe-05
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering coding interview
+      zh: 软件工程编程面试
+    rounds:
+      - name:
+          en: Payout Batch Data Checks
+          zh: 批量出款数据校验
+        questions:
+          en:
+            - Read six fields from a payout batch CSV and check that every field is non-empty.
+          zh:
+            - 读取批量出款 CSV 中的六个字段，并检查每个字段是否非空。
+      - name:
+          en: Payout Risk Rules
+          zh: 出款风险规则
+        questions:
+          en:
+            - Validate that each payout amount is within the permitted range and its destination rail is not on the blocked list; flag any payout that fails either rule.
+          zh:
+            - 校验每笔出款金额是否在允许范围内、目标支付渠道是否不在禁用列表中；任一规则不通过就标记该笔出款。
+      - name:
+          en: Vendor Payout Pattern Matching
+          zh: 供应商出款模式匹配
+        questions:
+          en:
+            - Compare a payout's features, such as destination country, time window, and amount band, with the vendor's historical baseline; flag it if fewer than 50% match.
+          zh:
+            - 将出款的目标国家、时间段和金额区间等特征与供应商历史基线比较；匹配特征少于 50% 时标记该笔出款。
+      - name:
+          en: Payout Error Reports
+          zh: 出款错误报告
+        questions:
+          en:
+            - Replace vague payout failure labels with specific error codes, output at most two codes by priority or OK when there are none, and align report columns.
+          zh:
+            - 用具体错误码替代含糊的出款失败标签，按优先级最多输出两个错误码；没有错误时输出 OK，并对齐报告列。
+  - id: stripe-swe-06
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineering interview on payment reconciliation
+      zh: 支付对账软件工程面试
+    rounds:
+      - name:
+          en: "Coding: Reconcile merchant payouts"
+          zh: 编程：核对商户结算款
+        questions:
+          en:
+            - Given the current and target balances of several merchant payout accounts, describe a method to transfer funds between accounts until each reaches its target. The method need not minimize the number of transfers.
+          zh:
+            - 给定多个商户结算账户的当前余额和目标余额，描述一种账户间转账方案，使各账户达到目标余额；方案无需最少转账次数。
+  - id: stripe-swe-07
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineering interview focused on payment fee calculation
+      zh: 聚焦支付费用计算的软件工程面试
+    rounds:
+      - name:
+          en: Payment fee coding exercise
+          zh: 支付费用编程题
+        questions:
+          en:
+            - Implement a function that calculates merchant payout fees for different payout channels from the channel, amount, and currency. Extend it to support an additional fee rule.
+          zh:
+            - 实现一个函数，根据渠道、金额和币种计算商户提现费用。再扩展函数以支持一条额外的费用规则。
+  - id: stripe-swe-08
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineering online assessment
+      zh: 软件工程在线测评
+    rounds:
+      - name:
+          en: Payment card validation algorithms
+          zh: 支付卡验证算法
+        questions:
+          en:
+            - Validate a payment card number using the Luhn checksum and identify its brand from its length and prefix.
+            - For a card number with an unknown brand, report whether its Luhn checksum is valid and return UNKNOWN when it passes.
+            - Given a card number with redacted digits, count the valid original numbers by brand using the checksum and brand rules.
+            - Given a damaged card number, find all valid originals that could result from one digit change, removal, addition, or adjacent swap.
+          zh:
+            - 使用 Luhn 校验和及长度、前缀规则验证支付卡号，并识别其品牌。
+            - 对于品牌未知的卡号，判断其 Luhn 校验和是否有效；若通过则返回 UNKNOWN。
+            - 给定部分数字被遮盖的卡号，根据校验和及品牌规则统计各品牌的有效原始卡号数量。
+            - 给定损坏的卡号，找出通过一次数字替换、删除、添加或相邻数字交换可能得到的所有有效原卡号。
+  - id: stripe-swe-09
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineer: Billing Notifications and Integrations"
+      zh: 软件工程师：账单通知与系统集成
+    rounds:
+      - name:
+          en: Subscription Renewal Notifications Coding
+          zh: 订阅续费通知编程
+        questions:
+          en:
+            - Parse subscription records and notification requests from stdin, then print the required renewal email results using the specified format.
+          zh:
+            - 从标准输入解析订阅记录和通知请求，再按指定格式输出续费邮件结果。
+      - name:
+          en: Payment Ledger Debugging
+          zh: 支付账本调试
+        questions:
+          en:
+            - Given buggy code and failing tests for recording merchant payout entries, find and fix the defects so the expected cases pass.
+          zh:
+            - 给出记录商户打款账目的错误代码和失败测试，找出并修复缺陷，使预期用例通过。
+      - name:
+          en: Tax Service Integration Design
+          zh: 税务服务集成设计
+        questions:
+          en:
+            - Design how to integrate a third-party tax calculation service into merchant checkout, covering API contracts, update handling, quotas, caching, retries, storage, and graceful degradation.
+          zh:
+            - 设计将第三方税额计算服务集成到商户结账流程的方案，涵盖 API 契约、更新处理、配额、缓存、重试、存储和降级处理。
+      - name:
+          en: "Hiring Manager: Project and Decision Making"
+          zh: 招聘经理面试：项目与决策
+        questions:
+          en:
+            - Describe a merchant billing project you led, including your role, key decisions, and measurable outcome.
+            - Describe how you resolved disagreement between engineering and finance stakeholders while delivering a payment change.
+            - Describe a production billing failure you investigated, its root cause, and the improvements you made.
+            - Describe how you prioritized competing payment reliability and feature deadlines.
+          zh:
+            - 介绍你主导的商户账单项目，包括你的职责、关键决策和可衡量的结果。
+            - 介绍你如何协调工程与财务团队的分歧，并交付一项支付变更。
+            - 介绍你调查的一次账单生产故障、根本原因以及后续改进。
+            - 介绍你如何在支付可靠性工作和功能交付期限之间安排优先级。

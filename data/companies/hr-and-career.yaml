@@ -1,0 +1,58 @@
+company:
+  en: HR & Career
+  zh: HR 与职业发展
+slug: hr-and-career
+sector:
+  en: Recruiting & Compensation
+  zh: 招聘与薪酬
+sessions:
+  - id: hr-and-career-recruiter-01
+    role_tag: HR
+    period: "2025-2026"
+    title:
+      en: "Recruiter Phone Screen"
+      zh: "招聘初筛 · HR 电话面"
+    rounds:
+      - name:
+          en: "Background and timing (~20 min)"
+          zh: "工作经历与入职时间（约 20 分钟）"
+        questions:
+          en:
+            - "I see a six-month gap after your team was laid off. How did you spend that time?"
+            - "What made you start looking again, and what do you want in your next team that you're missing today?"
+            - "Before we get into the interviews, what compensation range would make a move worthwhile for you?"
+            - "Are you working around another offer deadline? When would you need a decision from us?"
+          zh:
+            - "你之前的团队被裁撤后，简历上有半年的空档。那段时间主要在做什么？"
+            - "这次为什么想换工作？你希望下一个团队能提供哪些现在缺少的机会？"
+            - "安排后面的面试前，先聊聊你的薪资预期，什么范围你会考虑跳槽？"
+            - "手头有别的 offer 快到期了吗？最晚需要我们什么时候给结果？"
+  - id: hr-and-career-hiring-manager-01
+    role_tag: Behavioral
+    period: "2026 Q2"
+    title:
+      en: "Hiring Manager Interview & Offer Negotiation"
+      zh: "用人经理终面与薪酬谈判"
+    rounds:
+      - name:
+          en: "Hiring manager · Scope and expectations"
+          zh: "用人经理面 · 职责与预期"
+        questions:
+          en:
+            - "Tell me about a project where you took on more responsibility than your title suggested. Which decisions were yours?"
+            - "What would you like to ask me about how we judge performance and decide who's ready for promotion?"
+          zh:
+            - "讲一个你实际承担的责任超出当时职级的项目。哪些决策是你拍板的？"
+            - "关于我们团队怎么评绩效、怎么判断一个人能不能晋升，你有什么想问我的？"
+      - name:
+          en: "Offer call with recruiting"
+          zh: "HR 沟通定级与待遇"
+        questions:
+          en:
+            - "Your onsite feedback was strong, but the panel recommended one level below the role you applied for. What would you want us to reconsider?"
+            - "You mentioned a higher offer elsewhere and we're at the top of our base band. What mix of equity and signing bonus would close the gap?"
+            - "We're a private startup. What would you need to know about the option grant before comparing it with the stock in your other offer?"
+          zh:
+            - "现场面试反馈很好，但评审建议比应聘岗位低定一级。你希望我们重新评估哪些经历？"
+            - "你说另一家的报价更高，我们的底薪已经到上限了。股权和签字费怎么搭配才能补上差距？"
+            - "我们是还没上市的创业公司。拿这份期权和另一家给的股票比，你需要先问清哪些条件和风险？"

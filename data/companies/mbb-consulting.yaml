@@ -1,0 +1,95 @@
+company:
+  en: McKinsey / BCG / Bain
+  zh: 麦肯锡 / 波士顿咨询 / 贝恩
+slug: mbb-consulting
+sector:
+  en: Management Consulting
+  zh: 管理咨询
+sessions:
+  - id: mbb-consulting-strategy-01
+    role_tag: Consulting
+    period: "2025 Q3"
+    title:
+      en: "Strategy Consultant · First Round"
+      zh: "战略咨询顾问 · 一面"
+    rounds:
+      - name:
+          en: "Market sizing · EV charging"
+          zh: "市场规模估算 · 充电桩"
+        questions:
+          en:
+            - "Estimate how many public EV charging ports a metro area of five million people needs."
+            - "Half the drivers can charge at home, but commuters all plug in around six. How would you size the network for that peak?"
+          zh:
+            - "一个常住人口 500 万的都市圈，大概需要多少个公共充电接口？"
+            - "一半车主能在家充电，但通勤的人都集中在傍晚六点充，按这个高峰来算要配多少个接口？"
+      - name:
+          en: "Profitability · Retail chain"
+          zh: "盈利分析 · 连锁零售"
+        questions:
+          en:
+            - "A retail chain's revenue was flat year over year, but profit fell 15%. Which figures would you ask the CFO for first?"
+            - "The chain opened 30 stores and closed none. What could flat revenue be hiding about the older stores?"
+          zh:
+            - "一家连锁零售商今年销售额持平，利润却少了 15%。你会先向财务总监要哪几组数？"
+            - "今年新开了 30 家店，一家都没关。总营收没变，老店的经营情况可能发生了什么变化？"
+  - id: mbb-consulting-pricing-02
+    role_tag: Consulting
+    period: "2026 Q1"
+    title:
+      en: "Strategy Consultant · Second Round"
+      zh: "战略咨询顾问 · 二面"
+    rounds:
+      - name:
+          en: "Partner case · SaaS pricing"
+          zh: "合伙人案例 · SaaS 定价"
+        questions:
+          en:
+            - "A payroll platform charges per admin seat, but some clients run payroll for thousands of employees with one admin. Would you switch to charging per payslip?"
+            - "How would you estimate the revenue at risk when existing contracts come up for renewal?"
+          zh:
+            - "一家薪资软件公司按管理员席位收费，有些客户一个管理员就能给几千人发工资。你建议改成按工资单数量收费吗？"
+            - "老合同陆续到期换成新定价，有多少收入可能保不住，怎么估？"
+      - name:
+          en: "Market entry · Southeast Asia"
+          zh: "市场进入 · 东南亚"
+        questions:
+          en:
+            - "The same client can fund one launch in Southeast Asia. How would you choose between Indonesia and Vietnam?"
+            - "A local payroll provider offers its distribution network in exchange for exclusivity. What would make you take that deal?"
+          zh:
+            - "这家公司的预算只够先进入一个东南亚市场，印尼和越南怎么选？"
+            - "当地一家薪资服务商愿意开放销售渠道，但要求独家代理。什么条件下你会答应？"
+  - id: mbb-consulting-operations-01
+    role_tag: Consulting
+    period: "2025-2026"
+    title:
+      en: "Associate · Operations & Private Equity Diligence"
+      zh: "咨询顾问 · 运营改善与私募尽调"
+    rounds:
+      - name:
+          en: "Personal experience interview"
+          zh: "个人经历面试（PEI）"
+        questions:
+          en:
+            - "Tell me about a change you led that the people doing the work initially opposed. What did you say in the hardest conversation?"
+          zh:
+            - "讲一次你主导的改动被一线同事反对的经历。沟通最难的那次，你当时是怎么说的？"
+      - name:
+          en: "Operations case · Emergency department"
+          zh: "运营案例 · 医院急诊"
+        questions:
+          en:
+            - "Patients wait 90 minutes to see an ER doctor. How would you find the bottleneck and cut that wait without adding staff?"
+          zh:
+            - "病人到急诊后平均要等 90 分钟才能看上医生。怎么找出堵在哪一步，在不增员的情况下缩短等待时间？"
+      - name:
+          en: "Commercial diligence · Regional logistics"
+          zh: "商业尽调 · 区域物流"
+        questions:
+          en:
+            - "A PE fund is bidding for a regional carrier whose top two customers account for half of sales. How would you test whether those contracts will renew?"
+            - "If one customer leaves, how would the loss of route density affect the margin on the remaining deliveries?"
+          zh:
+            - "一家私募基金想买一家区域物流公司，前两大客户贡献了一半营收。怎么判断他们到期还会不会续约？"
+            - "如果走了一家大客户，每条线路的单量变少，剩下这些单的利润率会怎么变？"

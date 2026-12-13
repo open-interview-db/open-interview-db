@@ -1,0 +1,77 @@
+company:
+  en: Dropbox
+  zh: Dropbox
+slug: dropbox
+sector:
+  en: Cloud Storage & Productivity
+  zh: 云存储与效率工具
+sessions:
+  - id: dropbox-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering online assessment
+      zh: 软件工程在线测评
+    rounds:
+      - name:
+          en: "Online assessment: shared folder metadata store"
+          zh: 在线测评：共享文件夹元数据存储
+        questions:
+          en:
+            - Design an in-memory store for shared folder metadata with insert, get, update, and delete operations. Add file locking so concurrent operations do not cause data races.
+          zh:
+            - 设计一个用于存储共享文件夹元数据的内存数据库，支持插入、查询、更新和删除。加入文件锁，避免并发操作导致数据竞争。
+  - id: dropbox-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer onsite: project ownership, word feedback, and file processing API"
+      zh: 软件工程师现场面试：项目负责、单词反馈与文件处理 API
+    rounds:
+      - name:
+          en: "Project deep dive: collaborative folder recovery"
+          zh: 项目深入讨论：协作文件夹恢复
+        questions:
+          en:
+            - Walk through a project where you built recovery for shared folders, explaining your ownership, key design decisions, and how you handled tradeoffs.
+          zh:
+            - 请深入介绍你负责开发的共享文件夹恢复项目，说明你的职责、关键设计决策以及如何权衡取舍。
+      - name:
+          en: "Coding: file word feedback"
+          zh: 编程：文件名猜词反馈
+        questions:
+          en:
+            - Given a dictionary of file names, a secret name, and a guessed name, return per character whether it matches in position, appears elsewhere, or is absent.
+          zh:
+            - 给定文件名词典、隐藏文件名和猜测文件名，逐字符返回其是否位置匹配、出现在其他位置或不存在。
+      - name:
+          en: "Coding: batch file processing API"
+          zh: 编程：批量文件处理 API
+        questions:
+          en:
+            - Design an API that accepts a list of files for processing; how would you handle requests that run for a long time when individual files take substantial time to process?
+          zh:
+            - 设计一个接收文件列表并进行处理的 API；当单个文件处理耗时较长时，如何处理长时间运行的请求？
+  - id: dropbox-swe-03
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer Coding Interview
+      zh: 软件工程师编程面试
+    rounds:
+      - name:
+          en: Storage Traversal and Async Processing
+          zh: 存储遍历与异步处理
+        questions:
+          en:
+            - Implement an API that lists every document in a given workspace folder. Explain how to scale it for large folders, then implement an asynchronous job based on your design.
+          zh:
+            - 实现一个 API，列出指定工作区文件夹中的所有文档。说明如何扩展以处理大型文件夹，再根据设计实现异步任务。
+      - name:
+          en: Collaborative Word Guessing
+          zh: 协作猜词游戏
+        questions:
+          en:
+            - Implement a two-player game where one player chooses a word and the other guesses letters; reveal matching positions and record misses. Then discuss and sketch pseudocode for handling a chooser who can change the word while minimizing the guesser's information.
+          zh:
+            - 实现双人猜词游戏：一人选词，另一人猜字母；揭示命中字母的位置并记录未命中。再讨论并用伪代码描述选词者可中途换词时，如何尽量减少猜词者获得的信息。

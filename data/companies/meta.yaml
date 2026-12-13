@@ -1,0 +1,1044 @@
+company:
+  en: Meta
+  zh: Meta
+slug: meta
+sector:
+  en: Social Media
+  zh: 社交媒体
+sessions:
+  - id: meta-swe-product-01
+    role_tag: SWE
+    period: "2025 Q4"
+    title:
+      en: "Product Software Engineer · Full Loop"
+      zh: "产品研发工程师 · 全流程"
+    rounds:
+      - name:
+          en: "Coding screen"
+          zh: "编程初面"
+        questions:
+          en:
+            - "Build a recently viewed list with room for 100 profiles. Viewing a profile again should move it to the front in constant time."
+            - "Merge several feeds sorted by timestamp and return the newest 20 distinct posts."
+          zh:
+            - "写一个最近访问列表，最多保留 100 个看过的个人主页。再次访问时，要求在常数时间内把它移到最前面。"
+            - "给你多条按时间排好序的信息流，合并后取出最新的 20 条帖子，不能重复。"
+      - name:
+          en: "Product architecture"
+          zh: "产品架构"
+        questions:
+          en:
+            - "Design the Reels feed from candidate retrieval through ranking. How quickly can a skip change what appears on the next swipe?"
+          zh:
+            - "设计 Reels 从召回到排序的整条推荐链路。用户划走一个视频后，这个信号来得及影响下一条推荐吗？"
+      - name:
+          en: "System design"
+          zh: "系统设计"
+        questions:
+          en:
+            - "Design a notification service that can handle a million likes a minute on a viral post. How would you group alerts for the creator?"
+          zh:
+            - "一条爆款帖子每分钟收到一百万个赞，通知系统怎么扛住这个量？发给作者的提醒怎么合并？"
+      - name:
+          en: "Behavioral"
+          zh: "行为面试"
+        questions:
+          en:
+            - "When have you and another engineer disagreed on the goal of an open-ended project? How did you decide what to ship first?"
+          zh:
+            - "讲一次需求没定，你和另一位工程师对项目目标又有分歧的经历。第一版做什么，最后是怎么定下来的？"
+  - id: meta-data-product-01
+    role_tag: Data
+    period: "2026 Q1"
+    title:
+      en: "Product Data Scientist · Phone Screen + Onsite"
+      zh: "产品数据科学家 · 电话面 + 现场面"
+    rounds:
+      - name:
+          en: "Phone screen · SQL and metrics"
+          zh: "电话面 · SQL 与指标"
+        questions:
+          en:
+            - "Write SQL for a funnel from signup to first follow on day zero to a return visit on day seven. What share of users makes it through each step?"
+            - "Facebook DAU fell 6% overnight. What would you check before telling the product team that fewer people used the app?"
+          zh:
+            - "用 SQL 算一个三步漏斗，从注册到当天首次关注，再到第七天回访。每一步的转化率是多少？"
+            - "Facebook 日活一夜之间跌了 6%，你先查什么来确认用户是不是真的变少了？"
+      - name:
+          en: "Onsite · Experimentation"
+          zh: "现场面 · 实验设计"
+        questions:
+          en:
+            - "A new sharing prompt also changes what friends in the control group see. How would you design an A/B test that accounts for those network effects?"
+            - "If you randomize groups of friends, how do you estimate uncertainty in the lift?"
+          zh:
+            - "实验组看到新的分享提示后，对照组好友收到的内容也会变。这个 A/B 实验怎么设计才能考虑到社交网络效应？"
+            - "如果按好友圈分组做随机实验，怎么估计提升幅度的置信区间？"
+      - name:
+          en: "Onsite · Integrity"
+          zh: "现场面 · 平台治理"
+        questions:
+          en:
+            - "A new fake-account detector has higher recall but lower precision. What data would help you choose a threshold for automatic suspension?"
+          zh:
+            - "新版虚假账号识别模型的召回率高了，精确率却降了。定自动封号的阈值之前还需要什么数据？"
+  - id: meta-pm-engagement-01
+    role_tag: PM
+    period: "2025 Q3"
+    title:
+      en: "Product Manager · Engagement Loop"
+      zh: "产品经理 · 用户活跃方向"
+    rounds:
+      - name:
+          en: "Product sense"
+          zh: "产品判断"
+        questions:
+          en:
+            - "People open more notifications after we bundle likes and comments. Which metrics would tell you whether they actually find the alerts useful?"
+            - "You can send one push today, either a close friend's update or a trending Reel. How would you choose?"
+          zh:
+            - "把点赞和评论通知合并后，用户点开的通知变多了。看哪些指标能判断这些提醒对用户到底有没有用？"
+            - "今天只能发一条推送，好友动态和热门 Reels 视频二选一，你怎么选？"
+      - name:
+          en: "Execution and leadership"
+          zh: "执行与协作"
+        questions:
+          en:
+            - "A Reels experiment lifts watch time by 4% but fewer creators post again the following month. Would you roll it out?"
+            - "Tell me about a time design and engineering wanted different versions of a feature. What did you cut and who disagreed?"
+          zh:
+            - "Reels 的一个实验让观看时长涨了 4%，但下个月继续发视频的创作者少了。你会全量上线吗？"
+            - "讲一次设计和研发对同一个功能有不同主张的经历。你最后砍了什么，谁反对？"
+  - id: meta-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering interview
+      zh: 软件工程面试
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Given a grid with walkable cells and walls, find and output the shortest path from a start cell to a destination, or report that no path exists.
+            - Build an N-ary tree from a list of values and return its level-order traversal.
+          zh:
+            - 给定由通路和墙组成的网格，找出并输出起点到终点的最短路径；如果无法到达，报告无路径。
+            - 根据一组值构建 N 叉树，并返回其层序遍历结果。
+      - name:
+          en: System design
+          zh: 系统设计
+        questions:
+          en:
+            - Design a ticket resale platform's payment flow to remain reliable when payment providers are slow or unstable. How would you handle timeouts, retries, and consistency?
+          zh:
+            - 设计票务转售平台的支付流程，确保支付服务商响应缓慢或不稳定时仍可靠。如何处理超时、重试和数据一致性？
+      - name:
+          en: Behavioral
+          zh: 行为面试
+        questions:
+          en:
+            - Describe a project you are proud of, the hardest problem you encountered, and an unfamiliar area you had to explore.
+          zh:
+            - 介绍一个令你自豪的项目、遇到的最棘手问题，以及你需要探索的陌生领域。
+  - id: meta-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering coding interview
+      zh: 软件工程编程面试
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话初筛
+        questions:
+          en:
+            - Given an N×N grid and a hit/miss API, locate a battleship occupying three consecutive cells.
+          zh:
+            - 给定一个 N×N 网格和命中或未命中查询接口，找出占据三个连续格子的战舰。
+  - id: meta-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer interview focus
+      zh: 软件工程师面试重点
+    rounds:
+      - name:
+          en: Team collaboration
+          zh: 团队协作
+        questions:
+          en:
+            - Describe a time a teammate gave you feedback on a feature for a community discussion app. How did you respond and improve?
+            - How did you resolve a disagreement about a feature for a creator community when the launch deadline was close?
+            - How did you make progress on a community moderation feature when its requirements were unclear?
+            - How did you handle differing opinions about a feature for a local interest group?
+          zh:
+            - 请讲述一次队友对你负责的社区讨论应用功能提出反馈的经历。你如何回应并改进？
+            - 当社区创作者功能临近上线、团队对方案意见不同时，你如何解决分歧？
+            - 社区内容管理功能的需求不明确时，你如何推进工作？
+            - 团队对本地兴趣小组功能意见不一时，你如何处理？
+      - name:
+          en: Navigation algorithm
+          zh: 导航算法
+        questions:
+          en:
+            - Design an algorithm for an agent to find a target in an unknown grid using only move and target-check operations.
+          zh:
+            - 设计一个算法，让智能体在未知网格中仅使用移动和目标检测操作找到目标。
+  - id: meta-swe-04
+    role_tag: SWE
+    period: 2024 Q4
+    title:
+      en: Research discussion and easy algorithm problem
+      zh: 研究讨论与简单算法题
+    rounds:
+      - name:
+          en: Research discussion and coding
+          zh: 研究讨论与编程
+        questions:
+          en:
+            - Solve an easy algorithm problem while accounting for a specific constraint in the prompt.
+            - Discuss your research approach and findings.
+          zh:
+            - 解一道简单算法题，注意题目中的特定约束。
+            - 介绍你的研究方法和主要发现。
+  - id: meta-swe-05
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineer Interview: Range Queries, String Matching, and Live Session Booking"
+      zh: 软件工程师面试：区间查询、字符串匹配与直播预约
+    rounds:
+      - name:
+          en: Immutable Array and Matrix Range Queries
+          zh: 不可变数组与矩阵区间查询
+        questions:
+          en:
+            - Given a very large immutable binary array queried many times, implement a method that counts the 1s in an inclusive index range.
+            - "Extend the range-counting method to a very large immutable binary matrix: answer many queries for the number of 1s in an inclusive subrectangle."
+          zh:
+            - 给定一个很大的不可变二进制数组，需要多次查询。请实现一个方法，统计任意闭区间内 1 的数量。
+            - 将区间计数扩展到很大的不可变二进制矩阵：支持多次查询，统计任意闭子矩形内 1 的数量。
+      - name:
+          en: Substring Matching in Creator Content
+          zh: 创作者内容中的子串匹配
+        questions:
+          en:
+            - Given a list of strings that may contain duplicates, find the distinct strings that are substrings of other list entries. Analyze an existing implementation's time and space complexity without AI, propose and implement an optimization, and use AI only during implementation.
+          zh:
+            - 给定可能含重复项的字符串列表，找出其中是其他字符串子串的不同字符串。先在不使用 AI 的情况下分析现有实现的时间和空间复杂度并提出优化方案，再在实现时使用 AI。
+      - name:
+          en: Design a Creator Live Session Booking System
+          zh: 设计创作者直播预约系统
+        questions:
+          en:
+            - Design a system that lets users discover creator-hosted live sessions, reserve limited-capacity spots, and manage bookings.
+          zh:
+            - 设计一个系统，让用户发现创作者举办的直播活动、预约有限名额并管理预约记录。
+  - id: meta-data-01
+    role_tag: Data
+    period: 2024 Q4
+    title:
+      en: Data science interview on marketplace discovery and community analytics
+      zh: 市场发现与社群分析数据科学面试
+    rounds:
+      - name:
+          en: Local Event Discovery
+          zh: 本地活动发现
+        questions:
+          en:
+            - How would you model which local events a person may attend using logistic regression when explicit preference labels are unavailable?
+            - How would you measure whether adding event recommendations to the home feed improves overall platform engagement when recommendation engagement rises but total engagement falls?
+            - How would you design a clustered experiment to estimate the effect of event recommendations while limiting spillovers, and how would you address selection bias in its results?
+          zh:
+            - 没有明确偏好标签时，如何用逻辑回归建模用户可能参加的本地活动？
+            - 活动推荐的互动上升但平台总互动下降时，如何衡量将活动推荐加入首页是否改善整体平台互动？
+            - 如何设计聚类实验，在减少相互影响的同时估计活动推荐的效果？如何处理实验结果中的选择偏差？
+      - name:
+          en: Creator Marketplace
+          zh: 创作者市集
+        questions:
+          en:
+            - How would you estimate prelaunch demand and revenue for a creator marketplace using existing product signals and comparable offerings?
+            - After launch, how would you diagnose high listing clicks but low completed transactions, including funnel drop-off and cannibalization of other platform activity?
+            - How would you evaluate a transaction prediction model, choose between precision and recall, and define the positive label when purchase outcomes are sparse?
+          zh:
+            - 上线前如何利用现有产品信号和可比服务，估算创作者市集的需求与收入？
+            - 上线后，商品点击量高但成交量低时，如何诊断转化漏斗流失及对平台其他活动的蚕食？
+            - 购买结果稀疏时，如何评估交易预测模型、定义正类标签，并权衡精确率与召回率？
+      - name:
+          en: Neighborhood Communities
+          zh: 邻里社群
+        questions:
+          en:
+            - How would you define success metrics for neighborhood communities and prioritize product investment between small and large communities using retrospective data?
+            - Community posts receive more comments than public creator posts; how would you test whether the difference reflects the community experience rather than different audiences?
+            - Can you compare comment rates across three community products when each rate is total comments divided by total posts? Explain how differences in audience composition affect the comparison.
+          zh:
+            - 如何定义邻里社群的成功指标，并用历史数据决定优先投入小型还是大型社群？
+            - 社群帖子的评论多于公开创作者帖时，如何检验差异是否来自社群体验，而非受众构成不同？
+            - 三个社群产品的评论率都按评论总数除以帖子总数计算，能否直接比较？请说明受众构成差异如何影响比较。
+      - name:
+          en: Short Video Discovery
+          zh: 短视频发现
+        questions:
+          en:
+            - Short videos on one app receive half as many views as on another; what hypotheses could explain the gap, and how would you design an experiment to distinguish them while accounting for network effects?
+            - How would you test recommendations for local creators alongside ads, measuring engagement and revenue trade-offs across the platform?
+          zh:
+            - 某应用的短视频播放量只有另一应用的一半，哪些假设可能解释这一差距？如何设计实验区分这些假设并考虑网络效应？
+            - 如何测试在广告旁推荐本地创作者内容，并衡量平台整体互动与收入之间的权衡？
+  - id: meta-data-02
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Data phone screen on engagement metrics and product experiments
+      zh: 数据电话面试：参与度指标与产品实验
+    rounds:
+      - name:
+          en: "SQL: community reply alerts"
+          zh: SQL：社群回复提醒
+        questions:
+          en:
+            - Given an alert events table with person_id, profile_id, time, date, and alert_type, plus a daily active profiles table with profile_id and date, write a query to find the percentage of active profiles with unread reply alerts.
+            - Using a daily active profiles table with profile_id and date, write a query to calculate the percentage of people who use multiple profiles. State the counting grain and how you identify one person across profiles.
+          zh:
+            - 给定提醒事件表（含 person_id、profile_id、time、date、alert_type）和每日活跃档案表（含 profile_id、date），编写查询，计算收到未读回复提醒的活跃档案占比。
+            - 基于含 profile_id 和 date 的每日活跃档案表，编写查询，计算使用多个档案的人数占比。说明计数粒度，以及如何识别跨档案的同一人。
+      - name:
+          en: "Product sense: prioritizing community replies"
+          zh: 产品判断：优先展示社群回复
+        questions:
+          en:
+            - How would you persuade the engineering team to launch a feature that prioritizes community threads with more unread replies? Identify the user benefit and engineering tradeoffs.
+            - How would you test whether prioritizing community threads with unread replies improves engagement without harming other key outcomes?
+            - Why might the number of users switching between community spaces increase while daily active users decline? What data would you examine to distinguish possible causes?
+          zh:
+            - 你会如何说服工程团队上线优先展示未读回复较多的社群帖串的功能？请说明用户收益和工程取舍。
+            - 你会如何测试优先展示含未读回复的社群帖串能否提升参与度，同时不损害其他关键指标？
+            - 用户切换社群空间的人数为何可能上升，而日活用户数却下降？你会查看哪些数据来区分可能原因？
+  - id: meta-data-03
+    role_tag: Data
+    period: 2024 Q3
+    title:
+      en: "Data science phone screens: product measurement and SQL"
+      zh: 数据科学电话面试：产品度量与 SQL
+    rounds:
+      - name:
+          en: First phone screen
+          zh: 第一轮电话面试
+        questions:
+          en:
+            - How would you measure the quality of reminders for group events on a social platform?
+            - Write SQL to analyze a user survey, specifying the relevant records and aggregation.
+          zh:
+            - 如何衡量社交平台群组活动提醒的质量？
+            - 编写 SQL 分析用户调查数据，并说明所需记录和聚合方式。
+      - name:
+          en: Second phone screen
+          zh: 第二轮电话面试
+        questions:
+          en:
+            - Write SQL to analyze user reports of misleading group event posts.
+            - How would you measure feed quality by the proportion of misleading posts, and compare candidate metrics?
+          zh:
+            - 编写 SQL 分析用户对误导性群组活动帖文的举报。
+            - 如何用误导性帖文占比衡量信息流质量，并比较不同指标？
+  - id: meta-swe-06
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer phone screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Phone screen coding
+          zh: 电话面试：编程
+        questions:
+          en:
+            - Merge overlapping intervals.
+            - Reverse a linked list.
+            - Add two numbers represented by non-empty linked lists with digits stored in reverse order; return the sum as a linked list.
+          zh:
+            - 合并所有重叠区间。
+            - 反转一个链表。
+            - 两个非空链表分别表示一个非负整数，数字按逆序存储；将两数相加并以链表形式返回。
+  - id: meta-swe-07
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineer Interview: AI Coding, System Design, and Algorithms"
+      zh: 软件工程师面试：AI 编程、系统设计与算法
+    rounds:
+      - name:
+          en: AI-Assisted Debugging for Community Event Listings
+          zh: 社区活动列表的 AI 辅助调试
+        questions:
+          en:
+            - Manually debug a code issue in a community event listing feature, then refine an AI prompt to generate a fix and verify it with tests.
+          zh:
+            - 手动调试社区活动列表功能中的代码问题，再优化 AI 提示词生成修复方案并通过测试验证。
+      - name:
+          en: Design a Neighborhood Photo Sharing Feed
+          zh: 设计邻里照片分享动态
+        questions:
+          en:
+            - Design a system for neighbors to share photos in a feed, covering publishing, delivery, and feed updates.
+          zh:
+            - 设计一个供邻居分享照片的动态系统，涵盖发布、内容分发和动态更新。
+      - name:
+          en: Algorithm Coding
+          zh: 算法编程
+        questions:
+          en:
+            - "Live coding: two easy-to-medium algorithm problems (exact prompts not recorded)."
+          zh:
+            - 现场手撕 2 道中等偏简单算法题（未记录具体题干）。
+      - name:
+          en: "Behavioral: Leading a Community Feature and Learning from a Setback"
+          zh: 行为面试：主导社区功能并从挫折中学习
+        questions:
+          en:
+            - Describe how you led a team through a difficult launch of a neighborhood discussion feature, and explain what you learned from a work failure.
+          zh:
+            - 讲述你如何带领团队应对邻里讨论功能上线时的困难，并说明你从一次工作失误中学到了什么。
+      - name:
+          en: Design an Agent System for Creator Support
+          zh: 设计创作者支持智能体系统
+        questions:
+          en:
+            - Design an agent system that helps creators resolve publishing issues, including how agents coordinate tasks and use tools.
+          zh:
+            - 设计一个帮助创作者解决发布问题的智能体系统，说明智能体如何协调任务并使用工具。
+  - id: meta-data-04
+    role_tag: Data
+    period: 2026 Q1
+    title:
+      en: Data Scientist phone screen
+      zh: 数据科学家电话面试
+    rounds:
+      - name:
+          en: Marketplace ads analytics
+          zh: Marketplace 广告分析
+        questions:
+          en:
+            - Using promoted service listings, impression, and lead tables, how would you compare click-through rates during peak and off-peak hours while accounting for table grain and time windows?
+            - Advertiser spend on two sponsored service listing formats is falling. How would you validate the decline, measure its scope, and identify its drivers?
+          zh:
+            - 给定推广服务列表、曝光和潜在客户表，如何在考虑表粒度和时间窗口的前提下比较高峰与非高峰时段的点击率？
+            - 两种赞助服务列表形式的广告主支出正在下降。你会如何验证降幅、衡量影响范围并找出原因？
+      - name:
+          en: Revenue reporting
+          zh: 收入统计
+        questions:
+          en:
+            - Given exchange rates, calculate advertising revenue in the United States and worldwide from regional campaign revenue.
+          zh:
+            - 给定汇率，如何根据各地区的广告活动收入计算美国及全球广告收入？
+      - name:
+          en: Cross-functional collaboration
+          zh: 跨团队协作
+        questions:
+          en:
+            - Describe how you gave constructive feedback, adapted to a changed project direction, and handled a disagreement with a teammate.
+          zh:
+            - 请说明你如何提出建设性反馈、适应项目方向变化，并处理与团队成员的分歧。
+  - id: meta-swe-08
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software Engineering Online Assessment: In-Memory Data Storage"
+      zh: 软件工程在线测评：内存数据存储
+    rounds:
+      - name:
+          en: "Coding Assessment: Versioned Profile Settings"
+          zh: 编程测评：带历史版本的个人资料设置
+        questions:
+          en:
+            - Implement in-memory storage for social profile settings with set, get, compare-and-update, and compare-and-delete operations. Add scans by setting name and prefix, TTL expiration, and historical value lookup at a specified timestamp.
+          zh:
+            - 为社交资料设置实现内存存储，支持设置、读取、比较并更新及比较并删除操作。增加按设置名称和前缀扫描、TTL 过期及指定时间戳的历史值查询。
+  - id: meta-data-05
+    role_tag: Data
+    period: 2024 Q4
+    title:
+      en: "Data science interview: product decisions, Bayesian reasoning, and metrics"
+      zh: 数据科学面试：产品决策、贝叶斯推理与指标
+    rounds:
+      - name:
+          en: Creator collaboration launch decision
+          zh: 创作者协作功能上线决策
+        questions:
+          en:
+            - Would you launch a new creator collaboration feature? Explain how you would make the decision from the available evidence.
+          zh:
+            - 你会上线一项新的创作者协作功能吗？请说明如何根据现有证据作出决策。
+      - name:
+          en: Bayesian reasoning
+          zh: 贝叶斯推理
+        questions:
+          en:
+            - Given numerical inputs, set up the Bayesian calculation using the appropriate formula.
+          zh:
+            - 给定数值，请使用恰当的公式列出贝叶斯计算。
+      - name:
+          en: SQL and creator campaign metrics
+          zh: SQL 与创作者营销指标
+        questions:
+          en:
+            - Recommend metrics for evaluating a new creator campaign planning feature, and explain the tradeoffs in your choices.
+          zh:
+            - 请推荐评估新创作者营销活动规划功能的指标，并说明选择这些指标的权衡。
+  - id: meta-pm-01
+    role_tag: PM
+    period: 2024 Q1
+    title:
+      en: "Product management interview: product design and metrics"
+      zh: 产品经理面试：产品设计与指标
+    rounds:
+      - name:
+          en: "Product design: local venue discovery"
+          zh: 产品设计：本地场所发现
+        questions:
+          en:
+            - Design a Facebook feature that helps people find available tables at nearby restaurants. What business and revenue models would support it?
+            - What guardrail metrics would you track to catch negative effects of this feature?
+          zh:
+            - 设计一项 Facebook 功能，帮助用户查找附近餐厅的空桌。哪些商业模式和收入模式可以支撑这项功能？
+            - 你会跟踪哪些护栏指标，以发现这项功能带来的负面影响？
+      - name:
+          en: "Product analytics: payment success and tradeoffs"
+          zh: 产品分析：支付成效与取舍
+        questions:
+          en:
+            - What success metrics would you use for Meta Pay? If you had to choose between adding an account management feature or a charitable giving feature next year, which would you prioritize?
+            - If the North Star metric stays flat while cost per order falls, how would you investigate the change?
+          zh:
+            - 你会用哪些成功指标评估 Meta Pay？如果明年只能优先开发账户管理功能或慈善捐赠功能，你会选哪一个？
+            - 如果北极星指标持平，但每笔订单的成本下降，你会如何调查原因？
+  - id: meta-data-06
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Data Science interview on video engagement and discovery
+      zh: 数据科学面试：视频互动与内容发现
+    rounds:
+      - name:
+          en: "SQL: video views and reactions"
+          zh: SQL：视频观看与互动
+        questions:
+          en:
+            - Using video view and reaction tables, count videos watched for more than 60 seconds by viewers who do not follow the creator in the past 7 days.
+            - Join video views to reactions and report the average reactions per video for followers and non-followers over the past 7 days.
+          zh:
+            - 使用视频观看表，统计过去 7 天内未关注创作者且观看时长超过 60 秒的视频数量。
+            - 关联视频观看表与互动表，分别统计过去 7 天关注者和非关注者观看的视频平均互动数。
+      - name:
+          en: "Case: measuring creator discovery"
+          zh: 案例：衡量创作者发现
+        questions:
+          en:
+            - How would you test whether videos from followed creators drive more social interaction than videos from unfamiliar creators? Define engagement metrics for both groups and account for the value of discovery even if unfamiliar-creator videos get fewer interactions.
+          zh:
+            - 如何验证关注创作者的视频是否比陌生创作者的视频带来更多社交互动？请为两组定义互动指标，并考虑陌生创作者视频互动较少时仍可能带来的发现价值。
+  - id: meta-swe-09
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering interviews on coding and challenge standings
+      zh: 软件工程面试：算法与挑战赛排名
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - "Live coding: two easy-to-medium algorithm problems (exact prompts not recorded)."
+          zh:
+            - 现场手撕 2 道中等偏简单算法题（未记录具体题干）。
+      - name:
+          en: System design and implementation
+          zh: 系统设计与实现
+        questions:
+          en:
+            - Design a real-time standings service for a community coding challenge. Define its data model and key nonfunctional requirements, then outline the high-level architecture.
+            - How would you run submitted code in Docker, and what database would you choose for storing challenge submissions and standings?
+          zh:
+            - 为社区编程挑战赛设计实时排名服务，说明数据模型、关键非功能需求和整体架构。
+            - 如何用 Docker 运行用户提交的代码？你会选择什么数据库来存储挑战赛提交记录和排名？
+  - id: meta-swe-10
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: SWE coding interview
+      zh: 软件工程师编程面试
+    rounds:
+      - name:
+          en: Technical interview
+          zh: 技术面试
+        questions:
+          en:
+            - Given a 2D grid of cube heights, return the visible heights from the left, bottom to top, then from the right, top to bottom, excluding the top element.
+            - Given an integer array and a target, count the contiguous subarrays whose sum equals the target.
+          zh:
+            - 给定一个表示立方体高度的二维网格，按从下到上的顺序返回从左侧看到的高度，再按从上到下的顺序返回从右侧看到的高度，并排除顶部元素。
+            - 给定一个整数数组和目标值，统计和等于目标值的连续子数组数量。
+  - id: meta-swe-11
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer onsite coding interview
+      zh: 软件工程师现场编程面试
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - "Live coding: two easy-to-medium algorithm problems (exact prompts not recorded)."
+          zh:
+            - 现场手撕 2 道中等偏简单算法题（未记录具体题干）。
+  - id: meta-swe-12
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering interview focused on array operations and web server resilience
+      zh: 软件工程面试：数组操作与 Web 服务器韧性
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Given an unsorted array of notification counts, find the minimum number of single-element moves needed to sort it in ascending order.
+          zh:
+            - 给定未排序的通知数量数组，求将其按升序排列所需的最少单元素移动次数。
+      - name:
+          en: Troubleshooting
+          zh: 故障排查
+        questions:
+          en:
+            - A standalone service for scheduling community events displays an outage page. How would you diagnose possible causes and improve its resilience?
+          zh:
+            - 一个用于安排社区活动的独立服务显示故障页面。你会如何排查可能原因并提升其韧性？
+  - id: meta-data-07
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Data Science Intern, Group Membership Monetization
+      zh: 数据科学实习生：群组会员变现
+    rounds:
+      - name:
+          en: Group Membership Product Analytics
+          zh: 群组会员产品分析
+        questions:
+          en:
+            - Would paid memberships for Meta groups be viable? What user harms, business risks, and safeguards would you consider?
+            - How would you monetize paid group memberships, and how would you test the approach?
+            - Which metrics would show whether paid group memberships meet their goals, including engagement and monetization?
+            - How would you compare engagement for groups in a membership beta with groups outside it using difference-in-differences, and what assumptions would you check?
+            - If a group member wants to join a paid membership but their group is not in the beta, what would you recommend?
+            - What would the distribution of paid group memberships per group look like in the first 30 days after launch?
+            - For that distribution, where would you expect the mean, median, mode, and 95th percentile to fall?
+            - How might the distribution of paid memberships per group change after two months, and why?
+          zh:
+            - Meta 群组推出付费会员是否可行？你会考虑哪些用户伤害、业务风险和防护措施？
+            - 你会如何为群组付费会员设计变现方式，并如何测试这一方案？
+            - 哪些指标能体现群组付费会员是否达到目标，包括参与度和变现效果？
+            - 如何用双重差分比较参与会员测试的群组与未参与群组的参与度？你会检查哪些假设？
+            - 如果群组成员想加入付费会员，但所在群组不在测试范围内，你会如何建议？
+            - 群组付费会员上线后的前 30 天，各群组会员数的分布会是什么样？
+            - 对于这一分布，你预计均值、中位数、众数和第 95 百分位数分别在哪里？
+            - 两个月后，各群组付费会员数的分布可能如何变化？为什么？
+  - id: meta-swe-13
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer phone screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Given a string, remove duplicate letters so each appears once and the result is the lexicographically smallest possible.
+            - Given a string and k, repeatedly remove contiguous runs of the same character longer than k, then return the cleaned string.
+          zh:
+            - 给定一个字符串，删除重复字母，使每个字母只出现一次，并让结果字典序最小。
+            - 给定一个字符串和整数 k，反复删除长度大于 k 的连续相同字符段，并返回清理后的字符串。
+  - id: meta-swe-14
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer coding and system design
+      zh: 软件工程师编程与系统设计
+    rounds:
+      - name:
+          en: "Coding: integer permutations"
+          zh: 编程：整数排列
+        questions:
+          en:
+            - Given distinct integers, generate every possible permutation.
+          zh:
+            - 给定互不相同的整数，生成所有可能的排列。
+      - name:
+          en: "Coding: additional problems"
+          zh: 编程：其他题目
+        questions:
+          en:
+            - "Live coding: two easy-to-medium algorithm problems (exact prompts not recorded)."
+          zh:
+            - 现场手撕 2 道中等偏简单算法题（未记录具体题干）。
+      - name:
+          en: "System design: social learning challenges"
+          zh: 系统设计：社交学习挑战
+        questions:
+          en:
+            - Design a platform where people create, solve, and discuss programming challenges. How would you handle submissions and organize the challenge catalog?
+          zh:
+            - 设计一个供用户创建、解答和讨论编程挑战的平台。如何处理提交记录并组织挑战目录？
+      - name:
+          en: "System design: event seat reservations"
+          zh: 系统设计：活动座位预订
+        questions:
+          en:
+            - Design a system for reserving seats at live events. How would you prevent double bookings and handle high demand when sales open?
+          zh:
+            - 设计一个现场活动座位预订系统。如何防止重复预订，并应对开售时的高并发需求？
+      - name:
+          en: "System design: neighborhood parcel collection"
+          zh: 系统设计：社区包裹自提
+        questions:
+          en:
+            - Design a parcel drop-off and collection system for neighborhood pickup points. How would you track parcels across locations and notify recipients?
+          zh:
+            - 设计一个面向社区自提点的包裹寄存与领取系统。如何追踪包裹在各地点间的流转并通知收件人？
+  - id: meta-data-08
+    role_tag: Data
+    period: 2024 Q3
+    title:
+      en: "Data science interview: product analytics and experimentation"
+      zh: 数据科学面试：产品分析与实验
+    rounds:
+      - name:
+          en: Product analytics phone screen
+          zh: 产品分析电话面试
+        questions:
+          en:
+            - How many hosts started listening rooms with more than three distinct listeners in the last seven days?
+            - What percentage of daily active users in France joined a listening room yesterday?
+            - Using the available data, how would you assess user interest in a shared listening room feature?
+            - What other data sources could help measure listeners' interest in shared listening rooms?
+            - How would you measure the success of shared listening rooms? Propose success and counter metrics, and an experiment that accounts for social spillover between users.
+          zh:
+            - 过去 7 天内，有多少主持人发起过至少有 4 名不同听众的听歌房？
+            - 昨天，法国的日活用户中有多少比例加入了听歌房？
+            - 基于现有数据，你会如何评估用户对共享听歌房功能的兴趣？
+            - 还有哪些数据来源可以帮助衡量听众对共享听歌房的兴趣？
+            - 你会如何衡量共享听歌房的成功？请提出成功指标和反向指标，并设计能考虑用户间社交传播影响的实验。
+  - id: meta-swe-15
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer coding, system design, and behavioral interviews
+      zh: 软件工程师编程、系统设计与行为面试
+    rounds:
+      - name:
+          en: Phone screen coding
+          zh: 电话面试编程
+        questions:
+          en:
+            - Given integer intervals within [-M, M], return an integer covered by the most intervals using a sweep-line approach.
+            - Given an undirected graph, find the number of connected components.
+          zh:
+            - 给定范围 [-M, M] 内的多个整数区间，用扫描线找出覆盖次数最多的整数；并列时返回任意一个。
+            - 给定一个无向图，求连通分量的数量。
+      - name:
+          en: Grid maze coding
+          zh: 网格迷宫编程
+        questions:
+          en:
+            - Solve a grid maze traversal problem for a warehouse robot.
+          zh:
+            - 解决仓库机器人在网格迷宫中的路径问题。
+      - name:
+          en: Creator campaign analytics design
+          zh: 创作者推广活动分析系统设计
+        questions:
+          en:
+            - Design a system that aggregates creator campaign impressions, updates counts within 30 seconds, and reports hourly totals per campaign. How would you handle high database write throughput?
+            - Design a search system that returns community posts containing one or more keywords.
+          zh:
+            - 设计创作者推广活动的曝光聚合系统，支持 30 秒内更新并按活动提供每小时曝光数；如何处理数据库的高写入吞吐？
+            - 设计一个搜索系统，根据一个或多个关键词返回包含这些词的社群帖子。
+      - name:
+          en: Behavioral interview
+          zh: 行为面试
+        questions:
+          en:
+            - Describe a disagreement with a project lead and how you resolved it.
+            - Describe a project where the requirements were unclear and how you clarified them.
+            - Describe how you mentored a teammate and gave constructive feedback.
+            - Describe how you improved collaboration with a teammate whose working style differed from yours.
+          zh:
+            - 描述一次你与项目负责人意见不合的经历，以及你如何解决分歧。
+            - 描述一个需求不明确的项目，以及你如何澄清需求。
+            - 描述你如何指导一位队友并给予建设性反馈。
+            - 描述你如何改善与一位工作方式不同的队友之间的协作。
+  - id: meta-swe-16
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software Engineer phone screen: sliding window and backtracking"
+      zh: 软件工程师电话面试：滑动窗口与回溯
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Given an integer array and k, determine whether two equal values occur at indices no more than k apart.
+            - Given a digit string and a target, return all expressions formed by inserting + or - between digits that evaluate to the target.
+          zh:
+            - 给定整数数组和 k，判断是否存在两个相等元素，其下标距离不超过 k。
+            - 给定数字字符串和目标值，返回在数字间插入 + 或 - 后所有结果等于目标值的表达式。
+  - id: meta-data-09
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Data scientist phone screen on social content value
+      zh: 数据科学家电话面试：社交内容价值
+    rounds:
+      - name:
+          en: "Phone screen: evaluate local creator content"
+          zh: 电话面试：评估本地创作者内容
+        questions:
+          en:
+            - If local creator posts are no more social than posts from followed accounts, what other factors could make recommending them worthwhile?
+          zh:
+            - 如果本地创作者发布的内容与关注账号的内容相比并无更强社交属性，还有哪些因素能让推荐这些内容具有价值？
+  - id: meta-data-10
+    role_tag: Data
+    period: 2025 Q2
+    title:
+      en: Data interviews on team collaboration and marketplace promotion experiments
+      zh: 团队协作与 marketplace 推广实验数据面试
+    rounds:
+      - name:
+          en: Team collaboration and growth challenges
+          zh: 团队协作与增长挑战
+        questions:
+          en:
+            - Describe a disagreement with a teammate about prioritizing creator marketplace features. How did you resolve it?
+            - What have you learned while taking on unfamiliar product analytics work?
+            - How have you helped ensure quieter teammates can contribute to planning discussions?
+            - Describe a roadblock you encountered while analyzing local service listings. How did you overcome it?
+          zh:
+            - 请描述一次你与队友在创作者 marketplace 功能优先级上意见不合的经历。你如何解决？
+            - 承担陌生的产品分析工作时，你学到了什么？
+            - 你如何帮助较少发言的队友参与规划讨论？
+            - 请描述一次分析本地服务列表时遇到的障碍。你如何克服？
+      - name:
+          en: Marketplace promotion experiment review
+          zh: Marketplace 推广实验评估
+        questions:
+          en:
+            - How would you evaluate whether a new promotion recommendation model for local service listings is worth launching?
+            - Which metrics would you use in an A/B test of the model, and how would you balance user engagement with advertiser outcomes?
+            - Given the experiment results, what would you recommend to the product and growth leaders?
+          zh:
+            - 你会如何评估是否值得上线一个面向本地服务列表的新推广推荐模型？
+            - 如何选择该模型 A/B 测试的指标，并平衡用户互动与广告主成效？
+            - 根据实验结果，你会向产品和增长负责人提出什么建议？
+  - id: meta-data-11
+    role_tag: Data
+    period: 2025 Q2
+    title:
+      en: Data interview on feed engagement measurement
+      zh: 信息流互动指标数据面试
+    rounds:
+      - name:
+          en: "Product sense: measure effective listening in podcast recommendations"
+          zh: 产品设计：衡量播客推荐中的有效收听
+        questions:
+          en:
+            - How would you define an effectively listened podcast episode, balancing total listening time with the maximum share of the player visible on screen?
+          zh:
+            - 如何定义一集播客被有效收听？请综合考虑总收听时长与播放器在屏幕上的最大可见比例。
+      - name:
+          en: "SQL: measure effective listening in podcast recommendations"
+          zh: SQL：衡量播客推荐中的有效收听
+        questions:
+          en:
+            - Given a table of podcast listening events, identify effectively listened episodes using total listening time above a threshold and maximum player visibility above a threshold; sum duration across repeated listens and use the maximum visibility.
+          zh:
+            - 给定播客收听事件表，找出有效收听的单集：总收听时长和最大播放器可见比例均须超过阈值；重复收听时累加时长，并取最大可见比例。
+      - name:
+          en: "Streaming: track effective listening sessions for audiobook samples"
+          zh: 流处理：统计有声书试听会话中的有效收听
+        questions:
+          en:
+            - Convert audiobook sample events from a table into a stream, flag when each session ends, and calculate effectively listened samples per session with their total listening time and maximum player visibility.
+          zh:
+            - 将有声书试听事件表转为流处理，标记每个会话的结束，并按会话统计有效试听内容及其总收听时长和最大播放器可见比例。
+  - id: meta-swe-17
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer, Reality Labs system design
+      zh: 软件工程师：Reality Labs 系统设计
+    rounds:
+      - name:
+          en: "Reality Labs system design: AR glasses telemetry"
+          zh: Reality Labs 系统设计：AR 眼镜遥测
+        questions:
+          en:
+            - Design a telemetry API for AR glasses. How should device events call the API, and how should telemetry be transmitted?
+          zh:
+            - 为 AR 眼镜设计遥测 API。设备事件应如何调用 API，遥测数据应如何传输？
+      - name:
+          en: "Reality Labs system design: concurrent cache"
+          zh: Reality Labs 系统设计：并发缓存
+        questions:
+          en:
+            - Design an in-memory key-value cache for a media editing app that supports 40 concurrent threads. Choose data structures and explain how reads, writes, and concurrency should work.
+          zh:
+            - 为媒体编辑应用设计一个支持 40 个并发线程的内存键值缓存。选择合适的数据结构，并说明读写和并发访问如何实现。
+      - name:
+          en: "System design: creator campaign leaderboard"
+          zh: 系统设计：创作者活动排行榜
+        questions:
+          en:
+            - Design a leaderboard that ranks creators by completed campaign tasks. Support adding to a creator’s score, resetting a score, and retrieving rankings.
+          zh:
+            - 设计一个按创作者完成活动任务数排名的排行榜。支持增加创作者分数、重置分数和查询排名。
+  - id: meta-swe-18
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering technical screen
+      zh: 软件工程技术筛选
+    rounds:
+      - name:
+          en: Technical screen
+          zh: 技术筛选
+        questions:
+          en:
+            - Write a SQL query to count marketplace device listings in good condition that have not been returned.
+            - Write a SQL query to return the top three marketplace products by lifetime revenue among products with more than 10 units in stock.
+            - Using two joins on the user table through the referral relationship, find the largest absolute difference in reserved ad slots between a user and their referrer.
+            - Given event audit records that may contain duplicates or conflicts, write a function that returns whether the log is valid.
+            - Given nested employee counts for office locations and a set of closed locations, return the total employees at each open office.
+          zh:
+            - 编写 SQL 查询，统计状况良好且尚未退回的 Marketplace 设备商品数量。
+            - 编写 SQL 查询，在库存超过 10 件的商品中，返回生命周期收入最高的三款 Marketplace 商品。
+            - 通过推荐关系两次连接用户表，找出用户与其推荐人预留广告位数量的最大绝对差值。
+            - 给定可能含有重复或冲突记录的事件审计日志，编写函数判断日志是否有效。
+            - 给定各办公地点的嵌套员工人数及已关闭地点集合，返回每个开放办公室的员工总数。
+  - id: meta-data-12
+    role_tag: Data
+    period: 2024 Q3
+    title:
+      en: Product analytics technical screening
+      zh: 产品分析技术筛选
+    rounds:
+      - name:
+          en: Technical screening
+          zh: 技术筛选
+        questions:
+          en:
+            - What is the difference between UNION and UNION ALL in SQL?
+            - Given a table of marketplace bookings with provider and customer IDs, how would you find all users in a target segment, including users appearing in either column, and deduplicate the results?
+            - What evidence would you use to justify building shared event planning for a social platform, and how would you assess whether users’ connections indicate demand?
+            - How would you set a maximum number of participants for a shared event plan using user activity patterns and technical constraints?
+            - How would you design an experiment to measure whether shared event planning improves the user experience?
+          zh:
+            - SQL 中 UNION 和 UNION ALL 有什么区别？
+            - 给定一张包含服务提供者和客户 ID 的平台预约表，如何找出目标用户群中的所有用户，包括出现在任一列中的用户，并去重？
+            - 你会用哪些证据论证社交平台应开发共享活动规划功能？如何根据用户互动关系评估需求？
+            - 如何结合用户活动模式和技术限制，确定共享活动规划中的参与人数上限？
+            - 你会如何设计实验，衡量共享活动规划是否改善了用户体验？
+  - id: meta-swe-19
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineering Interview
+      zh: 软件工程面试
+    rounds:
+      - name:
+          en: Project Discussion and Coding
+          zh: 项目讨论与编程
+        questions:
+          en:
+            - Describe a recent software project you worked on and your contributions.
+            - Implement a power function and explain how to improve its time efficiency.
+          zh:
+            - 介绍一个近期参与的软件项目及你的贡献。
+            - 实现幂函数，并说明如何提高时间效率。
+      - name:
+          en: Onsite Coding
+          zh: 现场编程
+        questions:
+          en:
+            - Given a string, repeatedly remove adjacent matching characters according to the cancellation rule; return the resulting string.
+            - Parse a parenthesized string representation of a binary tree and construct the tree with the correct child relationships.
+          zh:
+            - 给定一个字符串，按消除规则反复移除相邻匹配字符，并返回最终字符串。
+            - 解析带括号的二叉树字符串表示，并按正确的父子关系构造二叉树。
+      - name:
+          en: Grid Route Code Review
+          zh: 网格路线代码审查
+        questions:
+          en:
+            - In a warehouse grid route finder, diagnose incorrect output and fix the cell check so blocked cells are not printed as open.
+            - Fix a slow warehouse grid route finder by tracking visited cells to avoid repeated exploration.
+            - Add one-way gates to a warehouse grid route finder; ensure movement respects gate direction even when a blocked cell borders a gate.
+          zh:
+            - 检查仓库网格路线程序的错误输出，修正单元格检查，避免把阻塞单元格打印为可通行。
+            - 通过记录已访问单元格，修复仓库网格路线程序因重复搜索而运行缓慢的问题。
+            - 为仓库网格路线程序添加单向闸门，确保移动遵守闸门方向，并正确处理闸门旁的阻塞单元格。
+      - name:
+          en: Creator Payment Event System Design
+          zh: 创作者付款事件系统设计
+        questions:
+          en:
+            - Design a creator payment event system that handles 100 million requests per second, including advertiser reporting dashboards and storage.
+          zh:
+            - 设计一个每秒处理 1 亿次请求的创作者付款事件系统，涵盖广告主报表仪表板和存储方案。
+      - name:
+          en: Ephemeral Group Check-In Design
+          zh: 限时群组签到功能设计
+        questions:
+          en:
+            - Design an ephemeral group check-in feature for a social app, including how users discover and search active check-ins.
+          zh:
+            - 为社交应用设计限时群组签到功能，包括用户如何发现和搜索正在进行的签到。
+      - name:
+          en: Cross-Team Project Reflection
+          zh: 跨团队项目复盘
+        questions:
+          en:
+            - Describe a failed cross-team rollout of a shared moderation workflow and reflect on your role and lessons learned.
+          zh:
+            - 介绍一次跨团队上线共享内容审核流程失败的经历，并复盘你的职责和所得教训。
+  - id: meta-data-13
+    role_tag: Data
+    period: 2026 Q1
+    title:
+      en: Data Scientist interview on creator campaign ad ranking
+      zh: 数据科学家面试：创作者推广广告排序
+    rounds:
+      - name:
+          en: Product ranking and measurement
+          zh: 产品排序与效果衡量
+        questions:
+          en:
+            - What are the tradeoffs of ranking creator campaign ads higher in users’ feeds?
+            - How would you measure whether ranking creator campaign ads higher improves outcomes?
+            - How would you design an algorithm to rank creator campaign ads?
+          zh:
+            - 在用户动态中提高创作者推广广告的排序，会带来哪些利弊？
+            - 你会如何衡量提高创作者推广广告排序是否改善了效果？
+            - 你会如何设计创作者推广广告的排序算法？

@@ -1,0 +1,136 @@
+company:
+  en: Walmart
+  zh: 沃尔玛
+slug: walmart
+sector:
+  en: Retail & E-commerce
+  zh: 零售与电商
+sessions:
+  - id: walmart-ml-01
+    role_tag: AI/ML
+    period: 2025 Q4
+    title:
+      en: Machine learning system design and LLM foundations
+      zh: 机器学习系统设计与大语言模型基础
+    rounds:
+      - name:
+          en: "Manager interview: forecasting store inventory demand"
+          zh: 经理面试：预测门店库存需求
+        questions:
+          en:
+            - Design a large scale machine learning system to predict store inventory demand across many product types. How would you ensure accurate predictions and support new product types as the system grows?
+          zh:
+            - 设计一个大规模机器学习系统，预测门店各类商品的库存需求。如何保证预测准确，并支持系统扩展到新的商品类型？
+      - name:
+          en: "Technical round: character lookup and shipment classification"
+          zh: 技术轮：字符查找与货件分类
+        questions:
+          en:
+            - Given a lowercase English string, return the index of its first non-repeating character, or -1 if none exists.
+            - Design a machine learning system to classify incoming store shipments by handling category. How would you scale it as the number of categories grows?
+          zh:
+            - 给定一个仅含小写英文字母的字符串，返回第一个不重复字符的下标；如果不存在，返回 -1。
+            - 设计一个机器学习系统，将门店收到的货件分类到对应的处理类别。类别数量增加时，如何扩展系统？
+      - name:
+          en: "Technical round: associate support agent and model randomness"
+          zh: 技术轮：门店员工助手与模型随机性
+        questions:
+          en:
+            - Design an LLM agent to help store associates find answers in internal operating guides. How would you ground its responses in those documents?
+            - Where does randomness in LLM output come from, and how does the temperature setting affect it?
+          zh:
+            - 设计一个大语言模型智能体，帮助门店员工在内部操作指南中查找答案。如何让回答基于这些文档？
+            - 大语言模型输出的随机性来自哪里？温度设置会如何影响随机性？
+  - id: walmart-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineer phone screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Given shopper-to-department enrollments, find each pair of departments and the shoppers enrolled in both.
+            - Validate whether an n×n number grid satisfies the stated Sudoku row, column, and region constraints.
+            - Check whether a black-and-white store layout matches the run-length clues for every row and column.
+            - In a Spring Boot service, what could cause memory use to keep growing when many beans have application scope?
+            - How would you structure dependencies in a Spring Boot and Thymeleaf app for managing store pickup orders?
+            - Store operations teams use inconsistent log formats, making order issues hard to trace. How would you standardize and search those logs?
+            - How would you manage configuration safely across development, QA, and production for a Spring Boot inventory service?
+            - How would you improve accessibility and ease of use for older shoppers placing grocery pickup orders?
+            - Shoppers lose their sessions while moving between secure order pages. How would you diagnose and fix the issue?
+            - Which Spring mechanism would you use to run logic after handling a request but before rendering its response?
+            - How would you build a paginated, sortable list of store pickup orders in Spring Boot?
+            - How would you handle long-running inventory reconciliation tasks without slowing down the Spring Boot service?
+            - How would you design a Spring Boot service for high availability and load balancing across store regions?
+            - A grocery substitution form has complex validation rules. How would you keep validation maintainable and make errors clear to shoppers?
+            - How does implicit navigation work in a Spring Boot and Thymeleaf app, and what should you consider when using it?
+          zh:
+            - 给定顾客与商品部门的选购记录，找出每对部门共同服务的顾客。
+            - 判断一个 n×n 数字网格是否满足题目给定的数独行、列和宫格约束。
+            - 检查黑白店铺布局是否符合每行和每列的连续区段提示。
+            - Spring Boot 服务中有大量应用作用域 Bean 时，哪些问题可能导致内存持续增长？
+            - 如何为 Spring Boot 和 Thymeleaf 应用设计依赖结构，以管理门店自提订单？
+            - 门店运营团队使用不一致的日志格式，导致订单问题难以追踪。你会如何统一并检索这些日志？
+            - 如何安全管理 Spring Boot 库存服务在开发、QA 和生产环境中的配置？
+            - 如何改善老年顾客下单购买杂货并选择门店自提时的无障碍体验和易用性？
+            - 顾客在不同的安全订单页面之间切换时会丢失会话。你会如何排查并修复？
+            - 你会使用哪种 Spring 机制，在请求处理完成后、响应渲染前执行逻辑？
+            - 如何在 Spring Boot 中构建支持分页和排序的门店自提订单列表？
+            - 如何处理耗时较长的库存对账任务，避免拖慢 Spring Boot 服务？
+            - 如何设计 Spring Boot 服务，使其能在多个门店区域实现高可用和负载均衡？
+            - 杂货替换表单包含复杂校验规则。如何让校验易于维护，并向顾客清楚展示错误？
+            - Spring Boot 和 Thymeleaf 应用中的隐式导航如何工作？使用时需要考虑什么？
+  - id: walmart-swe-02
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer Phone Screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Energy-Constrained Warehouse Levels
+          zh: 能量限制下的仓储层级
+        questions:
+          en:
+            - Given two arrays for a warehouse robot, one with the energy cost of each level and one with the minimum remaining energy required to reach the next level, plus an initial energy value, return an array of the maximum number of levels reachable from each starting level.
+          zh:
+            - 给定两个仓储机器人数组：一个记录每层的能量消耗，另一个记录到达下一层所需的最低剩余能量，并给定初始能量；返回从每层出发最多能到达的层数。
+  - id: walmart-pm-01
+    role_tag: PM
+    period: 2024 Q1
+    title:
+      en: "Product management internship: improving grocery pickup"
+      zh: 产品经理实习：优化杂货自提
+    rounds:
+      - name:
+          en: "Product thinking: improving store pickup"
+          zh: 产品思维：优化门店自提
+        questions:
+          en:
+            - Choose a grocery pickup service you use. Which features work well, and why?
+            - How would you improve a retailer's curbside pickup experience for shoppers collecting orders after work?
+            - What metrics would you use to assess whether changes to grocery pickup improved the customer experience and store operations?
+            - Describe a tool you built for coordinating community events. Which metrics did you use to assess its success?
+            - Shoppers leave negative feedback about substitutions in a grocery delivery app. How would you investigate and address the issue as the product manager?
+          zh:
+            - 选择一项你使用过的杂货自提服务。哪些功能做得好，原因是什么？
+            - 你会如何改善零售商的路边自提体验，让下班后取货的顾客更方便？
+            - 你会用哪些指标评估杂货自提改版对顾客体验和门店运营的影响？
+            - 请讲述你为协调社区活动开发过的一款工具，并说明用哪些指标衡量它的成效。
+            - 杂货配送应用中有顾客对替代商品留下负面反馈。作为产品经理，你会如何调查并解决这个问题？
+      - name:
+          en: "Behavioral: adapting plans and resolving team friction"
+          zh: 行为面试：调整计划与解决团队分歧
+        questions:
+          en:
+            - Tell me about a project where requirements changed while the delivery date stayed fixed. How did you adjust the plan?
+            - Describe a product initiative that missed its goals. What did you learn, and what did you change afterward?
+            - Tell me about a disagreement with a design or engineering partner on a retail feature. How did you resolve it?
+          zh:
+            - 请讲述一次项目需求发生变化但交付日期不变的经历。你如何调整计划？
+            - 请讲述一次未达预期的产品项目。你学到了什么，之后做了哪些改变？
+            - 请讲述一次你与设计或工程同事对零售功能意见不合的经历。你如何解决分歧？

@@ -1,0 +1,71 @@
+company:
+  en: Coupang
+  zh: Coupang
+slug: coupang
+sector:
+  en: E-commerce & Logistics
+  zh: 电商与物流
+sessions:
+  - id: coupang-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineer Phone Screen: Coding"
+      zh: 软件工程师电话面试：编程
+    rounds:
+      - name:
+          en: "Coding: Shipment Label Matching"
+          zh: 编程：配送标签匹配
+        questions:
+          en:
+            - How would you use a rolling hash to improve the time complexity of matching shipment labels, and how would you handle hash collisions in Java?
+          zh:
+            - 如何用滚动哈希降低配送标签匹配的时间复杂度？在 Java 中如何处理哈希冲突？
+  - id: coupang-swe-02
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineering phone screen
+      zh: 软件工程电话面试
+    rounds:
+      - name:
+          en: Coding and behavioral interview
+          zh: 编程与行为面试
+        questions:
+          en:
+            - Given a list of warehouse shipping options with a price and delivery reliability score, sort the option names by ascending price, then descending reliability.
+            - What project are you proudest of? Walk me through its design, your contributions, and the key decisions you made.
+          zh:
+            - 给定一组仓库配送方案及其价格和配送可靠性评分，先按价格升序、再按可靠性降序排列方案名称。
+            - 你最引以为豪的项目是什么？请介绍其设计、你的贡献以及做出的关键决策。
+  - id: coupang-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer interview
+      zh: 软件工程师面试
+    rounds:
+      - name:
+          en: Breadth-first search coding
+          zh: 广度优先搜索编程
+        questions:
+          en:
+            - "Live coding: two easy-to-medium algorithm problems (exact prompts not recorded)."
+          zh:
+            - 现场手撕 2 道中等偏简单算法题（未记录具体题干）。
+      - name:
+          en: Last-mile delivery system design
+          zh: 末端配送系统设计
+        questions:
+          en:
+            - Design a last-mile delivery dispatch system that matches orders with available couriers and tracks delivery progress.
+          zh:
+            - 设计一个末端配送调度系统，为订单匹配可用骑手并跟踪配送进度。
+      - name:
+          en: Weighted route optimization
+          zh: 带权路径优化
+        questions:
+          en:
+            - Given an undirected weighted graph, find a path from the start node to the end node that minimizes the maximum edge weight along the path.
+          zh:
+            - 给定一个无向带权图，找出一条从起点到终点的路径，使路径上的最大边权尽可能小。

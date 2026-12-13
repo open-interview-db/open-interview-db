@@ -1,0 +1,44 @@
+company:
+  en: Hudson River Trading
+  zh: Hudson River Trading
+slug: hudson-river-trading
+sector:
+  en: Quantitative Trading
+  zh: 量化交易
+sessions:
+  - id: hudson-river-trading-swe-01
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Algorithm Developer Intern Online Assessment
+      zh: 算法开发实习生在线测评
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Find all numbers less than or equal to n whose base-4 representation contains only 0 and 1.
+            - Implement Reversi piece flipping according to the game rules, handling input parsing.
+            - Parse a list representation of a non-binary tree, build the tree, and return its preorder traversal.
+            - Merge two trees given as list representations and return the merged tree's preorder traversal.
+          zh:
+            - 找出所有小于或等于 n 且四进制表示只含 0 和 1 的数。
+            - 按游戏规则实现黑白棋棋子的翻转，并处理输入解析。
+            - 解析非二叉树的列表表示，构建树并返回其前序遍历。
+            - 合并两个以列表表示的树，并返回合并后树的前序遍历。
+  - id: hudson-river-trading-swe-02
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Algorithm development intern coding interview
+      zh: 算法开发实习生编程面试
+    rounds:
+      - name:
+          en: Live coding
+          zh: 现场编程
+        questions:
+          en:
+            - Given a valid expression containing T, F, &, and |, determine whether parentheses can be added so it evaluates to true.
+          zh:
+            - 给定仅含 T、F、& 和 | 的合法表达式，判断能否添加括号使其结果为真。

@@ -1,0 +1,106 @@
+company:
+  en: Optiver
+  zh: Optiver
+slug: optiver
+sector:
+  en: Quantitative Trading
+  zh: 量化交易
+sessions:
+  - id: optiver-swe-01
+    role_tag: SWE
+    period: 2024 Q4
+    title:
+      en: Quantitative trading games and probability judgment
+      zh: 量化交易游戏与概率判断
+    rounds:
+      - name:
+          en: Online assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Solve pattern recognition, probability, and coding questions under time pressure.
+          zh:
+            - 在限时条件下完成模式识别、概率和编程题。
+      - name:
+          en: Trading game
+          zh: 交易游戏
+        questions:
+          en:
+            - For coin toss, dice, and card draw games, choose which outcome events to bet on to maximize expected winnings.
+          zh:
+            - 在抛硬币、掷骰子和抽牌游戏中，选择下注的结果事件以最大化预期收益。
+  - id: optiver-swe-02
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineering Online Assessment
+      zh: 软件工程在线评估
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线评估
+        questions:
+          en:
+            - Design an algorithm to simulate trading a basket of exchange-traded funds over multiple days, with a fixed starting balance and known daily price changes. Each day, choose whether to buy, sell, or hold.
+          zh:
+            - 设计一个算法，模拟用固定初始资金在多日内交易一篮子交易所交易基金，已知每日价格变化，每天选择买入、卖出或持有。
+  - id: optiver-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering interview focused on quantitative risk sizing
+      zh: 软件工程面试：量化风险仓位 sizing
+    rounds:
+      - name:
+          en: Probability game and bet sizing
+          zh: 概率游戏与下注规模
+        questions:
+          en:
+            - For a market with three possible outcomes, how would you use the Kelly criterion to size a bet when the calculated fraction exceeds 100%, and how would you assess a fractional Kelly stake?
+          zh:
+            - 对于有三种可能结果的市场，若凯利准则算出的下注比例超过 100%，你会如何确定仓位？你会如何评估采用部分凯利下注？
+  - id: optiver-swe-04
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software engineering online assessment: algorithms and probability"
+      zh: 软件工程在线笔试：算法与概率
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Given m identical tokens of one type and n of another, how many distinct sequences can you form?
+            - Process buy and sell orders in arrival order by matching each buy with the lowest eligible sell or each sell with the highest eligible buy; return the sum of prices across completed trades.
+            - A price starts at s and changes by +x with probability p or -x otherwise each day. What is the probability it is below zero after n days?
+          zh:
+            - 给定 m 个同类标记和 n 个另一类标记，能组成多少种不同的排列？
+            - 按到达顺序处理买卖订单：买单匹配价格最低且不高于买价的卖单，卖单匹配价格最高且不低于卖价的买单；返回所有成交价格之和。
+            - 价格初始为 s，每天以概率 p 上涨 x，否则下跌 x。经过 n 天后，价格低于零的概率是多少？
+      - name:
+          en: Number patterns
+          zh: 数字规律
+        questions:
+          en:
+            - "Find the next number in each sequence: 20, 40, 50, 110, 115, 215; 15, 35, 45, 105, 110, 210; 4, 3, 7, 9, 10, 27; 3, 7, 13, 19, 29, 37; 19, 18, 20, 60, 15, 14, 16."
+          zh:
+            - 找出每组数列的下一项：20、40、50、110、115、215；15、35、45、105、110、210；4、3、7、9、10、27；3、7、13、19、29、37；19、18、20、60、15、14、16。
+      - name:
+          en: Probability
+          zh: 概率
+        questions:
+          en:
+            - What is the probability distribution of the sum when rolling two fair dice?
+            - A shuffled deck has 52 cards. After discarding the first 10 cards, what is the probability that the next card is red?
+            - When rolling two fair dice, what is the probability that their sum is 11 or 12?
+            - A player bets one unit per toss on a fair coin, starting with 10 units and stopping at 20 or 0. What is the probability of reaching 20 first?
+            - How many rolls of a fair die are expected before every face has appeared?
+            - What is the probability that the product of four fair die rolls is odd?
+          zh:
+            - 掷两枚公平骰子，点数和的概率分布是什么？
+            - 一副 52 张牌洗匀后弃掉前 10 张，下一张是红牌的概率是多少？
+            - 掷两枚公平骰子，点数和为 11 或 12 的概率是多少？
+            - 玩家从 10 个单位开始，每次抛公平硬币下注 1 个单位，达到 20 或 0 时停止。先达到 20 的概率是多少？
+            - 掷一枚公平骰子，直到每个点数都出现一次，预期需要掷多少次？
+            - 掷四次公平骰子，点数乘积为奇数的概率是多少？

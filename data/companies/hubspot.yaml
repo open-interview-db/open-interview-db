@@ -1,0 +1,88 @@
+company:
+  en: HubSpot
+  zh: HubSpot
+slug: hubspot
+sector:
+  en: Marketing & CRM SaaS
+  zh: 营销与 CRM 软件
+sessions:
+  - id: hubspot-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering interview focused on coding, system design, and conflict resolution
+      zh: 软件工程面试：编程、系统设计与冲突处理
+    rounds:
+      - name:
+          en: CRM billing credit assessment
+          zh: CRM 计费积分编程测评
+        questions:
+          en:
+            - Design interfaces for creating CRM customer credit accounts, adding or spending credits, checking balances, and transferring credits; explain how to preserve consistency during concurrent operations.
+          zh:
+            - 为 CRM 客户积分账户设计创建、充值、扣减、余额查询和积分转移接口；说明如何保证并发操作下的数据一致性。
+      - name:
+          en: Business video platform system design
+          zh: 企业视频平台系统设计
+        questions:
+          en:
+            - Design a video hosting and streaming platform for businesses using a CRM.
+          zh:
+            - 为使用 CRM 的企业设计一个视频托管与播放平台。
+      - name:
+          en: Cross-functional scope disagreement
+          zh: 跨职能团队范围分歧
+        questions:
+          en:
+            - How would you resolve a disagreement between product and engineering about the launch scope of a CRM feature?
+          zh:
+            - 如果产品与工程团队对 CRM 功能的发布范围有分歧，你会如何处理？
+  - id: hubspot-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering online assessment
+      zh: 软件工程在线测评
+    rounds:
+      - name:
+          en: Online assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Implement a banking system that supports deposits, transfers, payments, cashbacks, account merges, and tracking top spenders.
+          zh:
+            - 实现一个银行系统，支持存款、转账、支付、返现、账户合并以及追踪消费金额最高的用户。
+  - id: hubspot-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer coding assessment
+      zh: 软件工程师编程测评
+    rounds:
+      - name:
+          en: CRM asset library coding assessment
+          zh: CRM 资料库编程测评
+        questions:
+          en:
+            - Implement initialization, storage, deletion, and size lookup for a marketing asset library.
+            - Given an asset name prefix and n, return the n largest matching assets by size.
+            - Implement merging two marketing teams and update ownership of their assets.
+          zh:
+            - 为营销资料库实现初始化、存储、删除和按名称查询大小。
+            - 给定资料名称前缀和 n，返回匹配资料中最大的 n 个。
+            - 实现两个营销团队的合并，并更新其资料的所有权。
+  - id: hubspot-swe-04
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer Online Assessment
+      zh: 软件工程师在线测评
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Implement a four-level in-memory cache for customer engagement events. Support put with per-entry TTL, snapshot, and restore.
+          zh:
+            - 为客户互动事件实现一个四层内存缓存，支持写入时设置每条记录的 TTL，并支持快照与恢复。

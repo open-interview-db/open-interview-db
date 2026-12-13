@@ -1,0 +1,63 @@
+company:
+  en: PlayStation (Sony)
+  zh: PlayStation (索尼)
+slug: playstation
+sector:
+  en: Gaming & Entertainment
+  zh: 游戏与娱乐
+sessions:
+  - id: playstation-data-01
+    role_tag: Data
+    period: 2025 Q2
+    title:
+      en: "Data Scientist interview: experimentation and modeling"
+      zh: 数据科学家面试：实验与建模
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - How would you design an A/B test for a new game discovery carousel, and choose metrics that capture its impact?
+            - How would you train a gradient-boosted tree to predict player return when positive labels are rare? Compare downsampling, upsampling, and a weighted loss.
+            - Given an integer array and a target, find three numbers whose sum is closest to the target and return that sum.
+          zh:
+            - 如何为新的游戏发现轮播设计 A/B 测试，并选择能衡量其影响的指标？
+            - 正例标签稀少时，如何训练梯度提升树预测玩家回访？请比较下采样、上采样和加权损失。
+            - 给定一个整数数组和目标值，找出和最接近目标值的三个数，并返回它们的和。
+  - id: playstation-data-02
+    role_tag: Data
+    period: 2025 Q2
+    title:
+      en: "Data Scientist interview: game event metrics and SQL"
+      zh: 数据科学家面试：游戏活动指标与 SQL
+    rounds:
+      - name:
+          en: "Phone screen: game event metrics and SQL"
+          zh: 电话初筛：游戏活动指标与 SQL
+        questions:
+          en:
+            - How would you evaluate a new multiplayer game event? Define its goal, drivers, and guardrail metrics, accounting for network and novelty effects.
+            - For a multiplayer event survey, how would you calculate response rate, and should the denominator include players who did not respond?
+            - "How would you measure whether new players view the event more favorably, and at what grain would you aggregate ratings: player, event, or both?"
+          zh:
+            - 你会如何评估一项新的多人游戏活动？请定义目标、驱动指标和护栏指标，并考虑网络效应与新鲜感效应。
+            - 对于多人游戏活动问卷，你会如何计算回复率？分母是否应包括未回复的玩家？
+            - 你会如何衡量新玩家是否更认可这项活动？评分应按玩家、活动还是两者的粒度聚合？
+  - id: playstation-data-03
+    role_tag: Data
+    period: 2025 Q2
+    title:
+      en: Competitive intelligence and game feature analysis
+      zh: 竞争情报与游戏功能分析
+    rounds:
+      - name:
+          en: "Hiring manager: multiplayer game analysis"
+          zh: 招聘经理：多人游戏分析
+        questions:
+          en:
+            - How have you conducted competitive analysis, and how did you source and validate the data?
+            - How would you compare progression features across multiplayer games, and what conclusions would you draw from the analysis?
+          zh:
+            - 你如何开展竞争分析，数据从哪里获取，又如何验证？
+            - 你会如何比较多人游戏的成长系统功能，并从分析中得出哪些结论？

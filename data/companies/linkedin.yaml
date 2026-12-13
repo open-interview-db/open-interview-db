@@ -1,0 +1,223 @@
+company:
+  en: LinkedIn
+  zh: 领英
+slug: linkedin
+sector:
+  en: Professional Network
+  zh: 职场社交平台
+sessions:
+  - id: linkedin-data-01
+    role_tag: Data
+    period: 2024 Q3
+    title:
+      en: "Data Scientist interview: SQL and product experimentation"
+      zh: 数据科学家面试：SQL 与产品实验
+    rounds:
+      - name:
+          en: "SQL: Member and course activity"
+          zh: SQL：会员与课程活动
+        questions:
+          en:
+            - Join members and course enrollments to count members who joined on the same day they enrolled in a course.
+            - By country, count course enrollments.
+            - Compare course enrollment counts for members in the US and outside the US.
+          zh:
+            - 连接会员和课程报名表，统计注册当天报名课程的会员数。
+            - 按国家统计课程报名数。
+            - 比较美国会员与美国以外会员的课程报名数。
+      - name:
+          en: "Product cases: Learning marketplace and feed ranking"
+          zh: 产品案例：学习平台与动态排序
+        questions:
+          en:
+            - Estimate adoption of a professional learning marketplace and its business impact. Which metrics would you use, and how would you calculate customer lifetime value?
+            - How would you evaluate a new ranking model for professional learning posts in the feed?
+            - How would you test a new team celebration reaction when members' interactions may affect one another?
+          zh:
+            - 估算职业学习平台的用户采用情况及其业务影响。你会选择哪些指标，如何计算客户生命周期价值？
+            - 你会如何评估动态中职业学习帖的新排序模型？
+            - 如果会员之间的互动会相互影响，你会如何测试一种新的团队庆祝反应？
+  - id: linkedin-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Staff software engineer interview on coding and project ownership
+      zh: Staff 软件工程师编码与项目推进面试
+    rounds:
+      - name:
+          en: Coding and team ownership
+          zh: 编码与团队协作
+        questions:
+          en:
+            - How would you keep profile verification reviews moving when your team depends on your approval, without becoming a bottleneck?
+            - Design a max stack that supports push, pop, top, peekMax, and popMax.
+          zh:
+            - 团队依赖你审批个人资料验证时，你会如何推动审核进展，避免自己成为瓶颈？
+            - 设计一个最大栈，支持 push、pop、top、peekMax 和 popMax 操作。
+      - name:
+          en: Project delivery and adaptability
+          zh: 项目交付与应变
+        questions:
+          en:
+            - How would you respond if a rollout of new connection recommendations fell behind schedule?
+          zh:
+            - 如果新的人脉推荐功能上线进度落后，你会如何应对？
+  - id: linkedin-data-02
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Staff Data Scientist technical interview
+      zh: Staff 数据科学家技术面试
+    rounds:
+      - name:
+          en: Data manipulation
+          zh: 数据处理
+        questions:
+          en:
+            - Use SQL and Python to identify and remove automated activity from professional profile view events. Define a practical bot rule without making it unnecessarily complex.
+            - Did members publish shorter professional videos early in the platform's video launch? Define a reasonable comparison and analyze video post lengths over time.
+          zh:
+            - 用 SQL 和 Python 识别并剔除职业资料浏览事件中的自动化行为。请制定实用的机器人判定规则，避免不必要的复杂度。
+            - 平台推出视频功能初期，会员发布的职业视频是否更短？请设定合理的比较方式，并分析视频帖长度随时间的变化。
+  - id: linkedin-swe-02
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineering infrastructure interviews
+      zh: 软件工程基础设施岗位面试
+    rounds:
+      - name:
+          en: Onsite coding
+          zh: 现场编程
+        questions:
+          en:
+            - Given a nested list of integers, return their depth-weighted sum.
+            - Given a nested list of integers, return their reverse-depth-weighted sum.
+          zh:
+            - 给定一个嵌套整数列表，返回所有整数按嵌套深度加权后的总和。
+            - 给定一个嵌套整数列表，返回所有整数按反向嵌套深度加权后的总和。
+      - name:
+          en: Virtual coding
+          zh: 远程编程
+        questions:
+          en:
+            - Solve the celebrity identification problem (LC 277).
+            - Solve the Word Ladder shortest-transformation problem (LC 127), then explain how to handle many repeated requests through preprocessing and caching.
+          zh:
+            - 解决名人识别问题（LC 277）。
+            - 解决单词接龙最短转换问题（LC 127），并说明如何通过预处理和缓存处理大量重复请求。
+      - name:
+          en: Design a profile refresh scheduler
+          zh: 设计资料刷新调度系统
+        questions:
+          en:
+            - Design a scheduler for profile refresh jobs. How would you scale it, retry failed jobs, and run jobs in parallel?
+          zh:
+            - 设计一个用于刷新用户资料的任务调度系统。如何扩展系统、重试失败任务并并行运行任务？
+      - name:
+          en: Cross-team collaboration
+          zh: 跨团队协作
+        questions:
+          en:
+            - Describe a time you led a project involving multiple teams. How did you coordinate the work and handle disagreements?
+          zh:
+            - 讲述一次你带领多个团队共同完成项目的经历。你如何协调工作并处理分歧？
+  - id: linkedin-ml-01
+    role_tag: AI/ML
+    period: 2025 Q4
+    title:
+      en: Staff AI Engineer Interview
+      zh: 资深人工智能工程师面试
+    rounds:
+      - name:
+          en: Behavioral Interview
+          zh: 行为面试
+        questions:
+          en:
+            - How would you resolve a disagreement with another team about changes to a recruiter search workflow?
+            - What change would you make to improve how members discover relevant job opportunities, and how would you assess its impact?
+          zh:
+            - 如果你和另一个团队在招聘人员搜索流程的改动上意见不一致，你会如何解决？
+            - 你会如何改进会员发现合适职位的方式，并评估改动的效果？
+      - name:
+          en: "Coding: Minimize Total Distance"
+          zh: 编程：最小化距离总和
+        questions:
+          en:
+            - Given integer coordinates on a line, return a point that minimizes the sum of distances to all coordinates. Explain why a median minimizes this sum.
+          zh:
+            - 给定一组整数坐标，返回一个使其到所有坐标的距离之和最小的点。说明为什么中位数能使距离之和最小。
+      - name:
+          en: "Machine Learning: Random Forest"
+          zh: 机器学习：随机森林
+        questions:
+          en:
+            - Explain how a random forest works and its main hyperparameters.
+            - How does a random forest differ from boosting, and how would you reduce overfitting?
+            - What are the advantages and disadvantages of random forests compared with other models?
+          zh:
+            - 解释随机森林的工作原理及其主要超参数。
+            - 随机森林与提升方法有何不同？你会如何减少过拟合？
+            - 与其他模型相比，随机森林有哪些优点和缺点？
+  - id: linkedin-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer, coding and system design
+      zh: 软件工程师：编程与系统设计
+    rounds:
+      - name:
+          en: Cache coding
+          zh: 缓存编程
+        questions:
+          en:
+            - Implement an LRU cache with get and set operations, then make it safe for concurrent access.
+          zh:
+            - 实现支持 get 和 set 操作的 LRU 缓存，并进一步使其支持并发访问。
+      - name:
+          en: Professional network analytics design
+          zh: 职业社交网络分析系统设计
+        questions:
+          en:
+            - Design a system to collect activity metrics from a professional networking platform, query them at arbitrary granularities, and export results to a visualization service.
+          zh:
+            - 设计一个系统，收集职业社交平台的活动指标，支持任意粒度的查询，并将结果导出到可视化服务。
+      - name:
+          en: Behavioral interview
+          zh: 行为面试
+        questions:
+          en:
+            - Why do you want to work on products for a professional networking platform like LinkedIn?
+          zh:
+            - 为什么想参与 LinkedIn 这类职业社交平台的产品开发？
+      - name:
+          en: Activity alert data structure
+          zh: 活动告警数据结构
+        questions:
+          en:
+            - Design an ActivityMonitor class that groups platform activity alerts by severity and supports counting alerts in the prior 15 minutes, summarizing their severity distribution, and finding the first earlier window with fewer alerts than the current window.
+          zh:
+            - 设计 ActivityMonitor 类，按严重程度对平台活动告警分组，并支持统计过去 15 分钟的告警数、汇总严重程度分布，以及查找告警数少于当前窗口的第一个更早窗口。
+  - id: linkedin-swe-04
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Entry-level software engineer: systems and infrastructure"
+      zh: 初级软件工程师：系统与基础设施
+    rounds:
+      - name:
+          en: "System design: professional profile key-value store"
+          zh: 系统设计：职业档案键值存储
+        questions:
+          en:
+            - Design a key-value store for professional profile data.
+          zh:
+            - 为职业档案数据设计一个键值存储。
+      - name:
+          en: "Coding: least recently used cache"
+          zh: 编程：最近最少使用缓存
+        questions:
+          en:
+            - Implement an LRU cache with O(1) get and put operations.
+          zh:
+            - 实现一个 get 和 put 操作均为 O(1) 的 LRU 缓存。

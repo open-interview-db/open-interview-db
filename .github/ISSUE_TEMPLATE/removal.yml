@@ -1,0 +1,28 @@
+name: Removal request
+description: Ask us to correct or remove a question or session. / 申请更正或移除一道题或整场面试。
+title: "[Removal request] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us which question or session needs attention. A maintainer will review your request.
+
+        Issues are public. For a private request, you can email a maintainer who lists an address on GitHub.
+
+        请告诉我们是哪道题或哪场面试，维护者会核查。
+
+        Issue 是公开的。如果维护者在 GitHub 主页留了邮箱，也可以发邮件私下联系。
+  - type: input
+    id: entry
+    attributes:
+      label: Session link / 面试链接
+      description: You can also give the page URL and session ID. For one question, include the round and question number. / 也可以填页面地址和场次 ID。如果只涉及一道题，请注明第几轮、第几题。
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: What should we correct or remove, and why? / 需要更正或移除什么？原因是什么？
+      description: Leave out personal details and confidential material. / 请别贴个人信息或保密材料。
+    validations:
+      required: true

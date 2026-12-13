@@ -1,0 +1,138 @@
+company:
+  en: Rippling
+  zh: Rippling
+slug: rippling
+sector:
+  en: HR & Enterprise SaaS
+  zh: 企业人力与财务软件
+sessions:
+  - id: rippling-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineering Phone Screen: Workforce Compliance Telemetry"
+      zh: 软件工程电话面试：员工合规遥测
+    rounds:
+      - name:
+          en: Phone Screen
+          zh: 电话面试
+        questions:
+          en:
+            - Design a workforce compliance telemetry system. Define its SDK API, explain how to build a fast time-series database, and write schemas for its tables.
+          zh:
+            - 设计一个员工合规遥测系统。定义其 SDK API，说明如何构建高性能时序数据库，并写出各表的 schema。
+  - id: rippling-pm-01
+    role_tag: PM
+    period: 2026 Q1
+    title:
+      en: "Payment Product Manager: Contractor Payout Workflow Case"
+      zh: 支付产品经理：承包商付款流程案例
+    rounds:
+      - name:
+          en: Contractor Payout Case (Rounds 2–3)
+          zh: 承包商付款案例（第 2–3 轮）
+        questions:
+          en:
+            - Design the user journey and propose solutions for failed contractor payout batches across payroll and accounting platforms. Walk through the key UI screens and explain how design changes affect users.
+          zh:
+            - 为工资和会计平台间失败的承包商付款批次设计用户流程并提出解决方案。请说明关键界面节点，以及界面改动对用户的影响。
+  - id: rippling-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer phone screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Travel booking policy coding
+          zh: 差旅预订规则编码
+        questions:
+          en:
+            - Implement a rule system that evaluates employee travel bookings against company policies and returns the applicable decisions.
+          zh:
+            - 实现一个规则系统，根据公司政策评估员工差旅预订，并返回适用的判定结果。
+  - id: rippling-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer interview focused on rule evaluation
+      zh: 软件工程师面试：规则评估
+    rounds:
+      - name:
+          en: Phone Screen
+          zh: 电话面试
+        questions:
+          en:
+            - Design and implement a reimbursement policy evaluator that checks claim categories and applies numeric limits using configurable rules.
+          zh:
+            - 设计并实现报销政策评估器，根据可配置规则检查报销类别并应用数值上限。
+  - id: rippling-swe-04
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer interview
+      zh: 软件工程师面试
+    rounds:
+      - name:
+          en: "Coding: Payroll Policy Rules"
+          zh: 编程：薪资政策规则
+        questions:
+          en:
+            - Implement a configurable payroll policy engine with composable filters and validators; support grouping rules and shared validation logic without creating a class for each rule.
+          zh:
+            - 实现可配置的薪资政策引擎，支持组合筛选器与验证器、规则分组及共享验证逻辑，避免为每条规则单独创建类。
+      - name:
+          en: "Coding: Training Media Player"
+          zh: 编程：培训媒体播放器
+        questions:
+          en:
+            - Implement play, pause, and stop for an employee training media player, and state the time complexity of each operation.
+          zh:
+            - 为员工培训媒体播放器实现播放、暂停和停止，并说明每个操作的时间复杂度。
+      - name:
+          en: "System Design: Compliance Update Pipeline"
+          zh: 系统设计：合规更新处理管道
+        questions:
+          en:
+            - Design a pipeline to ingest HR compliance updates and serve them through a dashboard. Explain where you would use Redis caching and compare SQL and NoSQL storage.
+          zh:
+            - 设计一条管道来接收人力资源合规更新并通过仪表板提供内容。说明 Redis 缓存的使用位置，并比较 SQL 与 NoSQL 存储。
+  - id: rippling-swe-05
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineer interview: workforce platform APIs and system design"
+      zh: 软件工程师面试：员工平台接口与系统设计
+    rounds:
+      - name:
+          en: Workforce Request API Coding
+          zh: 员工事务接口编程
+        questions:
+          en:
+            - Build a REST service in your preferred language and framework to create and query employee equipment requests.
+          zh:
+            - 用你熟悉的语言和框架构建 REST 服务，支持创建和查询员工设备申请。
+      - name:
+          en: "Hiring Manager: Ownership and Motivation"
+          zh: 招聘经理面试：项目负责与求职动机
+        questions:
+          en:
+            - Describe a workforce platform project you owned, your impact, and how you coordinated with partner teams. Why are you interested in this role?
+          zh:
+            - 介绍一个你负责过的员工平台项目、你的贡献，以及你如何与协作团队配合。你为什么对这个岗位感兴趣？
+      - name:
+          en: "System Design: Workforce Audit Events"
+          zh: 系统设计：员工平台审计事件
+        questions:
+          en:
+            - Design a system to reliably ingest audit events from many workforce services, store them, and support near real-time search.
+          zh:
+            - 设计一个系统，可靠接收多个员工服务产生的审计事件并进行存储，支持近实时检索。
+      - name:
+          en: "Project Deep Dive: Employee Onboarding Workflow"
+          zh: 项目深入讨论：员工入职流程
+        questions:
+          en:
+            - Present a project that improved an employee onboarding workflow, covering its goals, architecture, design trade-offs, your contributions, and results.
+          zh:
+            - 介绍一个改进员工入职流程的项目，说明目标、架构、设计取舍、你的贡献和结果。

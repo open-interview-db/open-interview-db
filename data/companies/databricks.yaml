@@ -1,0 +1,228 @@
+company:
+  en: Databricks
+  zh: Databricks
+slug: databricks
+sector:
+  en: Data Infrastructure
+  zh: 数据基础设施
+sessions:
+  - id: databricks-swe-infra-01
+    role_tag: SWE
+    period: "2026 Q2"
+    title:
+      en: "Infrastructure Engineer · Full Loop"
+      zh: "基础架构工程师 · 全流程"
+    rounds:
+      - name:
+          en: "Coding screen"
+          zh: "编程初面"
+        questions:
+          en:
+            - "Given an ordered list of allow and deny rules in CIDR notation, write a firewall lookup for an IPv4 address. The first matching rule wins, even if a later prefix is longer."
+            - "Implement a sliding-window hit counter for each rule. Report the last five minutes of traffic without storing every hit."
+          zh:
+            - "给一组有先后顺序的 CIDR 放行和拒绝规则，写个函数查 IPv4 地址命中哪条防火墙规则。按第一条匹配的算，即使后面的前缀更长。"
+            - "写一个滑动窗口计数器，返回某条规则最近五分钟命中的请求数，不能把每次请求都存下来。"
+      - name:
+          en: "Storage design"
+          zh: "存储设计"
+        questions:
+          en:
+            - "Build a transactional key-value store on an append-only log. How can compaction run alongside new writes without exposing half a transaction after a crash?"
+          zh:
+            - "用只追加日志设计一个支持事务的 KV 存储。日志合并和新写入同时进行时，怎么保证宕机恢复后不会读到半个事务？"
+      - name:
+          en: "Engineering manager"
+          zh: "技术主管面"
+        questions:
+          en:
+            - "Walk me through a data corruption incident you investigated. How did you establish which records were safe to restore and what changed after the postmortem?"
+          zh:
+            - "讲一次你查过的数据损坏事故。当时怎么界定哪些记录可以安全恢复，复盘后又做了哪些改动？"
+  - id: databricks-data-platform-01
+    role_tag: Data
+    period: "2025 Q3"
+    title:
+      en: "Data Platform Engineer · Spark + Distributed Systems"
+      zh: "数据平台工程师 · Spark 实战 + 分布式系统面"
+    rounds:
+      - name:
+          en: "Event processing"
+          zh: "事件流分析"
+        questions:
+          en:
+            - "Use SQL window functions to assign a session number to each user's events. Start a new session whenever the gap exceeds 30 minutes."
+            - "On Spark, most tasks finish in seconds but a few executors run out of memory. What would you look for in the Spark UI to confirm data skew?"
+          zh:
+            - "用 SQL 窗口函数给每个用户的事件标上会话编号。相邻事件间隔超过 30 分钟就算一次新会话。"
+            - "Spark 里大部分任务几秒就跑完了，只有几个 executor 报 OOM。怎么看 Spark UI 来确认是不是数据倾斜？"
+      - name:
+          en: "Shared cluster design"
+          zh: "共享集群设计"
+        questions:
+          en:
+            - "Design a multi-tenant job scheduler that keeps short interactive queries moving when one team submits a huge backfill."
+            - "Workers take four minutes to start, but most query bursts last two. How would you set the autoscaling policy?"
+          zh:
+            - "设计多租户作业调度器。一个团队提交大批补数任务时，怎么保证其他团队的交互式短查询还能及时跑起来？"
+            - "新节点启动要四分钟，大部分查询高峰只持续两分钟。集群自动扩缩容策略怎么定？"
+  - id: databricks-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineer phone screen on route optimization
+      zh: 软件工程师电话面试：路线优化
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Given a shuttle network map, an origin, and a destination, find the optimal route during peak demand.
+          zh:
+            - 给定班车网络地图、起点和终点，如何在需求高峰期间找到最优路线？
+  - id: databricks-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer infrastructure and algorithms interview
+      zh: 软件工程基础设施与算法面试
+    rounds:
+      - name:
+          en: Network policy phone screen
+          zh: 网络策略电话面试
+        questions:
+          en:
+            - How would you evaluate CIDR ranges against allow and deny rules for a cloud data platform, including overlapping ranges and rule precedence?
+          zh:
+            - 如何为云数据平台判断 CIDR 网段是否符合允许或拒绝规则，并处理网段重叠和规则优先级？
+      - name:
+          en: "Virtual onsite: storage and algorithms"
+          zh: 虚拟现场面试：存储与算法
+        questions:
+          en:
+            - Design a distributed file storage service with a delete API. How would you distribute data and improve efficiency as the system scales?
+            - Find the lowest-cost route across a regional transit network when fares vary by transport mode and switching modes adds a cost.
+            - Implement an N x M tic-tac-toe game that reports whether a player wins after each move.
+          zh:
+            - 设计一个支持删除接口的分布式文件存储服务。系统扩展时，如何分布数据并提升效率？
+            - 在区域交通网络中寻找总费用最低的路线，其中票价因交通方式而异，切换交通方式还会产生额外费用。
+            - 实现一个 N x M 井字棋游戏，并在每次落子后判断玩家是否获胜。
+      - name:
+          en: Additional storage architecture interview
+          zh: 追加存储架构面试
+        questions:
+          en:
+            - Design a distributed analytics storage service with a database and load balancing. How would you apply the CAP theorem and track files marked for deletion?
+          zh:
+            - 设计一个带数据库和负载均衡的分布式分析存储服务。如何应用 CAP 定理，并跟踪标记为待删除的文件？
+  - id: databricks-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering interview focused on IP range aggregation
+      zh: 聚焦 IP 地址范围合并的软件工程面试
+    rounds:
+      - name:
+          en: "Onsite: IP range aggregation"
+          zh: 现场面试：IP 地址范围合并
+        questions:
+          en:
+            - Given a list of IP addresses in CIDR notation, merge overlapping or adjacent ranges and return the minimum number of CIDR blocks.
+          zh:
+            - 给定一组 CIDR 格式的 IP 地址范围，合并重叠或相邻的范围，并返回最少的 CIDR 块数。
+  - id: databricks-swe-04
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering phone screen
+      zh: 软件工程电话面试
+    rounds:
+      - name:
+          en: CIDR validation
+          zh: CIDR 校验
+        questions:
+          en:
+            - Given allowed and denied CIDR ranges for a cloud data workspace, determine whether a query CIDR is fully allowed; account for partial overlap and merge ranges before checking, and default to false on any mismatch.
+          zh:
+            - 给定云数据工作区的允许和拒绝 CIDR 范围，判断查询 CIDR 是否完全允许；先处理部分重叠并合并范围，任何不匹配都返回 false。
+  - id: databricks-swe-05
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software engineer phone screen: recent event counting"
+      zh: 软件工程师电话面试：近期事件计数
+    rounds:
+      - name:
+          en: "Phone screen: table refresh counter"
+          zh: 电话面试：表刷新计数器
+        questions:
+          en:
+            - Design a key-value backed counter for table refresh requests. Support initialization, recording each request, and retrieving the count from the past t seconds; explain your implementation, tradeoffs, and how you would handle concurrent updates.
+          zh:
+            - 设计一个基于键值存储的表刷新请求计数器，支持初始化、记录每次请求，并查询过去 t 秒内的请求数；说明实现方式、权衡及如何处理并发更新。
+  - id: databricks-swe-06
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering coding screen
+      zh: 软件工程编程面试
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Given an IP address and an ordered list of CIDR blocks, return the first block that contains the address.
+            - Given a CIDR block and an ordered list of allow and deny CIDR rules, determine whether the block can be completely eliminated by applying the rules in order.
+          zh:
+            - 给定一个 IP 地址和按顺序排列的 CIDR 网段列表，返回第一个包含该地址的网段。
+            - 给定一个 CIDR 网段和按顺序排列的允许与拒绝规则，判断依次应用规则后该网段能否被完全消除。
+  - id: databricks-swe-07
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer, algorithmic problem solving
+      zh: 软件工程师，算法问题求解
+    rounds:
+      - name:
+          en: Algorithm coding
+          zh: 算法编程
+        questions:
+          en:
+            - Given a Fibonacci tree with F(k-2) and F(k-1) as its left and right subtrees, and nodes numbered in preorder from root 0, find the path between node IDs a and b.
+          zh:
+            - 一棵斐波那契树的左右子树分别为 F(k-2) 和 F(k-1)，节点从根节点 0 开始按前序编号。给定节点编号 a 和 b，求两者之间的路径。
+  - id: databricks-swe-08
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software engineering interview: coding and system design"
+      zh: 软件工程面试：编程与系统设计
+    rounds:
+      - name:
+          en: "Phone screen: event counters and lazy evaluation"
+          zh: 电话面试：事件计数与惰性计算
+        questions:
+          en:
+            - Implement a counter for data pipeline alerts that reports how many occurred in the last five minutes.
+            - Implement a lazy array that computes an element only when accessed; provide access and preprocessing methods, and avoid recomputing elements.
+          zh:
+            - 实现一个数据管道告警计数器，查询最近五分钟内发生的告警数量。
+            - 实现一个惰性数组，仅在访问元素时计算其值；提供访问和预处理方法，并避免重复计算。
+      - name:
+          en: "Phone screen: traversing a transit network"
+          zh: 电话面试：遍历交通网络
+        questions:
+          en:
+            - Compare the time complexity of DFS and BFS on a transit graph, then optimize four repeated BFS traversals into one traversal.
+          zh:
+            - 比较交通图上深度优先搜索和广度优先搜索的时间复杂度，再将四次重复的广度优先遍历优化为一次。
+      - name:
+          en: "System design: data pipeline orchestration"
+          zh: 系统设计：数据管道编排
+        questions:
+          en:
+            - Design a data pipeline orchestration service; define functional and nonfunctional requirements, estimate scale, design the schema and APIs, and address scaling, fault tolerance, and consistency.
+          zh:
+            - 设计一个数据管道编排服务；明确功能和非功能需求，估算规模，设计数据模型与 API，并讨论扩展性、容错和一致性。

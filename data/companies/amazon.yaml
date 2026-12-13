@@ -1,0 +1,638 @@
+company:
+  en: Amazon
+  zh: 亚马逊
+slug: amazon
+sector:
+  en: E-commerce & Cloud Computing
+  zh: 电子商务与云计算
+sessions:
+  - id: amazon-swe-fulfillment-01
+    role_tag: SWE
+    period: "2026 Q1"
+    title:
+      en: "Software Development Engineer · Onsite Loop"
+      zh: "软件开发工程师 · 现场面试"
+    rounds:
+      - name:
+          en: "Object-oriented design · Customer Obsession"
+          zh: "面向对象设计 · 顾客至上"
+        questions:
+          en:
+            - "Model an Amazon Locker in code. How would you assign the smallest compartment that fits a parcel and release it after pickup?"
+            - "Tell me about a customer complaint that made you change a feature even though your team's metrics looked fine."
+          zh:
+            - "用代码设计一个亚马逊自提柜。怎么给包裹分配放得下它的最小格口，取件后再把格口释放掉？"
+            - "讲一次团队指标看起来没问题，你却因为客户投诉改了功能的经历。"
+      - name:
+          en: "System design · Dive Deep"
+          zh: "系统设计 · 刨根问底"
+        questions:
+          en:
+            - "Design inventory reservations across warehouses for a flash sale. What happens when thousands of shoppers try to check out the last unit at once?"
+            - "Tell me about a time you traced a discrepancy in two reports back to a bug. What clue did everyone else miss?"
+          zh:
+            - "设计一套秒杀场景下的多仓库存预占服务。只剩一件货，几千人同时提交订单，怎么处理？"
+            - "讲一次你发现两份报表对不上，追查下去找到了代码问题的经历。别人都忽略了哪条线索？"
+      - name:
+          en: "Hiring manager · Ownership"
+          zh: "主管面 · 主人翁精神"
+        questions:
+          en:
+            - "When have you stepped in to fix a recurring problem that fell between two teams? How did you make sure someone owned it afterward?"
+          zh:
+            - "讲一次你主动处理两个团队都没管、又反复出现的问题。后来怎么确定谁长期负责？"
+  - id: amazon-swe-delivery-01
+    role_tag: SWE
+    period: "2025-2026"
+    title:
+      en: "Senior Software Engineer · Design + Bar Raiser"
+      zh: "高级软件工程师 · 设计面 + Bar Raiser 面试"
+    rounds:
+      - name:
+          en: "Design interviews"
+          zh: "设计面试"
+        questions:
+          en:
+            - "Sketch the classes for a delivery route planner that supports vans and bikes. How would you add a new vehicle type with its own routing rules?"
+            - "Design a distributed order tracking service that combines scans from warehouses and carriers and sends delivery updates to customers."
+            - "A carrier uploads yesterday's scans after the package was delivered. How do you keep the app and push notifications in sync?"
+          zh:
+            - "画一下配送路线规划器的类结构，先支持货车和自行车。要加一种有独立选路规则的新车型，怎么扩展？"
+            - "设计分布式订单跟踪服务，汇总仓库和承运商的扫码记录，把配送进度通知给客户。"
+            - "包裹已经签收，承运商才补传昨天的扫码记录。怎么保证 App 里看到的状态和收到的推送一致？"
+      - name:
+          en: "Bar Raiser · Disagree and Commit / Deliver Results"
+          zh: "Bar Raiser · 敢于谏言，服从大局 / 交付结果"
+        questions:
+          en:
+            - "Tell me about a project you had to lead after arguing against the proposed design. What did you do once the decision was final?"
+            - "Describe a launch with a fixed date and unclear requirements. How did you pick the scope, and what actually shipped?"
+          zh:
+            - "讲一次你极力反对某个技术方案，后来却要带队实施的经历。方案敲定后你做了什么？"
+            - "讲一个上线日期定了、需求还不明确的项目。你怎么划定范围，最后实际交付了什么？"
+  - id: amazon-data-retail-01
+    role_tag: Data
+    period: "2025 Q3"
+    title:
+      en: "Business Intelligence / Product Manager · Retail Analytics Loop"
+      zh: "商业智能 / 产品经理 · 零售分析面试"
+    rounds:
+      - name:
+          en: "SQL and business case"
+          zh: "SQL 与业务案例"
+        questions:
+          en:
+            - "Write SQL to rank sellers by net revenue within each category using order lines and returns. Include each seller's unit return rate."
+            - "One order line can have several partial returns. How would you check that your SQL doesn't overstate sales?"
+            - "Checkout conversion fell after we added a delivery date selector. How would you separate a UI issue from a shortage of delivery slots?"
+          zh:
+            - "给你订单明细表和退货表，用 SQL 在各品类内按净销售额给卖家排名，同时算出每个卖家按件数统计的退货率。"
+            - "一条订单明细可能对应多次部分退货，怎么检查 SQL 有没有把销售额算重？"
+            - "结账页加了配送日期选择器后，转化率下滑。怎么区分是界面难用，还是可选配送时段太少？"
+      - name:
+          en: "Leadership principles · Bias for Action / Earn Trust"
+          zh: "领导力原则 · 崇尚行动 / 赢得信任"
+        questions:
+          en:
+            - "Tell me about a call you made before all the data came in. What was the cost of waiting?"
+            - "When did you have to correct a number that a business leader had already shared? How did you regain their trust?"
+          zh:
+            - "讲一次数据还没收齐你就做了决定的经历。继续等下去会有什么代价？"
+            - "业务负责人已经把你给的数字发出去了，你才发现有误。讲讲你当时怎么更正，又怎么重新赢得对方的信任。"
+  - id: amazon-ml-01
+    role_tag: AI/ML
+    period: 2025 Q1
+    title:
+      en: "AI/ML Research Intern: LLM Concepts and Project Decisions"
+      zh: AI/ML 研究实习：大语言模型概念与项目决策
+    rounds:
+      - name:
+          en: LLM Research Concepts
+          zh: 大语言模型研究概念
+        questions:
+          en:
+            - For a product support assistant, how do encoder and decoder architectures differ in how they process input and generate responses?
+            - How would you choose embeddings to retrieve relevant product guides, and why is tokenization needed before processing support messages?
+          zh:
+            - 对于产品支持助手，编码器和解码器架构在处理输入和生成回复方面有何不同？
+            - 为检索相关产品指南，你会如何选择嵌入表示？处理支持消息前为什么需要分词？
+      - name:
+          en: LLM Project Reasoning
+          zh: 大语言模型项目思路
+        questions:
+          en:
+            - For an LLM research prototype that summarizes product support conversations, explain your design choices and how you reasoned through the main technical tradeoffs.
+          zh:
+            - 对于一个总结产品支持对话的大语言模型研究原型，请说明你的设计选择，以及你如何权衡主要技术取舍。
+  - id: amazon-data-01
+    role_tag: Data
+    period: 2024 Q1
+    title:
+      en: Data scientist interview focused on energy forecasting and experimentation
+      zh: 聚焦能源预测与实验的数据科学家面试
+    rounds:
+      - name:
+          en: "Phone screen 1: behavioral judgment and regression analysis"
+          zh: 电话面试一：行为判断与回归分析
+        questions:
+          en:
+            - Describe how you would use regression to forecast energy demand across cloud regions, including how you would select features and evaluate the model.
+            - A regional energy forecast misses demand during a capacity change. How would you investigate the error and decide what to improve?
+          zh:
+            - 请说明如何用回归预测各云区域的能源需求，包括如何选择特征和评估模型。
+            - 某区域在容量调整期间的能源预测出现偏差，你会如何排查误差并决定改进方向？
+      - name:
+          en: "Phone screen 2: pandas processing and behavioral judgment"
+          zh: 电话面试二：Pandas 数据处理与行为判断
+        questions:
+          en:
+            - How would you use pandas to clean hourly energy readings, handle missing values, and aggregate usage by region and day?
+            - A data pipeline change causes inconsistent energy reports across teams. How would you identify the cause and coordinate a reliable fix?
+          zh:
+            - 如何用 Pandas 清理每小时能源读数、处理缺失值，并按区域和日期汇总用量？
+            - 数据管道变更导致各团队的能源报告不一致，你会如何定位原因并协调可靠的修复？
+      - name:
+          en: "Virtual onsite 1: behavioral judgment"
+          zh: 现场面试一：行为判断
+        questions:
+          en:
+            - A partner team disputes your analysis of renewable energy usage. How would you validate the evidence and align on next steps?
+          zh:
+            - 合作团队质疑你对可再生能源用量的分析，你会如何验证证据并就后续步骤达成一致？
+      - name:
+          en: "Virtual onsite 2: project methods and technical depth"
+          zh: 现场面试二：项目方法与技术深度
+        questions:
+          en:
+            - For an energy forecasting project, explain how you would define the target, build a baseline, select features, validate the model, and monitor it after launch.
+          zh:
+            - 针对能源预测项目，请说明如何定义目标、建立基线、选择特征、验证模型，并在上线后监控效果。
+      - name:
+          en: "Virtual onsite 3: behavioral judgment"
+          zh: 现场面试三：行为判断
+        questions:
+          en:
+            - A monitoring alert shows rising energy consumption after a cloud service update. How would you assess the issue, involve relevant teams, and choose a response?
+          zh:
+            - 监控告警显示云服务更新后能源消耗上升，你会如何评估问题、协调相关团队并决定应对措施？
+      - name:
+          en: "Virtual onsite 4: modeling and experimentation"
+          zh: 现场面试四：建模与实验
+        questions:
+          en:
+            - How would you build an end-to-end regression model to forecast data center energy use, and design an A/B test to evaluate a cooling change while accounting for seasonality and regional differences?
+          zh:
+            - 如何端到端构建数据中心能耗回归预测模型，并设计 A/B 测试评估制冷策略变更，同时考虑季节性和区域差异？
+      - name:
+          en: "Virtual onsite 5: coding and team motivation"
+          zh: 现场面试五：编程与团队动机
+        questions:
+          en:
+            - "Live coding: two easy-to-medium algorithm problems (exact prompts not recorded)."
+            - What interests you about applying data science to energy planning for cloud infrastructure?
+          zh:
+            - 现场手撕 2 道中等偏简单算法题（未记录具体题干）。
+            - 你为什么对将数据科学应用于云基础设施能源规划感兴趣？
+  - id: amazon-data-02
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Business intelligence engineer analytics assessment
+      zh: 商业智能工程师数据分析测评
+    rounds:
+      - name:
+          en: Analytics screening assessment
+          zh: 数据分析初筛测评
+        questions:
+          en:
+            - For a cloud usage report, can a SELECT alias be referenced in WHERE or HAVING, and why?
+          zh:
+            - 在云服务用量报表中，SELECT 别名能否在 WHERE 或 HAVING 中引用？为什么？
+  - id: amazon-swe-01
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer interview on customer support and organizational hierarchies
+      zh: 软件工程师面试：客户支持与组织层级
+    rounds:
+      - name:
+          en: Customer scenarios and hierarchy coding
+          zh: 客户场景与层级关系编程
+        questions:
+          en:
+            - Describe a time you improved a delivery issue beyond what a customer expected.
+            - Describe a time you used a simple solution to resolve a complex inventory issue.
+            - Design a customizable tree structure where nodes can link to a parent or children. Support searching from the root or a given node to find the lowest common ancestor of two nodes.
+          zh:
+            - 请举例说明你如何解决配送问题，并超出客户预期。
+            - 请举例说明你如何用简单方案解决复杂的库存问题。
+            - 设计一种可配置的树结构，节点可关联父节点或子节点。支持从根节点或指定节点开始查找两个节点的最近公共祖先。
+  - id: amazon-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering behavioral and algorithm interview
+      zh: 软件工程行为面试与算法面试
+    rounds:
+      - name:
+          en: Behavioral interview
+          zh: 行为面试
+        questions:
+          en:
+            - Describe a time you went beyond your responsibilities to help deliver a cloud service launch. What did you do, how did you coordinate the work, and what was the impact?
+            - Describe a time you made a risky decision under a tight deadline while improving an online marketplace service. What risks, alternatives, and mitigations did you consider, and what was the outcome?
+          zh:
+            - 讲述一次你为推动云服务上线而超出职责范围承担工作的经历。你采取了什么行动，如何协调，产生了什么影响？
+            - 讲述一次你在紧迫期限内为改进在线市场服务而做出高风险决策的经历。你考虑了哪些风险、替代方案和缓解措施，结果如何？
+      - name:
+          en: Algorithm coding
+          zh: 算法编程
+        questions:
+          en:
+            - Design a streaming song scheduler that prioritizes the most frequent unplayed songs and repeats songs only after every song has played once.
+          zh:
+            - 设计一个流式歌曲调度器，优先播放尚未播放歌曲中频率最高的歌曲，并且只有在所有歌曲都播放过一遍后才能重复播放。
+  - id: amazon-swe-03
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software Engineer interview: algorithms and crawling systems"
+      zh: 软件工程师面试：算法与网页抓取系统
+    rounds:
+      - name:
+          en: Algorithm coding
+          zh: 算法编程
+        questions:
+          en:
+            - Rearrange a lowercase string of at most 10,000 characters so no adjacent characters match; return any valid result or an empty string if impossible.
+          zh:
+            - 重新排列长度不超过 10000 的小写字母字符串，使相邻字符不同；返回任意有效结果，若无法实现则返回空字符串。
+      - name:
+          en: "System design: support page discovery"
+          zh: 系统设计：帮助页面发现
+        questions:
+          en:
+            - Design a web crawler that discovers and indexes public product support pages. Explain how it schedules URLs, avoids duplicate work, and handles failures at scale.
+          zh:
+            - 设计一个发现并索引公开商品帮助页面的网页爬虫。说明如何调度网址、避免重复抓取，并在大规模运行时处理故障。
+  - id: amazon-ml-02
+    role_tag: AI/ML
+    period: 2025-2026
+    title:
+      en: Machine learning and coding phone screen
+      zh: 机器学习与编程电话面试
+    rounds:
+      - name:
+          en: Machine learning fundamentals
+          zh: 机器学习基础
+        questions:
+          en:
+            - For a model detecting suspicious seller account activity, how would you handle class imbalance and choose evaluation metrics?
+            - For that detection model, explain the bias-variance tradeoff and how you would diagnose it.
+            - How could a transformer and a CNN be applied to different signals in seller account activity detection?
+          zh:
+            - 针对检测可疑卖家账户活动的模型，你会如何处理类别不平衡并选择评估指标？
+            - 针对该检测模型，请解释偏差与方差的权衡，以及你会如何诊断。
+            - 在检测卖家账户活动时，Transformer 和 CNN 分别可以如何用于不同类型的信号？
+      - name:
+          en: Binary search
+          zh: 二分查找
+        questions:
+          en:
+            - Given a sorted array and a target, implement binary search to return the indices of its lower and upper bounds, or [-1, -1] if absent.
+          zh:
+            - 给定一个有序数组和目标值，实现二分查找，返回目标值的下界和上界索引；若目标值不存在则返回 [-1, -1]。
+  - id: amazon-swe-04
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering phone screen focused on streaming event detection
+      zh: 软件工程电话面试，重点考察流式事件检测
+    rounds:
+      - name:
+          en: "Phone screen: podcast listening event stream"
+          zh: 电话面试：播客收听事件流
+        questions:
+          en:
+            - Process a stream of listener, podcast episode, position, and duration events. Flag an episode when more than 20% of its events reach the final 5% of the episode while that listener has not previously reached 10%; assume events do not repeat.
+          zh:
+            - 处理包含听众、播客单集、播放位置和时长的事件流。当某单集超过 20% 的事件到达最后 5% 时，若对应听众此前未听到单集的 10%，则标记该单集；假设事件不会重复。
+  - id: amazon-swe-05
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software engineering: filesystem search, buffering, algorithms, and telemetry design"
+      zh: 软件工程：文件搜索、缓冲区、算法与遥测系统设计
+    rounds:
+      - name:
+          en: Archive search utility
+          zh: 归档文件搜索工具
+        questions:
+          en:
+            - Implement a utility that searches a project archive tree for files matching criteria such as size over 5 MB and XML type. How would you support multiple conditions through composable predicates?
+          zh:
+            - 实现一个工具，在项目归档目录树中查找符合条件的文件，例如大小超过 5 MB 且类型为 XML。如何通过可组合的谓词支持多个条件？
+      - name:
+          en: Sensor gateway buffer
+          zh: 传感器网关缓冲区
+        questions:
+          en:
+            - Implement a circular buffer for a sensor gateway with init(int), read(), and write(int). Define behavior when it is full or empty, and determine how read and write indices distinguish those states.
+          zh:
+            - 为传感器网关实现一个循环缓冲区，提供 init(int)、read() 和 write(int)。明确缓冲区满或空时的行为，并说明如何通过读写索引区分这两种状态。
+      - name:
+          en: Unique target combinations
+          zh: 目标和的唯一组合
+        questions:
+          en:
+            - Given an integer array and a target, return all unique combinations that sum to the target; each array value may be reused any number of times.
+          zh:
+            - 给定一个整数数组和目标值，返回所有和为目标值的唯一组合；数组中的每个数都可以重复使用任意次。
+      - name:
+          en: Fleet telemetry aggregation design
+          zh: 设备群遥测聚合系统设计
+        questions:
+          en:
+            - Design a telemetry aggregation system for 5K–10K devices emitting every 30 seconds to 2 minutes, with 64–256 KB payloads and 5K–10M transactions per second. Support aggregation across 5M+ regions, reducing them to 38 regions, with at most one dropped packet per 5M aggregated packets.
+          zh:
+            - 设计一个遥测聚合系统，支持 5K–10K 台设备每 30 秒至 2 分钟发送一次、每条载荷为 64–256 KB，并处理每秒 5K–10M 笔事务。系统需将 500 多万个区域聚合为 38 个区域，丢包率不超过每 500 万个聚合数据包丢失 1 个。
+  - id: amazon-swe-06
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Embedded systems engineering interview
+      zh: 嵌入式系统工程面试
+    rounds:
+      - name:
+          en: Memory operations
+          zh: 内存操作
+        questions:
+          en:
+            - Implement memcpy for overlapping or misaligned memory regions. Handle alignment safely and efficiently.
+          zh:
+            - 实现 memcpy，处理重叠或未对齐的内存区域，并兼顾安全性与效率。
+      - name:
+          en: Locker allocation design
+          zh: 储物柜分配设计
+        questions:
+          en:
+            - Design an allocation system for cloud storage tiers that selects the smallest tier meeting an object's capacity needs, or reports that none is suitable.
+          zh:
+            - 为云存储设计分配系统，根据对象容量选择满足需求的最小存储层级；若没有合适层级则报告失败。
+      - name:
+          en: Asymmetric core computation
+          zh: 非对称核心计算
+        questions:
+          en:
+            - Schedule vector arithmetic across asymmetric cores where some support division only and others accelerate multiplication and division. Find a solution close to optimal.
+          zh:
+            - 在非对称核心上调度向量运算：部分核心仅支持除法，其他核心可加速乘法和除法。设计接近最优的方案。
+      - name:
+          en: Execution tracing
+          zh: 执行追踪
+        questions:
+          en:
+            - Implement execution tracing for cloud service processes, expanding stack traces with each function's instruction register.
+          zh:
+            - 为云服务进程实现执行追踪，将函数调用栈扩展为包含各函数的指令寄存器信息。
+  - id: amazon-ml-03
+    role_tag: AI/ML
+    period: 2024 Q1
+    title:
+      en: "AI/ML internship: algorithms and machine learning fundamentals"
+      zh: AI/ML 实习：算法与机器学习基础
+    rounds:
+      - name:
+          en: "Online assessment: coding"
+          zh: 在线测评：编程
+        questions:
+          en:
+            - Merge overlapping intervals and return them sorted by start time.
+            - Find the 1-based position of the first non-repeating character in a string.
+          zh:
+            - 合并所有重叠区间，并按起始位置升序返回结果。
+            - 找出字符串中第一个只出现一次的字符，并返回其从 1 开始的位置。
+      - name:
+          en: "Video interview: generative models and applied machine learning"
+          zh: 视频面试：生成模型与机器学习应用
+        questions:
+          en:
+            - For generating product catalog images, compare GANs and VAEs and explain the tradeoffs in output quality and training stability.
+            - Why are decoder-only architectures a practical choice for a shopping assistant that generates responses from prior conversation context?
+            - How would you estimate the density of package delivery times from observed samples, and when would you choose a parametric or nonparametric method?
+            - Describe the main steps of fitting a Gaussian mixture model to group similar customer browsing sessions.
+            - How could you combine an autoencoder with PCA to reduce the dimensionality of cloud workload telemetry, and what does each method contribute?
+            - How would you incorporate prior knowledge about robot poses into a model tracking warehouse robots, and how would you handle multiple robots in the same scene?
+          zh:
+            - 生成商品目录图片时，比较 GAN 和 VAE，并说明它们在生成质量和训练稳定性上的取舍。
+            - 对于根据前文生成回复的购物助手，为什么解码器架构是实用选择？
+            - 如何根据包裹配送时长样本估计其概率密度？你会在什么情况下选择参数或非参数方法？
+            - 描述如何拟合高斯混合模型，以聚类相似的顾客浏览会话。
+            - 如何结合自编码器和 PCA 降低云工作负载遥测数据的维度？两种方法各有什么作用？
+            - 如何将机器人姿态的先验知识融入仓库机器人跟踪模型？同一场景中有多台机器人时该如何处理？
+  - id: amazon-swe-07
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer onsite interview
+      zh: 软件工程师现场面试
+    rounds:
+      - name:
+          en: "Round 1: Grid connectivity and network design"
+          zh: 第 1 轮：网格连通性与网络设计
+        questions:
+          en:
+            - Given a 2D grid of server availability, count connected clusters using four-directional adjacency. Then model each cluster as a node and find the minimum total cable length needed to connect them.
+            - How would you connect all server clusters at minimum total cost if the distance between each pair is the cable length?
+          zh:
+            - 给定服务器可用状态的二维网格，按上下左右相邻关系统计连通集群。再将每个集群视为节点，求连接所有集群所需的最短总线缆长度。
+            - 若任意两个服务器集群之间的距离就是铺设线缆的长度，如何以最低总成本连接所有集群？
+      - name:
+          en: "Round 2: Music playlist object design"
+          zh: 第 2 轮：音乐播放列表对象设计
+        questions:
+          en:
+            - Design a radio station playlist that supports adding tracks, moving to the next or previous track, and selecting a random track.
+          zh:
+            - 设计一个电台播放列表，支持添加曲目、切换到上一首或下一首，以及随机选择曲目。
+      - name:
+          en: "Round 3: Minimum jumps"
+          zh: 第 3 轮：最少跳跃次数
+        questions:
+          en:
+            - Given an array of non-negative maximum step lengths, find the minimum number of jumps needed to reach the last position.
+          zh:
+            - 给定一个由非负最大步长组成的数组，求到达最后一个位置所需的最少跳跃次数。
+      - name:
+          en: "Round 4: Firewall packet filtering"
+          zh: 第 4 轮：防火墙数据包过滤
+        questions:
+          en:
+            - Design a firewall that detects incoming IP addresses with unusually high traffic and blocks them; explain how rate limiting and packet processing support the decision.
+          zh:
+            - 设计一个防火墙，检测流量异常高的来源 IP 并拦截；说明如何通过速率限制和数据包处理实现这一决策。
+  - id: amazon-swe-08
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering online assessment focused on code debugging
+      zh: 软件工程在线测评：代码调试
+    rounds:
+      - name:
+          en: Debugging an order fulfillment service
+          zh: 调试订单履约服务
+        questions:
+          en:
+            - Debug three defects in an existing order fulfillment service, tracing the code to identify and fix each issue.
+          zh:
+            - 调试现有订单履约服务中的三个缺陷，追踪代码并定位、修复每个问题。
+  - id: amazon-pm-01
+    role_tag: PM
+    period: 2024 Q2
+    title:
+      en: "Logistics Product Manager: Customer Focus and Problem Solving"
+      zh: 物流产品经理：客户导向与问题解决
+    rounds:
+      - name:
+          en: Logistics Hiring Manager Interview
+          zh: 物流团队经理面试
+        questions:
+          en:
+            - How does your experience prepare you to improve delivery route planning?
+            - Tell me about a time you went beyond what senders expected to improve a delivery experience.
+            - Tell me about a time you uncovered a shipping need customers had not recognized themselves.
+            - Tell me about a time you solved a complex problem involving delayed parcel handoffs.
+          zh:
+            - 你的经验如何帮助你改进配送路线规划？
+            - 请举例说明你如何超越寄件人的预期，改善配送体验。
+            - 请举例说明你如何发现客户自己尚未意识到的寄件需求。
+            - 请举例说明你如何解决包裹交接延误带来的复杂问题。
+  - id: amazon-swe-09
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineering Intern Coding Interview
+      zh: 软件工程实习生编程面试
+    rounds:
+      - name:
+          en: Inventory Allocation and Revenue
+          zh: 库存分配与收益
+        questions:
+          en:
+            - Given VM type inventories, process m rentals by repeatedly selecting a type with the maximum current inventory, reducing it by one, and accumulating the specified revenue. Compute the total revenue.
+          zh:
+            - 给定各类虚拟机的库存，依次处理 m 次租用，每次选择当前库存最多的类型并将库存减一，同时累计题目规定的收益。求总收益。
+      - name:
+          en: Prefix String Partitioning
+          zh: 字符串前缀划分
+        questions:
+          en:
+            - For every prefix of a string, find the maximum number of contiguous equal-length blocks whose character frequencies are identical.
+          zh:
+            - 对字符串的每个前缀，求最多能划分成多少个连续等长块，使各块中每种字符的出现次数完全相同。
+  - id: amazon-swe-10
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer II Online Assessment
+      zh: 软件工程师 II 在线测评
+    rounds:
+      - name:
+          en: Coding Assessment
+          zh: 编程测评
+        questions:
+          en:
+            - Replace each ! in a binary string with 0 or 1, then count all 01 and 10 subsequence pairs with their respective error weights; return the total modulo 10^9 + 7.
+            - Given city populations and a binary string marking guard units, each unit may move left at most once; maximize the population in cities protected by a unit.
+          zh:
+            - 将二进制字符串中的每个 ! 替换为 0 或 1，按各自权重统计所有 01 和 10 子序列对的错误数，并对 10^9 + 7 取模。
+            - 给定各城市人口和标记警卫单位的二进制字符串，每个单位最多向左移动一次；求可被警卫保护的城市人口总数最大值。
+  - id: amazon-swe-11
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineering Intern: Behavioral and Coding Interview"
+      zh: 软件工程实习生：行为面试与编程
+    rounds:
+      - name:
+          en: Behavioral Interview
+          zh: 行为面试
+        questions:
+          en:
+            - Describe a challenge you faced while improving a cloud service. How did you identify the cause, what did you do, and how did you measure the outcome?
+            - Describe a challenge that blocked your team while improving an online marketplace. How did you align the team and drive a solution?
+            - Why are you interested in Amazon and this software engineering internship?
+          zh:
+            - 讲述你在改进云服务时遇到的困难。你如何找出原因、采取了哪些行动，又如何衡量结果？
+            - 讲述一次团队改进线上市场服务受阻的经历。你如何统一团队目标并推动解决？
+            - 你为什么想加入亚马逊并申请这个软件工程实习岗位？
+      - name:
+          en: Coding Interview
+          zh: 编程面试
+        questions:
+          en:
+            - Given an array of words, encode each letter as Morse code and concatenate the codes. Return the number of distinct encodings.
+            - Given a string and a word dictionary, return all sentences formed by inserting spaces so every segment is a dictionary word; words may be reused.
+          zh:
+            - 给定一个单词数组，将每个字母转换为摩尔斯码并拼接，返回不同编码的数量。
+            - 给定字符串和单词字典，返回所有通过插入空格、且每段都属于字典单词的句子；单词可以重复使用。
+  - id: amazon-behavioral-01
+    role_tag: Behavioral
+    period: 2024 Q2
+    title:
+      en: Behavioral interview on innovation, root cause analysis, and deadlines
+      zh: 创新、根因分析与截止期限行为面试
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话初筛
+        questions:
+          en:
+            - Describe a time you introduced a novel approach to solve a workplace problem. What was the problem and what did you do?
+            - Describe a time you investigated a workplace issue to find its root cause. What steps did you take?
+            - Describe a time you received an urgent work request close to a deadline. How did you complete it on time?
+          zh:
+            - 请讲述一次你提出新方法解决工作问题的经历。当时的问题是什么，你采取了什么行动？
+            - 请讲述一次你调查工作问题并找到根本原因的经历。你采取了哪些步骤？
+            - 请讲述一次你在临近截止期限时收到紧急工作请求的经历。你如何按时完成？
+  - id: amazon-swe-12
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software Engineer: scheduling, object-oriented design, system design, and problem solving"
+      zh: 软件工程师：任务调度、面向对象设计、系统设计与问题解决
+    rounds:
+      - name:
+          en: "Coding: dependency scheduling and sliding windows"
+          zh: 编码：依赖调度与滑动窗口
+        questions:
+          en:
+            - Given tasks, dependencies, and a fixed-size processing window, determine whether all tasks can be completed and return a valid order.
+            - Compute a basic fixed-size sliding window over a stream of package scan events.
+          zh:
+            - 给定任务、依赖关系和固定大小的处理窗口，判断能否完成所有任务并返回有效顺序。
+            - 对包裹扫描事件流计算固定大小的滑动窗口结果。
+      - name:
+          en: "Object-oriented design: parcel pickup lockers"
+          zh: 面向对象设计：包裹自提柜
+        questions:
+          en:
+            - Design a locker system that starts with one compartment size and can later support multiple sizes, matching parcels to available compartments.
+          zh:
+            - 设计一个自提柜系统，从仅支持一种柜格尺寸扩展到支持多种尺寸，并为包裹匹配可用柜格。
+      - name:
+          en: "System design: video recommendations"
+          zh: 系统设计：视频推荐
+        questions:
+          en:
+            - Design a system that returns the top K videos for a given viewer based on their watch history.
+          zh:
+            - 设计一个系统，根据用户的观看记录返回最相关的 K 个视频。
+      - name:
+          en: "Behavioral: simplifying a complex problem"
+          zh: 行为面试：化繁为简
+        questions:
+          en:
+            - Describe a complex operational problem you simplified with a straightforward solution.
+          zh:
+            - 讲述一个你用简单方法解决的复杂运营问题。

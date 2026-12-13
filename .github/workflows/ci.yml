@@ -1,0 +1,26 @@
+name: Check questions and tooling
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - name: Check for changes to generated files
+        run: |
+          git diff --exit-code -- README.md README.zh-CN.md companies/ by-role/
+          untracked=$(git ls-files --others --exclude-standard -- companies/ by-role/)
+          if [ -n "$untracked" ]; then
+            echo "Include the new generated pages in your commit:"
+            echo "$untracked"
+            exit 1
+          fi

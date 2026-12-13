@@ -1,0 +1,186 @@
+company:
+  en: Airbnb
+  zh: 爱彼迎
+slug: airbnb
+sector:
+  en: Travel & Lodging
+  zh: 旅行住宿
+sessions:
+  - id: airbnb-swe-booking-01
+    role_tag: SWE
+    period: "2025 Q4"
+    title:
+      en: "Full-Stack Engineer · Search + Reservations"
+      zh: "全栈开发 · 房源搜索 + 预订系统面"
+    rounds:
+      - name:
+          en: "Search implementation (60 min)"
+          zh: "搜索功能实现（60 分钟）"
+        questions:
+          en:
+            - "Implement pagination for ranked listings. If prices change between requests, how do you keep a guest from seeing the same home on pages one and two?"
+            - "A guest pans the map while the infinite-scroll list is fetching more homes. How would you keep the pins and listing cards in sync when responses arrive out of order?"
+          zh:
+            - "给排好序的房源做分页。两次请求之间房价变了，怎么避免同一套房在第一页和第二页各出现一次？"
+            - "房源列表滚动到底正在加载下一页，用户又拖动了地图。接口返回顺序乱了，怎么让地图标记和列表里的房源对得上？"
+      - name:
+          en: "Booking system design"
+          zh: "预订系统设计"
+        questions:
+          en:
+            - "Design a reservation calendar for a single home. How would you stop two guests from booking stays that overlap by just one night?"
+            - "A payment confirmation arrives after the hold on those dates expires. How would you reconcile the charge with the calendar?"
+          zh:
+            - "设计一套房源预订日历。两个房客同时下单，入住日期只重叠一晚，怎么避免重复预订？"
+            - "锁房时间过了才收到支付成功的通知。怎么处理这笔钱和对应的房态？"
+  - id: airbnb-data-pricing-01
+    role_tag: Data
+    period: "2026 Q1"
+    title:
+      en: "Data Scientist · SQL Screen + Product Case"
+      zh: "数据科学家 · SQL 初面 + 产品案例面"
+    rounds:
+      - name:
+          en: "Host analytics"
+          zh: "房东数据分析"
+        questions:
+          en:
+            - "Using bookings and monthly Superhost status, write SQL to compare host-initiated cancellation rates for Superhosts and other hosts. Use each host's status at booking time."
+            - "Search-to-booking conversion fell while listing views per search went up. Where would you look for friction in the booking flow?"
+          zh:
+            - "给一张订单表和一张按月记录超赞房东身份的表，写 SQL 对比超赞房东和普通房东的主动取消率。身份按下单当月算。"
+            - "每次搜索看的房源更多了，从搜索到预订的转化率却降了。你会从哪一步开始查？"
+      - name:
+          en: "Pricing recommendations with a PM"
+          zh: "产品经理面 · 智能定价"
+        questions:
+          en:
+            - "How would you A/B test a model that suggests nightly prices to hosts when nearby listings compete for the same guests?"
+            - "Guests pay less and book more nights, but hosts earn less per available night. Would you roll out the new model?"
+          zh:
+            - "附近的房源会争夺同一批房客。给房东推荐每晚房价的新模型怎么做 A/B 测试？"
+            - "房客花的钱少了，订的晚数多了，房东平均每个可售房晚的收入却降了。这个模型你会全量上线吗？"
+  - id: airbnb-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer, algorithms and booking systems
+      zh: 软件工程师，算法与预订系统
+    rounds:
+      - name:
+          en: Problem Solving Screen
+          zh: 问题解决初筛
+        questions:
+          en:
+            - Given a grid of terrain types and crown counts, find four-directionally connected components of each terrain type and sum each component's cell count multiplied by its total crowns. Return the total score and write test cases.
+          zh:
+            - 给定包含地形类型和皇冠数量的网格，找出每种地形的四方向连通区域，并将每个区域的格子数乘以皇冠总数后求和。返回总分并编写测试用例。
+      - name:
+          en: "Virtual Onsite: Reservation System Design"
+          zh: 虚拟现场：储物柜预订系统设计
+        questions:
+          en:
+            - Design an online luggage-storage reservation system where travelers can search locker availability and create or cancel bookings. Define requirements, APIs, data model, and how to prevent overbooking.
+          zh:
+            - 设计一个在线行李寄存预订系统，让旅客查询储物柜空位并创建或取消预订。说明需求、API、数据模型以及如何防止超额预订。
+      - name:
+          en: "Virtual Onsite: Cross-Functional Project Discussion"
+          zh: 虚拟现场：跨职能项目讨论
+        questions:
+          en:
+            - Describe a cross-functional project you are proud of, such as improving host onboarding. Explain the goal, your contributions, how you aligned teams and handled trade-offs, and the outcome.
+          zh:
+            - 介绍一个让你自豪的跨职能项目，例如改进房东入驻流程。说明项目目标、你的贡献、如何协调团队并权衡取舍，以及最终成果。
+      - name:
+          en: "Virtual Onsite: Coding"
+          zh: 虚拟现场：编程
+        questions:
+          en:
+            - Given an integer, rearrange its digits to form the numerically smallest value, allowing leading zeros. Then find the smallest value greater than a given lower bound using the same digits.
+          zh:
+            - 给定一个整数，重新排列其数字，求允许前导零时数值最小的结果。再用相同数字求严格大于给定下界的最小值。
+  - id: airbnb-swe-02
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software engineering: hidden-code guessing and game API design"
+      zh: 软件工程：隐藏数字猜测与游戏 API 设计
+    rounds:
+      - name:
+          en: Hidden-code algorithm
+          zh: 隐藏数字算法
+        questions:
+          en:
+            - Given a hidden four-digit number and a function that counts digits matching in the correct positions, write a method to determine the number.
+          zh:
+            - 给定一个隐藏的四位数和一个返回数字及位置都匹配数量的函数，编写方法确定这个数。
+      - name:
+          en: Two-player board game API design
+          zh: 双人棋盘游戏 API 设计
+        questions:
+          en:
+            - Design an API for a two-player turn-based board game, including how to represent game state and validate moves.
+          zh:
+            - 为双人轮流行动的棋盘游戏设计 API，包括如何表示游戏状态并验证走法。
+  - id: airbnb-swe-03
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software engineering interview: scheduling and distributed lodging inventory"
+      zh: 软件工程面试：任务调度与分布式房源库存
+    rounds:
+      - name:
+          en: "Phone screen: profit-maximizing task scheduling"
+          zh: 电话面试：利润最大化任务调度
+        questions:
+          en:
+            - Given tasks with deadlines and profits, each taking one time unit, choose a schedule that maximizes total profit.
+          zh:
+            - 给定一组任务，每项任务都有截止时间和利润，且耗时均为一个时间单位。请安排任务，使总利润最大。
+      - name:
+          en: "Virtual onsite: distributed lodging inventory design"
+          zh: 虚拟现场面试：分布式房源库存设计
+        questions:
+          en:
+            - Design a distributed store for lodging availability with get, put, delete, and paginated prefix queries. Explain how it provides high availability and eventual consistency.
+          zh:
+            - 设计一个分布式房源可订状态存储，支持读取、写入、删除和分页前缀查询。说明如何实现高可用与最终一致性。
+  - id: airbnb-swe-04
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer Interview
+      zh: 软件工程师面试
+    rounds:
+      - name:
+          en: "Coding: Multi-Stream Iterator"
+          zh: 编程：多流迭代器
+        questions:
+          en:
+            - Implement an iterator that reads bytes sequentially from multiple character streams and reports when all streams are exhausted.
+          zh:
+            - 实现一个迭代器，按顺序读取多个字符流中的字节，并在所有流耗尽时报告结束。
+      - name:
+          en: "System Design: Itinerary Booking"
+          zh: 系统设计：行程预订
+        questions:
+          en:
+            - Design a system for booking guided excursions, covering availability, reservations, and booking state.
+          zh:
+            - 设计一个导览活动预订系统，处理库存查询、预订和预订状态。
+      - name:
+          en: "System Design: Host Service Requests"
+          zh: 系统设计：房东服务请求
+        questions:
+          en:
+            - Design a system for routing and tracking host requests for property maintenance, including assignment and status updates.
+          zh:
+            - 设计一个处理房东房屋维护请求的系统，包括任务分派和状态更新。
+      - name:
+          en: "Project Deep Dive: Guest Check-In"
+          zh: 项目深挖：房客入住
+        questions:
+          en:
+            - Describe a project you are proud of that improved guest check-in. Explain its milestones, engineering structure, and how you resolved a team conflict.
+          zh:
+            - 介绍一个你引以为豪、改善房客入住体验的项目，说明项目里程碑、工程架构，以及你如何解决团队冲突。

@@ -1,0 +1,29 @@
+{
+  "name": "open-interview-db",
+  "version": "3.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Bilingual practice interview sessions by company and role with a read-only MCP server.",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "ajv": "^8.20.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "check": "npm run typecheck && npm run validate && npm run build && npm test",
+    "scaffold": "node --import tsx scripts/scaffold.ts",
+    "batch-draft": "node --import tsx scripts/batch-draft.ts",
+    "validate": "node --import tsx scripts/validate.ts",
+    "build": "node --import tsx scripts/build.ts",
+    "check-overlap": "node --import tsx scripts/check-overlap.ts",
+    "mcp": "node --import tsx mcp/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts"
+  }
+}

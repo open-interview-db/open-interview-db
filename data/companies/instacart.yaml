@@ -1,0 +1,144 @@
+company:
+  en: Instacart
+  zh: Instacart
+slug: instacart
+sector:
+  en: Grocery Delivery
+  zh: 生鲜即时配送
+sessions:
+  - id: instacart-data-01
+    role_tag: Data
+    period: 2025 Q2
+    title:
+      en: Data science role and experience interview
+      zh: 数据科学岗位与经验面试
+    rounds:
+      - name:
+          en: Recruiter screen for data experience
+          zh: 招聘初筛：数据经验
+        questions:
+          en:
+            - Have you managed large datasets, such as grocery catalog and order data? Describe a data challenge you faced and how you used analysis to resolve it.
+          zh:
+            - 你管理过大型数据集吗，例如生鲜商品目录和订单数据？请讲述一次数据挑战，以及你如何通过分析解决它。
+      - name:
+          en: Hiring manager review of analytics projects
+          zh: 招聘经理：分析项目复盘
+        questions:
+          en:
+            - Walk me through a data project you led, including the problem, your analysis, and how you assessed its impact on grocery delivery.
+          zh:
+            - 请介绍一个你主导的数据项目，包括要解决的问题、分析过程，以及你如何评估项目对生鲜配送的影响。
+      - name:
+          en: Team panel on cross-functional delivery
+          zh: 团队面试：跨团队协作
+        questions:
+          en:
+            - Describe how you worked with product and operations teams to turn grocery delivery data into a decision or improvement.
+          zh:
+            - 请讲述你如何与产品和运营团队合作，将生鲜配送数据转化为决策或改进。
+  - id: instacart-frontend-01
+    role_tag: Frontend
+    period: 2025 Q4
+    title:
+      en: Frontend interview focused on data transformation
+      zh: 前端面试：数据转换
+    rounds:
+      - name:
+          en: Data pivot table coding
+          zh: 数据透视表编程
+        questions:
+          en:
+            - Given a table of grocery deliveries, calculate the total delivery fees, dynamically locating the fee column when its position changes.
+            - Given delivery records with duplicate store rows, total the fees for each store and output a header and results sorted by store name.
+            - Given a date, find the most profitable grocery item for that date and format the result as “The most profitable by ${date} is ${item name}”.
+          zh:
+            - 给定生鲜配送表格，计算配送费总额；费用列的位置可能变化，需要动态识别。
+            - 给定包含重复门店记录的配送数据，汇总各门店的配送费，并按门店名称排序输出，包含表头。
+            - 给定日期，找出当天利润最高的生鲜商品，并按“The most profitable by ${date} is ${item name}”格式输出。
+  - id: instacart-swe-01
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineering system design
+      zh: 软件工程系统设计
+    rounds:
+      - name:
+          en: Retail partner inventory and reservations
+          zh: 零售合作门店的库存与预留
+        questions:
+          en:
+            - Design an inventory system for retailer-operated pickup hubs that receive scheduled shipments, reserve products when customers build orders, and decrement stock when couriers collect orders. How would you keep availability accurate under concurrent reservations?
+          zh:
+            - 为零售商运营的自提站点设计库存系统，支持定期收货、顾客下单时预留商品，以及配送员取货时扣减库存。并发预留时如何保证库存可用量准确？
+  - id: instacart-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer Online Assessment
+      zh: 软件工程师在线测评
+    rounds:
+      - name:
+          en: Banking System Coding
+          zh: 银行系统编程
+        questions:
+          en:
+            - Implement a grocery delivery order system that supports creating orders, transferring balances between customer accounts, and scheduling or canceling payments.
+          zh:
+            - 实现生鲜配送订单系统，支持创建订单、在顾客账户间转账，以及安排或取消付款。
+  - id: instacart-swe-03
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software engineering interview: algorithms and delivery simulation"
+      zh: 软件工程面试：算法与配送模拟
+    rounds:
+      - name:
+          en: Coding interview
+          zh: 编程面试
+        questions:
+          en:
+            - Decode a nested string where k[encoded_string] repeats the inner string k times, then evaluate an arithmetic expression with parentheses and standard operator precedence.
+            - Implement a grocery delivery queue that boards regular shoppers and priority shoppers, while accommodating wheelchairs with different capacity requirements. Write a unit test for the boarding rules.
+          zh:
+            - 解码嵌套字符串，其中 k[编码字符串] 表示将内部字符串重复 k 次；再计算含括号且遵循标准运算优先级的算术表达式。
+            - 实现生鲜配送排队系统，安排普通顾客和优先顾客上车，并满足不同轮椅的载客容量要求。为上车规则编写单元测试。
+      - name:
+          en: Implementation discussion
+          zh: 实现方案讨论
+        questions:
+          en:
+            - Explain your design for the grocery delivery queue, compare alternative approaches and their trade-offs, and describe how you would implement it in production.
+          zh:
+            - 说明生鲜配送排队系统的设计，比较其他方案及其取舍，并描述如何在生产环境中实现。
+  - id: instacart-swe-04
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer interview focused on coding and system design
+      zh: 软件工程师面试：编程与系统设计
+    rounds:
+      - name:
+          en: Online assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Design a grocery order management system with basic create, read, update, and delete operations.
+            - Rank grocery delivery options by a supplied criterion; how would you implement the ranking efficiently?
+            - Model an order that can be fulfilled by multiple shoppers, with each assignment storing the order, shopper, start time, and end time while the order stores only general metadata.
+          zh:
+            - 设计一个生鲜订单管理系统，支持基本的创建、读取、更新和删除操作。
+            - 按给定条件为生鲜配送选项排序；如何高效实现排序？
+            - 为可由多名拣货员共同处理的订单建模：每条分配记录保存订单、拣货员及起止时间，订单本身只保存通用元数据。
+      - name:
+          en: Karat technical interview
+          zh: Karat 技术面试
+        questions:
+          en:
+            - Design a grocery delivery dispatch system that stores multiple operational logs in dedicated folders and prioritizes urgent deliveries; how would you optimize priority dispatch?
+            - Read a shipment record stream byte by byte; the first record is valid, and a repeated index marks the start of the next record. How would you keep reading records from the file?
+            - Parse an invoice adjustment expression with at most two variables, addition and subtraction, and optional spaces; how would you handle parsing and analyze its time complexity?
+          zh:
+            - 设计生鲜配送调度系统，将多份运营日志存入专用文件夹，并优先处理紧急配送；如何优化优先级调度？
+            - 逐字节读取货运记录流；首条记录有效，重复索引表示下一条记录开始。如何持续从文件中读取记录？
+            - 解析最多含两个变量、仅有加减运算且空格可有可无的账单调整表达式；如何处理解析并分析时间复杂度？

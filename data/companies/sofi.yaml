@@ -1,0 +1,85 @@
+company:
+  en: SoFi
+  zh: SoFi
+slug: sofi
+sector:
+  en: Digital Banking & Fintech
+  zh: 数字银行与金融科技
+sessions:
+  - id: sofi-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Senior software engineer: coding, lending APIs, and project deep dives"
+      zh: 高级软件工程师：编程、贷款 API 与项目深挖
+    rounds:
+      - name:
+          en: "Technical review: duplicate-free subsets and project deep dive"
+          zh: 技术评估：去重子集与项目深挖
+        questions:
+          en:
+            - Given an integer array that may contain duplicates, return every distinct subset without duplicate results.
+            - Describe a software project you owned, your responsibilities, the main challenge, and how you addressed it.
+          zh:
+            - 给定一个可能含重复值的整数数组，返回所有不同子集，结果中不能有重复子集。
+            - 介绍一个由你负责的软件项目、你的职责、遇到的主要挑战以及解决方法。
+      - name:
+          en: "Day one: loan servicing API design"
+          zh: 第一天：贷款服务 API 设计
+        questions:
+          en:
+            - Design a REST API for a borrower to make an extra payment toward a loan, covering request validation and payment processing.
+          zh:
+            - 为借款人设计一个提前偿还部分贷款的 REST API，说明请求校验和付款处理方式。
+      - name:
+          en: "Day one: coding for tournament hand gestures"
+          zh: 第一天：赛事手势编程题
+        questions:
+          en:
+            - Given an array of players' hand gestures, compare them in order; ties eliminate both players. Find the minimum hand changes needed to beat the previous winner and all remaining players.
+          zh:
+            - 给定按顺序排列的选手手势，相同手势时双方淘汰。求至少需要改变几次手势，才能击败上一位胜者和所有剩余选手。
+      - name:
+          en: "Day two: project based hiring manager interview"
+          zh: 第二天：基于项目的招聘经理面试
+        questions:
+          en:
+            - Why do you want to join SoFi?
+            - Which software project are you most proud of, and what was your contribution?
+            - Describe your most challenging project and how you handled its main difficulty.
+            - Describe a significant coding failure and how you responded.
+          zh:
+            - 你为什么想加入 SoFi？
+            - 你最引以为豪的软件项目是什么？你做出了哪些贡献？
+            - 介绍一个最具挑战性的项目，以及你如何处理其中的主要难题。
+            - 介绍一次重大的编码失误，以及你如何应对。
+  - id: sofi-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer System Design Interview
+      zh: 软件工程师系统设计面试
+    rounds:
+      - name:
+          en: Investment Activity Feed Design
+          zh: 投资动态信息流设计
+        questions:
+          en:
+            - Design a system that shows members the ETFs they follow and recent activity from members in their investing circles. Define the high-level architecture and table schemas.
+          zh:
+            - 设计一个系统，向会员展示他们关注的 ETF，以及投资圈成员的近期动态。请说明高层架构和数据表结构。
+  - id: sofi-data-01
+    role_tag: Data
+    period: 2025 Q2
+    title:
+      en: Data Scientist hiring manager interview
+      zh: 数据科学家招聘经理面试
+    rounds:
+      - name:
+          en: Product ranking case
+          zh: 产品排序案例
+        questions:
+          en:
+            - A product manager wants to rank savings and lending offers on the banking app's home page. How would you define the objective, choose signals, and evaluate the ranking?
+          zh:
+            - 产品经理希望在银行应用首页排列储蓄与贷款优惠。你会如何定义目标、选择信号并评估排序效果？

@@ -1,0 +1,638 @@
+company:
+  en: ByteDance
+  zh: 字节跳动
+slug: bytedance
+sector:
+  en: Social & Short Video
+  zh: 社交媒体与短视频
+sessions:
+  - id: bytedance-swe-backend-01
+    role_tag: SWE
+    period: "2026 Q1"
+    title:
+      en: "Backend Engineer · Round 1 + Round 2"
+      zh: "后端开发（社招）· 一面 + 二面"
+    rounds:
+      - name:
+          en: "Round 1 (~50 min)"
+          zh: "一面（约 50 分钟）"
+        questions:
+          en:
+            - "Walk through your most complex production system and the hardest latency spike you debugged."
+            - "How do you prevent a hot Redis key expiry from flooding MySQL, and how do you handle read-after-write consistency under replica lag?"
+            - "When does a MySQL composite index stop working, and which signals do you inspect first for slow queries?"
+            - "Live coding: implement a thread-safe in-memory cache with per-key TTL and capacity eviction."
+          zh:
+            - "挑一段最熟悉的项目讲核心架构，线上遇到过最难查的一次接口延迟抖动是怎么定位的？"
+            - "高并发场景下 Redis 热 Key 突然过期打满 MySQL 怎么防？主从延迟导致刚写完读不到新数据怎么处理？"
+            - "MySQL 联合索引什么情况下会失效，慢查询排查一般看哪些指标？"
+            - "手写一个带过期时间和容量上限的并发本地缓存。"
+      - name:
+          en: "Round 2 (~60 min)"
+          zh: "二面（约 60 分钟）"
+        questions:
+          en:
+            - "Design a live-stream gift and danmaku broadcast system that handles traffic bursts when a top creator goes live."
+            - "How do you guard against out-of-order delivery and duplicate consumption across multi-region push nodes?"
+            - "Tell me about a time you disagreed with teammates on a technical design and how you drove alignment."
+          zh:
+            - "设计热门直播间的弹幕和礼物推送系统，大主播开播瞬间高并发怎么抗？"
+            - "跨机房推送时，消息乱序和重复消费怎么兜底？"
+            - "团队里技术方案有分歧时，一般怎么推动落地？"
+  - id: bytedance-ml-recommendations-01
+    role_tag: AI/ML
+    period: "2025 Q4"
+    title:
+      en: "ML Engineer · Video Recommendations & Ads"
+      zh: "算法工程师 · 短视频推荐与广告"
+    rounds:
+      - name:
+          en: "Round 1 · Feed ranking"
+          zh: "一面（推荐排序）"
+        questions:
+          en:
+            - "How would you pick the first ten videos for a new user? If they finish one cooking clip, how do you keep the next ten from all being recipes?"
+            - "Offline AUC went up, but watch time per user fell in the experiment. How would you narrow down what changed?"
+            - "Time to first frame rose for just one region. How would you tell if the delay came from ranking, a CDN miss or the player?"
+          zh:
+            - "新用户冷启动，前十条视频怎么选？看完一条做菜视频，怎么避免后面刷到的全是菜谱？"
+            - "新模型离线 AUC 涨了，线上实验的人均观看时长反而掉了，从哪儿开始查？"
+            - "只有一个地区的首帧耗时涨了，怎么判断慢在推荐排序、CDN 回源还是播放器？"
+      - name:
+          en: "Round 2 · Ad prediction"
+          zh: "二面（广告预估）"
+        questions:
+          en:
+            - "A user clicks two ads for the same item and buys it three days later. Which click gets the conversion label in your training set?"
+            - "The model overpredicts conversions on new campaigns. How would you check CTR and CVR calibration separately when purchases take days to show up?"
+          zh:
+            - "用户点过同一商品的两条广告，三天后才下单，训练样本里这次转化归给哪次点击？"
+            - "新投放的广告预估转化数偏高，实际订单又有几天延迟，怎么分别看 CTR 和 CVR 的校准情况？"
+  - id: bytedance-data-creators-01
+    role_tag: Data
+    period: "2025 Q3"
+    title:
+      en: "Product Analyst · Creator Platform"
+      zh: "产品数据分析 · 创作者平台"
+    rounds:
+      - name:
+          en: "Analytics screen"
+          zh: "一面（数据分析）"
+        questions:
+          en:
+            - "Group creators by first upload month in SQL. For each cohort, find the share who posted the next month and average earnings that month, including zeros."
+            - "Weekly uploads fell 12% while the number of active creators held steady. How would you find which creators posted less?"
+          zh:
+            - "写 SQL 按首次投稿月份给创作者分组，算每组次月投稿留存率和次月人均收入，没赚到钱的也要算进去。"
+            - "周投稿量掉了 12%，活跃创作者数没变，怎么找出哪批人发得少了？"
+      - name:
+          en: "Product interview"
+          zh: "二面（产品业务）"
+        questions:
+          en:
+            - "A video can run in one market but needs review in another. How would you design the moderation and appeals flow for a global launch?"
+            - "Tell me about a week when priorities changed twice. What did you drop, and how did you explain it to the teams waiting on your analysis?"
+          zh:
+            - "同一条视频在一个市场能直接发，在另一个市场要先审核，全球上线时审核和申诉流程怎么设计？"
+            - "讲一次一周内优先级连着变了两次的经历。你砍掉了哪些需求，怎么跟等分析结果的业务方沟通？"
+  - id: bytedance-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer phone screen focused on trust review systems
+      zh: 软件工程师电话面试，重点考察信任审核系统
+    rounds:
+      - name:
+          en: Trust review project deep dive
+          zh: 信任审核项目深入讨论
+        questions:
+          en:
+            - Describe a trust review pipeline you built, the problem it addressed, mature infrastructure alternatives you evaluated, why you chose your approach, and how you measured its success.
+          zh:
+            - 介绍你构建的信任审核流程、它解决的问题、评估过的成熟基础设施方案、选择当前方案的原因，以及衡量成效的指标。
+      - name:
+          en: Nested list parsing
+          zh: 嵌套列表解析
+        questions:
+          en:
+            - Given a string representing a nested ArrayList<String>, parse it into an ArrayList using a stack, similar to LeetCode 339.
+          zh:
+            - 给定一个表示嵌套 ArrayList<String> 的字符串，用栈将其解析为 ArrayList，类似 LeetCode 339。
+      - name:
+          en: AI for trust engineering work
+          zh: AI 在信任审核工程中的应用
+        questions:
+          en:
+            - How do you use AI tools in your daily trust engineering work? Give a concrete example of how they improved your efficiency or quality.
+          zh:
+            - 你在日常信任审核工程工作中如何使用 AI 工具？请举例说明它们如何提升了效率或质量。
+  - id: bytedance-swe-02
+    role_tag: SWE
+    period: 2025-2026
+    title:
+      en: Software Engineer Phone Screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Phone Screen
+          zh: 电话面试
+        questions:
+          en:
+            - In an organizational tree where each employee has a parent and may have multiple reports, given a starting employee and a step size, sum the values of all employees visited during the traversal.
+          zh:
+            - 给定一棵组织架构树，每名员工有一位上级且可管理多名下属；给定起始员工和步长，求遍历过程中访问到的所有员工数值之和。
+  - id: bytedance-pm-01
+    role_tag: PM
+    period: 2024 Q3
+    title:
+      en: Ads Product Manager product sense interview
+      zh: 广告产品经理产品设计面试
+    rounds:
+      - name:
+          en: Product leader interview
+          zh: 产品负责人面试
+        questions:
+          en:
+            - What three skills matter most for a product manager?
+            - How would you improve the check-in and check-out experience for guests at a short-term rental property?
+          zh:
+            - 你认为产品经理最重要的三项技能是什么？
+            - 你会如何改善短租房客人的入住和退房体验？
+  - id: bytedance-swe-03
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer Online Assessment
+      zh: 软件工程师在线测评
+    rounds:
+      - name:
+          en: CodeSignal Assessment
+          zh: CodeSignal 测评
+        questions:
+          en:
+            - Given a date, write a function that returns its day of the week.
+            - Given a binary array and a target sum, count the non-empty contiguous subarrays whose sum equals the target.
+            - Given a list of population change intervals with exclusive end years, find the year with the maximum population.
+          zh:
+            - 给定一个日期，编写函数返回该日期是星期几。
+            - 给定一个二进制数组和目标和，统计和等于目标的非空连续子数组数量。
+            - 给定一组人口变化区间（结束年份不包含在内），找出人口最多的年份。
+  - id: bytedance-swe-04
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer coding interview
+      zh: 软件工程师编程面试
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Implement a calculator for non-negative integers and +, -, *, and / operators, with no parentheses.
+          zh:
+            - 实现一个计算器，处理非负整数及加、减、乘、除运算符，不含括号。
+  - id: bytedance-swe-05
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer interview: media tools and experimentation systems"
+      zh: 软件工程师面试：媒体工具与实验系统
+    rounds:
+      - name:
+          en: "Round 1: Word segmentation and prefix sums"
+          zh: 第一轮：单词拆分与前缀和
+        questions:
+          en:
+            - Given a string and a dictionary, return all valid sentences formed by inserting spaces between dictionary words (similar to LC 140).
+            - Given an integer array that may contain negative values and a target, count subarrays whose sum equals the target using prefix sums and binary search.
+          zh:
+            - 给定一个字符串和词典，返回通过在词典单词之间插入空格形成的所有有效句子（类似 LC 140）。
+            - 给定一个可能含负数的整数数组和目标值，使用前缀和与二分查找统计和等于目标值的子数组数量。
+      - name:
+          en: "Round 2: Media metadata and collaboration"
+          zh: 第二轮：媒体元数据与协作
+        questions:
+          en:
+            - Solve a medium string manipulation problem involving captions attached to short videos; the exact prompt was not recorded.
+            - Describe a challenging production issue involving a short-video publishing workflow. How did you address the needs of creators, reviewers, and operations staff?
+          zh:
+            - 解决一道中等难度的字符串处理题，场景涉及短视频字幕；未记录具体题干。
+            - 描述一次短视频发布流程中的棘手线上问题。你如何兼顾创作者、审核人员和运营人员的需求？
+      - name:
+          en: "Round 3: Media catalog iterator"
+          zh: 第三轮：媒体目录迭代器
+        questions:
+          en:
+            - Implement an iterator that traverses a binary tree of media labels in order and returns one character at a time.
+          zh:
+            - 实现一个迭代器，按中序遍历媒体标签二叉树，并一次返回一个字符。
+      - name:
+          en: "Round 4: Experiment asset store"
+          zh: 第四轮：实验素材存储
+        questions:
+          en:
+            - Design an in-memory store for experiment assets that supports creating paths, appending content to files, and reading file content.
+          zh:
+            - 设计一个实验素材内存存储系统，支持创建路径、向文件追加内容和读取文件内容。
+  - id: bytedance-swe-06
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer Technical Interview
+      zh: 软件工程师技术面试
+    rounds:
+      - name:
+          en: Technical Interview
+          zh: 技术面试
+        questions:
+          en:
+            - Given a sorted array and a target, return its index or the position where it belongs if absent.
+            - Find the minimum in a rotated sorted array with no duplicates in O(log n) time.
+            - Find the minimum in a rotated sorted array that may contain duplicates.
+          zh:
+            - 给定一个有序数组和目标值，返回目标值的下标；若不存在，返回按顺序插入的位置。
+            - 在无重复元素的旋转有序数组中，以 O(log n) 时间找到最小值。
+            - 在可能含有重复元素的旋转有序数组中找到最小值。
+  - id: bytedance-swe-07
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer: 24-point game"
+      zh: 软件工程师：24 点游戏
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Given four integers, determine whether you can use addition, subtraction, multiplication, and division, arranging the numbers and operators in any order, to make 24. Division truncates fractions to integers, and you may leave numbers unused.
+          zh:
+            - 给定四个整数，判断能否任意排列数字和运算符，使用加、减、乘、除得到 24。除法将分数截断为整数，数字可以不全部使用。
+  - id: bytedance-data-01
+    role_tag: Data
+    period: 2025 Q2
+    title:
+      en: Data science interview on creator discovery and causal measurement
+      zh: 创作者发现与因果测量数据科学面试
+    rounds:
+      - name:
+          en: Project deep dive on creator discovery
+          zh: 创作者发现项目深挖
+        questions:
+          en:
+            - Describe a project you worked on to improve discovery of short-form video creators, including the main challenges and how you addressed them.
+          zh:
+            - 请介绍一个你参与的短视频创作者发现项目，说明主要挑战以及你如何解决。
+      - name:
+          en: Causal analysis of creator discovery experiments
+          zh: 创作者发现实验的因果分析
+        questions:
+          en:
+            - For an A/B test of a new creator discovery feature, how would you assess its impact using propensity score matching and difference-in-differences?
+          zh:
+            - 针对新的创作者发现功能，如何结合倾向得分匹配和双重差分评估其影响？
+      - name:
+          en: Product sense for short-video discovery
+          zh: 短视频发现的产品判断
+        questions:
+          en:
+            - How would you evaluate whether a change to short-video recommendations caused a change in viewer behavior, from experiment design through data analysis?
+          zh:
+            - 如何评估短视频推荐调整是否导致观众行为变化？请说明实验设计、数据收集和结果分析。
+  - id: bytedance-swe-08
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: TikTok Software Engineer Technical Interview
+      zh: TikTok 软件工程师技术面试
+    rounds:
+      - name:
+          en: Project and Java Fundamentals
+          zh: 项目经历与 Java 基础
+        questions:
+          en:
+            - Describe a major challenge while building a short-video publishing workflow and how you coordinated engineering resources to resolve it.
+            - How do you improve efficiency when maintaining a creator content review service? Describe an automation script that streamlined a workflow.
+            - Explain polymorphism and give a practical example from a video processing service.
+            - When would you use an abstract class, and how does it differ from an interface in a media service?
+            - How does HashMap work internally, and where might you use it in a content metadata service?
+            - What can the final keyword modify in Java, and what effect does it have on each?
+            - How does Java exception handling with try, catch, and finally work in a video upload pipeline?
+            - What is serialization, and where could it be useful when storing short-video processing jobs?
+            - Explain the main areas of the JVM memory model and their roles for a media processing service.
+            - Which three Java unit testing frameworks would you consider for a video metadata service, and how do they support testing?
+            - How would you use CI/CD tools to safely release changes to a short-video publishing service?
+          zh:
+            - 描述构建短视频发布流程时遇到的一项重大挑战，以及你如何协调工程资源解决问题。
+            - 维护创作者内容审核服务时，你如何提升效率？请描述一个简化工作流程的自动化脚本。
+            - 解释多态，并举例说明它在视频处理服务中的实际应用。
+            - 在媒体服务中，什么情况下会使用抽象类？它与接口有什么区别？
+            - HashMap 的底层如何实现？它可能如何用于内容元数据服务？
+            - Java 的 final 关键字可以修饰哪些内容？分别有什么影响？
+            - 视频上传流程中的 Java try、catch 和 finally 异常处理机制如何工作？
+            - 什么是序列化？它在哪些短视频处理任务的存储场景中有用？
+            - 解释 JVM 内存模型的主要区域及其在媒体处理服务中的作用。
+            - 为视频元数据服务选择单元测试框架时会考虑哪三种 Java 框架？它们如何支持测试？
+            - 如何使用 CI/CD 工具安全发布短视频发布服务的变更？
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Flatten a multilevel doubly linked list into a singly linked list, then optimize the solution's space complexity.
+          zh:
+            - 将多层双向链表扁平化为单向链表，并优化解法的空间复杂度。
+  - id: bytedance-swe-09
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer Phone Screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Phone Screen
+          zh: 电话面试
+        questions:
+          en:
+            - Reverse a linked list in groups of k, changing links without modifying node values and using constant extra space.
+          zh:
+            - 每 k 个节点一组反转链表，只能修改节点链接，不能改节点值，并使用常数额外空间。
+  - id: bytedance-pm-02
+    role_tag: PM
+    period: 2024 Q4
+    title:
+      en: Product Manager interview on short video product planning
+      zh: 短视频产品规划产品经理面试
+    rounds:
+      - name:
+          en: Product planning interview
+          zh: 产品规划面试
+        questions:
+          en:
+            - Describe a successful short video product launch. What outcomes made it successful?
+            - A creator publishing tool is difficult to use. How would you identify the main problem and decide what to change?
+            - For a new local discovery feature, how would you gather requirements and prioritize competing requests?
+          zh:
+            - 介绍一次成功的短视频产品发布。哪些结果体现了它的成功？
+            - 创作者发布工具使用不便，你会如何找出主要问题并决定改进方向？
+            - 规划一项新的本地发现功能时，你会如何收集需求并排列相互冲突的请求？
+      - name:
+          en: Product leadership interview
+          zh: 产品领导力面试
+        questions:
+          en:
+            - For a live-stream discovery project, define your responsibilities, key features, and operating scale.
+            - A live-stream discovery launch faces creator supply and viewer relevance challenges. How would you address them and prioritize solutions?
+            - A short video recommendation roadmap has competing goals. How would you assess it and explain your product perspective?
+            - How would you structure a PRD for a creator analytics feature so engineering and design can implement it?
+          zh:
+            - 针对直播发现项目，说明你的职责、核心功能和运营规模。
+            - 直播发现功能上线时遇到创作者供给和观众相关性问题，你会如何解决并安排优先级？
+            - 短视频推荐路线图包含相互竞争的目标，你会如何评估并阐述产品观点？
+            - 你会如何为创作者数据分析功能编写 PRD，确保工程和设计团队能够据此实现？
+  - id: bytedance-ml-01
+    role_tag: AI/ML
+    period: 2024 Q1
+    title:
+      en: Machine learning and data science interviews
+      zh: 机器学习与数据科学面试
+    rounds:
+      - name:
+          en: E-commerce analytics and product case
+          zh: 电商数据分析与产品案例
+        questions:
+          en:
+            - Calculate a percentage from an e-commerce dataset, specifying the numerator, denominator, and population.
+            - For a grocery delivery marketplace, propose a product change and define how you would measure its impact.
+          zh:
+            - 基于电商数据计算一个百分比，并说明分子、分母和统计范围。
+            - 为生鲜配送平台提出一项产品改进，并定义如何衡量其影响。
+      - name:
+          en: Marketplace machine learning
+          zh: 电商平台机器学习
+        questions:
+          en:
+            - Compare logistic regression with decision trees for predicting whether a seller will fulfill an order, including their assumptions and tradeoffs.
+            - Implement K-means for grouping delivery zones, with train and predict functions.
+          zh:
+            - 比较逻辑回归与决策树在预测商家是否履约时的假设与取舍。
+            - 实现用于划分配送区域的 K-means，并编写 train 和 predict 函数。
+      - name:
+          en: Hiring manager and graph coding
+          zh: 招聘经理面试与图算法编程
+        questions:
+          en:
+            - Find the longest path in a directed graph of linked product categories, subject to additional constraints.
+          zh:
+            - 在相互关联的商品类目构成的有向图中，求满足额外约束的最长路径。
+  - id: bytedance-swe-10
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer Online Assessment
+      zh: 软件工程师在线测评
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Filter a list of strings by given criteria and return the matches.
+            - Count pairs of distinct indices in an integer list whose values satisfy a given condition.
+            - Count paths through a grid from the top-left to the bottom-right that avoid blocked cells.
+          zh:
+            - 根据给定条件筛选字符串列表，并返回符合条件的字符串。
+            - 统计整数列表中满足给定条件的不同下标对数量。
+            - 统计从网格左上角到右下角且避开障碍格的路径数量。
+  - id: bytedance-ml-02
+    role_tag: AI/ML
+    period: 2025 Q4
+    title:
+      en: Applied ML Engineer Interview
+      zh: 应用机器学习工程师面试
+    rounds:
+      - name:
+          en: Project Discussion
+          zh: 项目讨论
+        questions:
+          en:
+            - Describe an applied ML project for detecting duplicate short videos. How did you design the data flow and integrate the model into the product?
+          zh:
+            - 介绍一个用于检测重复短视频的应用机器学习项目。你如何设计数据流程并将模型集成到产品中？
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Given spells and potions with a success threshold, count successful pairs for each spell using binary search (LC 2300).
+            - Merge accounts that share email addresses and return the grouped emails (LC 721).
+          zh:
+            - 给定 spells、potions 和成功阈值，使用二分查找统计每个 spell 对应的成功组合数（LC 2300）。
+            - 合并共享邮箱地址的账户，并返回分组后的邮箱（LC 721）。
+      - name:
+          en: Career and Collaboration
+          zh: 职业规划与团队协作
+        questions:
+          en:
+            - What are your career goals for working on ML systems for short video products?
+            - How would you coordinate with data and product teams to launch a new video understanding feature?
+          zh:
+            - 你希望在短视频产品的机器学习系统方向如何发展？
+            - 你会如何与数据和产品团队协作，推出一项新的视频理解功能？
+  - id: bytedance-swe-11
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Backend SWE: dynamic percentile queries"
+      zh: 后端软件工程师：动态百分位查询
+    rounds:
+      - name:
+          en: Online statistics data structure
+          zh: 在线统计数据结构
+        questions:
+          en:
+            - Design a class that adds incoming creator engagement scores to a dynamic collection and returns the p-th percentile on demand. Implement both operations and discuss data structures that could improve query or update efficiency.
+          zh:
+            - 设计一个类，将创作者互动评分动态加入集合，并按需返回第 p 百分位数。实现这两种操作，并讨论哪些数据结构能提升查询或更新效率。
+  - id: bytedance-frontend-01
+    role_tag: Frontend
+    period: 2025 Q3
+    title:
+      en: Frontend engineering interview
+      zh: 前端工程面试
+    rounds:
+      - name:
+          en: Creator dashboard markup and events
+          zh: 创作者数据看板标记与事件
+        questions:
+          en:
+            - How would you choose semantic HTML elements for a creator analytics dashboard, and what accessibility needs guide your choices?
+            - In a nested menu for managing video collections, how does event bubbling work, and how would you prevent a parent handler from responding to a child action?
+            - How can a closure preserve state for a video upload progress callback, and what lifetime or memory concerns would you consider?
+          zh:
+            - 为创作者数据看板选择语义化 HTML 元素时，你会如何考虑无障碍需求？
+            - 在管理视频合集的嵌套菜单中，事件冒泡如何工作？怎样避免父级处理器响应子项操作？
+            - 如何用闭包为视频上传进度回调保留状态？需要考虑哪些生命周期或内存问题？
+      - name:
+          en: JavaScript behavior in a publishing panel
+          zh: 发布面板中的 JavaScript 行为
+        questions:
+          en:
+            - In a JavaScript publishing panel, how would you determine the value of `this` and the resolved property when a method is detached from its object and prototype lookup is involved?
+          zh:
+            - 在 JavaScript 发布面板中，方法脱离所属对象后，如何判断 `this` 的值以及涉及原型链时属性的查找结果？
+      - name:
+          en: Template rendering for creator cards
+          zh: 创作者卡片的模板渲染
+        questions:
+          en:
+            - Implement a function that replaces `{key}` markers in a creator card template with matching values from a parameters object.
+          zh:
+            - 实现一个函数，将创作者卡片模板中的 `{key}` 标记替换为参数对象中的对应值。
+  - id: bytedance-ml-03
+    role_tag: AI/ML
+    period: 2025 Q4
+    title:
+      en: "AI/ML Interview: Short-Video Understanding"
+      zh: AI/ML 面试：短视频理解
+    rounds:
+      - name:
+          en: Short-Video Modeling and Algorithms
+          zh: 短视频建模与算法
+        questions:
+          en:
+            - For a model that understands creator videos, describe its architecture, training data and distribution, training approach, and whether it is end-to-end. How do you measure inference latency, identify limitations, and improve it?
+            - How do GPT-style and BERT-style Transformer architectures differ, and how would you choose between precision and recall when evaluating video content classification?
+            - Given a target string and a dictionary of reusable words, determine whether the target can be formed by concatenating dictionary words.
+          zh:
+            - 针对理解创作者视频的模型，说明其架构、训练数据及分布、训练方式，以及是否端到端训练。如何衡量推理延迟、发现局限并改进模型？
+            - GPT 类与 BERT 类 Transformer 架构有什么区别？评估视频内容分类时，如何权衡精确率与召回率？
+            - 给定一个目标字符串和一组可重复使用的词，判断能否通过拼接词典中的词构成该字符串。
+  - id: bytedance-swe-12
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software engineering interview: Java concurrency and tree algorithms"
+      zh: 软件工程面试：Java 并发与树算法
+    rounds:
+      - name:
+          en: Project deep dive and Java concurrency
+          zh: 项目深入交流与 Java 并发
+        questions:
+          en:
+            - Describe a challenging software project you worked on and explain the technical decisions you made.
+            - How are Java's ConcurrentHashMap and concurrent queues implemented?
+          zh:
+            - 介绍一个你参与的有挑战性的软件项目，并说明你做出的技术决策。
+            - Java 的 ConcurrentHashMap 和并发队列是如何实现的？
+      - name:
+          en: Binary tree algorithm
+          zh: 二叉树算法
+        questions:
+          en:
+            - Given a non-empty binary tree, find the maximum path sum between any two nodes, where a path follows parent-child connections and need not pass through the root.
+          zh:
+            - 给定一棵非空二叉树，求任意两节点间的最大路径和，路径沿父子连接且不必经过根节点。
+  - id: bytedance-swe-13
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Summer software engineering intern, first round
+      zh: 暑期软件工程实习生一面
+    rounds:
+      - name:
+          en: Equation evaluation coding
+          zh: 方程求值编程
+        questions:
+          en:
+            - Given equations between creator engagement metrics and their ratios, answer queries for ratios between metrics. Analyze the time and space complexity, then make a small modification to the solution.
+          zh:
+            - 给定创作者互动指标之间的方程及其比值，回答指标间比值查询。分析时间和空间复杂度，再对解法做一处小修改。
+  - id: bytedance-swe-14
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer interview
+      zh: 软件工程师面试
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Count connected regions in a video engagement grid using recursive traversal, with adjacency limited to horizontal and vertical neighbors.
+          zh:
+            - 用递归遍历视频互动数据网格，统计连通区域数量；仅考虑水平和垂直相邻的单元格。
+  - id: bytedance-swe-15
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineering coding interview
+      zh: 软件工程编程面试
+    rounds:
+      - name:
+          en: Array-based string manipulation
+          zh: 基于数组的字符串处理
+        questions:
+          en:
+            - Reverse only the special characters in a short-video caption while keeping letters, digits, and special-character positions fixed. Use array operations without built-in split or reverse functions.
+          zh:
+            - 反转短视频文案中的特殊字符，同时保持字母、数字和特殊字符的位置不变。仅使用数组操作，不调用内置的 split 或 reverse 函数。
+  - id: bytedance-data-02
+    role_tag: Data
+    period: 2025 Q2
+    title:
+      en: Trust and safety data science interview
+      zh: 信任与安全数据科学面试
+    rounds:
+      - name:
+          en: "First round: creator marketplace safety cases"
+          zh: 第一轮：创作者市场安全案例
+        questions:
+          en:
+            - For a creator marketplace moderation model, which short-term user-level metrics would you use in an A/B test to detect changes in user experience, given that fraudulent listings are uncommon?
+            - How would you evaluate whether a creator support chatbot's knowledge base provides accurate and useful answers?
+          zh:
+            - 针对创作者市场内容审核模型，在欺诈商品较少的情况下，如何设计 A/B 测试的短期用户体验指标？
+            - 如何评估创作者支持聊天机器人的知识库是否能提供准确且有用的回答？

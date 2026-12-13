@@ -1,0 +1,57 @@
+company:
+  en: Shopify
+  zh: Shopify
+slug: shopify
+sector:
+  en: Commerce Infrastructure
+  zh: 电商基础设施
+sessions:
+  - id: shopify-swe-01
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineering Intern Online Assessment
+      zh: 软件工程实习生在线测评
+    rounds:
+      - name:
+          en: Dynamic programming and string coding
+          zh: 动态规划与字符串编程
+        questions:
+          en:
+            - Given the labor costs for assigning each fulfillment center to one of three operating modes, with no adjacent centers using the same mode, find the minimum total cost.
+            - Implement a function that replaces the first occurrence of a target substring in a product description with replacement text; skip input validation.
+            - Given a list of product tags and a letter, return every tag containing that letter, ignoring case.
+          zh:
+            - 给定每个履约中心采用三种运营模式之一的成本，要求相邻中心不能采用相同模式，求最低总成本。
+            - 实现一个函数，将商品描述中目标子串首次出现的位置替换为指定文本；无需校验输入。
+            - 给定商品标签列表和一个字母，返回其中包含该字母的所有标签，忽略大小写。
+  - id: shopify-swe-02
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineering Intern Coding Assessment
+      zh: 软件工程实习生编程测评
+    rounds:
+      - name:
+          en: Coding Assessment
+          zh: 编程测评
+        questions:
+          en:
+            - Given an integer array, find the maximum sum of a contiguous subarray in O(n) time using dynamic programming.
+          zh:
+            - 给定一个整数数组，使用动态规划在 O(n) 时间内找出连续子数组的最大和。
+  - id: shopify-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer Pair Programming
+      zh: 软件工程师结对编程
+    rounds:
+      - name:
+          en: "Pair Programming: Fulfillment Cache"
+          zh: 结对编程：履约缓存
+        questions:
+          en:
+            - Implement a bounded cache for fulfillment records with O(1) reads, writes, and deletes. Evict the least recently used entry when capacity is exceeded.
+          zh:
+            - 为履约记录实现容量受限的缓存，要求读取、写入和删除均为 O(1)。容量超限时淘汰最近最少使用的条目。

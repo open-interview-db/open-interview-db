@@ -1,0 +1,60 @@
+company:
+  en: Alibaba
+  zh: 阿里巴巴
+slug: alibaba
+sector:
+  en: E-commerce & Cloud Computing
+  zh: 电商与云计算
+sessions:
+  - id: alibaba-swe-java-01
+    role_tag: SWE
+    period: "2026 Q1"
+    title:
+      en: "Java Backend Engineer · Round 1 + Round 2"
+      zh: "Java 后端开发（社招）· 一面 + 二面"
+    rounds:
+      - name:
+          en: "Round 1 · JVM and storage"
+          zh: "一面（JVM 与存储）"
+        questions:
+          en:
+            - "An order service has longer GC pauses every afternoon, and old gen stays nearly full after a full GC. How would you check for a memory leak?"
+            - "Under InnoDB repeatable read, a plain SELECT and a SELECT FOR UPDATE in the same transaction return different prices. How does MVCC explain that?"
+            - "Two transactions try to insert different order IDs and deadlock. How would you check the deadlock trace for a gap lock from an earlier range scan?"
+            - "During a Redis Cluster slot migration, a client gets both ASK and MOVED redirects. How should it handle each one?"
+          zh:
+            - "订单服务每天下午 GC 停顿就变长，Full GC 后老年代还是快满了，怎么判断有没有内存泄漏？"
+            - "InnoDB 可重复读下，同一事务里普通 SELECT 和 SELECT FOR UPDATE 查出的价格不一样，结合 MVCC 讲讲为什么。"
+            - "两个事务插入的订单号不同，怎么还死锁了？怎么看死锁日志，确认是不是之前范围查询加的间隙锁引起的？"
+            - "Redis Cluster 迁槽时客户端收到了 ASK 和 MOVED，两种重定向分别怎么处理？"
+      - name:
+          en: "Round 2 · Flash sale design and project delivery"
+          zh: "二面（秒杀设计与项目推进）"
+        questions:
+          en:
+            - "A flash sale starts with 500 units and a million buyers. How would you prevent overselling and reconcile Redis stock with MySQL if an order write fails?"
+            - "Tell me about a change you needed several business units to adopt. What did you do when one team had no time on its roadmap?"
+          zh:
+            - "秒杀只有 500 件库存，百万人来抢，怎么防超卖？Redis 扣了库存，订单写 MySQL 失败，两边怎么对齐？"
+            - "讲个你跨 BU 推进的项目。有个团队一直排不上期，你是怎么推动他们接入的？"
+  - id: alibaba-frontend-storefront-01
+    role_tag: Frontend
+    period: "2025 Q4"
+    title:
+      en: "Frontend / Full Stack Engineer · Storefront Technical Screen"
+      zh: "前端 / 全栈开发 · 商城技术初面"
+    rounds:
+      - name:
+          en: "Video screen (~50 min)"
+          zh: "视频面（约 50 分钟）"
+        questions:
+          en:
+            - "A product list stutters as images load. In React or Vue, how would you trace unnecessary renders and virtualize rows with changing heights?"
+            - "A loading spinner never paints while a chain of resolved promises runs. Walk through the browser event loop and the microtask queue."
+            - "Several teams deploy micro-frontends on the same page. How would you isolate styles and keep cached HTML from pointing at missing bundles after a release?"
+            - "Design a BFF for the product page that fetches prices, inventory and promotions. What should the page show if promotions time out?"
+          zh:
+            - "商品列表一加载图片，滚动就卡。用 React 或 Vue 怎么定位多余的渲染，行高会变的长列表怎么做虚拟滚动？"
+            - "一串已经 resolve 的 Promise 连着执行，页面上的加载动画一直出不来，结合浏览器事件循环和微任务队列讲讲原因。"
+            - "几个团队的微前端子应用挂在同一页，样式怎么隔离？发版后怎么避免缓存的 HTML 引用已经下线的 JS 包？"
+            - "商品详情页要用 BFF 聚合价格、库存和促销接口，怎么设计？促销接口超时了，页面怎么展示？"

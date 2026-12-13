@@ -1,0 +1,425 @@
+company:
+  en: Capital One
+  zh: Capital One
+slug: capital-one
+sector:
+  en: Consumer Banking
+  zh: 零售银行
+sessions:
+  - id: capital-one-data-credit-01
+    role_tag: Data
+    period: "2026 Q2"
+    title:
+      en: "Data Scientist / Analyst · Card Economics + Technical Loop"
+      zh: "数据科学与分析岗 · 信用卡案例面 + 技术面"
+    rounds:
+      - name:
+          en: "Cash back card case"
+          zh: "返现信用卡案例"
+        questions:
+          en:
+            - "A card earns 1.8% in interchange, pays 1.2% cash back and costs $90 a year to service. Ignoring interest and losses, how much annual spend covers the cost?"
+            - "We raise cash back to 1.5% and spending goes up 30%. Does that make up for the higher reward cost?"
+          zh:
+            - "一张卡的刷卡手续费收入是消费额的 1.8%，返现 1.2%，每年服务成本 90 美元。先不考虑利息和坏账，一年刷多少能回本？"
+            - "返现提到 1.5% 后，持卡人消费额涨了 30%。这部分增量够覆盖多付的返现吗？"
+      - name:
+          en: "Transaction data and risk modeling"
+          zh: "交易数据与风险建模"
+        questions:
+          en:
+            - "This transaction file has duplicate rows, missing merchant IDs and refunds posted days later. Use SQL or Python to produce a clean monthly net spend per account."
+            - "Only 1% of accounts go 30 days past due. How would you train and evaluate a model to predict which accounts will fall behind?"
+            - "The new risk model flags more customers who will miss a payment, but also more who will pay on time. How would you explain that trade-off to a business lead?"
+          zh:
+            - "交易流水有重复行，部分商户编号缺失，退款还会隔几天才入账。用 SQL 或 Python 清洗数据，算出各账户的月净消费额。"
+            - "只有 1% 的账户会逾期 30 天。要预测哪些账户会逾期，你会怎么训练模型、评估效果？"
+            - "新风控模型能多识别出一些会逾期的客户，也会多误判一批按时还款的客户。你会怎么向业务负责人解释这个取舍？"
+  - id: capital-one-swe-risk-01
+    role_tag: SWE
+    period: "2025 Q3"
+    title:
+      en: "Software Engineer (Card Risk) · Design + Business Case"
+      zh: "信用卡风控开发 · 系统设计 + 业务案例面"
+    rounds:
+      - name:
+          en: "Real-time fraud alerts"
+          zh: "实时欺诈预警"
+        questions:
+          en:
+            - "Design a pipeline that scores card authorizations for fraud and texts the cardholder within seconds. How would you avoid sending duplicate alerts on retries?"
+            - "A cardholder replies that the charge was theirs just as another authorization comes in. How should the next risk check use that reply?"
+          zh:
+            - "设计一个系统，对刷卡授权请求实时做欺诈评分，几秒内给持卡人发短信。请求重试时怎么避免重复提醒？"
+            - "持卡人刚回复确认是本人消费，下一笔授权请求也到了。新一轮风控判断怎么用这条回复？"
+      - name:
+          en: "Account management case"
+          zh: "账户管理案例"
+        questions:
+          en:
+            - "A pilot credit limit increase lifted spending and delinquency rates. How would you decide which customers to include in the next round?"
+            - "Call volume spiked the day statements went out after a billing change. How would you tell a calculation error from confusing wording on the statement?"
+          zh:
+            - "试点提额后，消费额和逾期率都涨了。下一批该给哪些客户提额，你会怎么选？"
+            - "账单系统改版后，出账当天客服来电突然增多。怎么判断是金额算错了，还是账单上的说明容易让人误解？"
+  - id: capital-one-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineering Case Interview
+      zh: 软件工程案例面试
+    rounds:
+      - name:
+          en: Payment Reference Classification
+          zh: 支付参考码分类
+        questions:
+          en:
+            - A payment platform classifies stored payment methods from the opening characters of their reference tokens. How would you improve classification when those prefixes are unreliable or insufficient?
+          zh:
+            - 支付平台根据存储支付方式的参考令牌开头字符进行分类。如果这些前缀不可靠或信息不足，你会如何改进分类方式？
+  - id: capital-one-consulting-01
+    role_tag: Consulting
+    period: 2024 Q1
+    title:
+      en: Renewable energy investment case
+      zh: 可再生能源投资案例
+    rounds:
+      - name:
+          en: Investment case
+          zh: 投资案例
+        questions:
+          en:
+            - As CEO, how would you assess investing in renewable power for government buyers, and which market, bidding, and operating factors would shape the decision?
+            - A new offshore wind plant has a $400 million initial investment, $25 million fixed cost, $5 million monthly land lease, $20 per kWh variable cost, and $40 per kWh selling price. What annual output is needed to reach a 10% ROI?
+            - "Compare a battery storage project with a geothermal project: calculate the break-even time for each using the stated investment, production, and cost assumptions."
+            - Which project would you recommend for investment, and what criteria would drive your choice?
+          zh:
+            - 作为首席执行官，你会如何评估面向政府客户投资可再生能源发电，并考虑哪些市场、投标和运营因素？
+            - 一座新建海上风电场初始投资 4 亿美元，固定成本 2500 万美元，每月土地租赁费 500 万美元，变动成本为每千瓦时 20 美元，售价为每千瓦时 40 美元。达到 10% 投资回报率需要多少年发电量？
+            - 比较一个电池储能项目和一个地热项目：根据给定的投资、产量和成本假设，计算各自的收支平衡时间。
+            - 你会推荐投资哪个项目？哪些标准会影响你的选择？
+  - id: capital-one-data-01
+    role_tag: Data
+    period: 2024 Q4
+    title:
+      en: Associate Data Analyst case and SQL
+      zh: 数据分析师案例与 SQL
+    rounds:
+      - name:
+          en: Meal-kit delivery operations case
+          zh: 餐食配送运营案例
+        questions:
+          en:
+            - A meal-kit service serves 350 households at $20 per household each week. With the supplied variable and fixed costs, what is the weekly break-even point?
+            - Starting with the supplied inventory on the first Monday of January, how many meal-kit portions remain after the third Monday of deliveries, given weekly demand and returned portions?
+            - If inventory cannot cover scheduled deliveries, what three operational changes could address the shortage?
+          zh:
+            - 一家餐食配送服务每周为 350 户家庭供餐，每户收费 20 美元。根据给定的变动成本和固定成本，每周的盈亏平衡点是多少？
+            - 从一月第一个星期一的给定库存开始，根据每周需求和回收份数，第三个星期一配送后还剩多少份餐食？
+            - 如果库存不足以完成计划配送，提出三种应对短缺的运营调整。
+      - name:
+          en: Travel destination SQL
+          zh: 旅行目的地 SQL
+        questions:
+          en:
+            - Given travel reports for several US states, write a SQL query to find the state with the most clear-weather days, grouping by state, counting clear days, and returning the top result.
+          zh:
+            - 给定多个美国州的旅行天气记录，写一条 SQL 查询，按州分组统计晴朗天数，并返回晴朗天数最多的州。
+  - id: capital-one-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Applied Scientist interview on LLMs, collaboration, code analysis, and production ML
+      zh: 应用科学家面试：大语言模型、协作、代码分析与生产机器学习
+    rounds:
+      - name:
+          en: LLM fundamentals
+          zh: 大语言模型基础
+        questions:
+          en:
+            - Discuss core concepts in large language models and their practical use in consumer banking.
+          zh:
+            - 讨论大语言模型的核心概念及其在零售银行中的实际应用。
+      - name:
+          en: Technical discussion
+          zh: 技术讨论
+        questions:
+          en:
+            - Discuss your approach to developing and evaluating an LLM application for helping customers understand card account activity.
+          zh:
+            - 讨论如何开发和评估一款帮助客户理解信用卡账户活动的大语言模型应用。
+      - name:
+          en: Behavioral interview
+          zh: 行为面试
+        questions:
+          en:
+            - Describe a time you worked with others to deliver a complex project.
+          zh:
+            - 请描述一次你与他人合作完成复杂项目的经历。
+      - name:
+          en: Behavioral interview
+          zh: 行为面试
+        questions:
+          en:
+            - Describe a time you handled a difficult project challenge with a team.
+          zh:
+            - 请描述一次你与团队共同应对项目难题的经历。
+      - name:
+          en: Code review case
+          zh: 代码审查案例
+        questions:
+          en:
+            - Analyze a service that categorizes recurring bill payments; explain its behavior, fix a bug, or adapt it to a changed requirement.
+          zh:
+            - 分析一个对定期账单付款分类的服务，说明其行为、修复缺陷，或按变更后的需求调整实现。
+      - name:
+          en: Production ML scenarios
+          zh: 生产机器学习场景
+        questions:
+          en:
+            - How would you monitor a card fraud model for distribution shift, decide when to retrain it, and debug a specific drop in performance?
+          zh:
+            - 你会如何监控银行卡欺诈模型的分布偏移、判断何时重训，并排查性能下降的具体原因？
+  - id: capital-one-pm-01
+    role_tag: PM
+    period: 2024 Q2
+    title:
+      en: Credit card product strategy and acquisition
+      zh: 信用卡产品策略与获客
+    rounds:
+      - name:
+          en: Card launch and portfolio strategy
+          zh: 信用卡推出与产品组合策略
+        questions:
+          en:
+            - How would you grow applications for a new Capital One card designed for independent home service contractors?
+            - "For that card, which promotion would attract more applicants: cash back, airport lounge passes, an introductory APR, or a waived annual fee?"
+            - How would Capital One's card products change for a co-branded card with a hotel loyalty program?
+          zh:
+            - 你会如何提升 Capital One 面向独立家居服务承包商推出的新信用卡的申请量？
+            - 针对这张卡，哪种优惠更能吸引申请人：现金返还、机场贵宾室权益、 introductory APR，还是免年费？
+            - 如果 Capital One 与酒店忠诚度计划合作推出联名卡，其信用卡产品应如何调整？
+  - id: capital-one-data-02
+    role_tag: Data
+    period: 2024 Q1
+    title:
+      en: Data Scientist mini case and power day
+      zh: 数据科学迷你案例与集中面试日
+    rounds:
+      - name:
+          en: Streaming subscription mini case
+          zh: 流媒体订阅迷你案例
+        questions:
+          en:
+            - How would you design a subscription model for a digital banking service, including its customer segments, pricing, and benefits?
+          zh:
+            - 如何为数字银行服务设计订阅模式，包括客户细分、定价和权益？
+      - name:
+          en: Network services round
+          zh: 网络服务轮
+        questions:
+          en:
+            - How would you design a tiered service plan for a regional internet provider, including customer needs and pricing?
+          zh:
+            - 如何为区域互联网服务商设计分层服务套餐，包括客户需求与定价？
+      - name:
+          en: Product design round
+          zh: 产品设计轮
+        questions:
+          en:
+            - How would you improve a reusable lunch container for commuters, considering usability and cleaning?
+          zh:
+            - 如何改进通勤用可重复使用饭盒，并考虑使用体验与清洁便利性？
+      - name:
+          en: Theme park planning round
+          zh: 主题乐园规划轮
+        questions:
+          en:
+            - How would you design a family entertainment venue, balancing visitor flow, attractions, and operating costs?
+          zh:
+            - 如何设计家庭娱乐园区，平衡游客动线、游乐项目与运营成本？
+      - name:
+          en: Weather insurance case
+          zh: 天气保险案例
+        questions:
+          en:
+            - How would you design a parametric insurance model for crop losses caused by extreme rainfall?
+          zh:
+            - 如何设计针对强降雨造成农作物损失的指数保险模型？
+  - id: capital-one-swe-03
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer Online Assessment
+      zh: 软件工程师在线测评
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Rotate an n × n transaction grid 90 degrees clockwise; you may use extra space.
+            - Given lamp positions on a one-dimensional coordinate line and an interval [left, right], count the integer points illuminated by at least one lamp.
+          zh:
+            - 将 n × n 的交易网格顺时针旋转 90 度，可以使用额外空间。
+            - 给定一维坐标线上灯的位置和区间 [left, right]，统计至少被一盏灯照亮的整数点数。
+  - id: capital-one-swe-04
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering interview on battery rotation and recharging
+      zh: 软件工程面试：电池轮换与充电
+    rounds:
+      - name:
+          en: "Online assessment: battery rotation"
+          zh: 在线测评：电池轮换
+        questions:
+          en:
+            - A service kiosk has backup power cells with different runtimes and recharge times. Determine the total number of fully recharged cells used to supply power for the required duration, or return -1 if that duration cannot be met.
+          zh:
+            - 服务终端有多块备用电池，每块的续航时间和充满所需时间各不相同。计算满足指定供电时长所用的满电电池总数；若无法满足则返回 -1。
+  - id: capital-one-swe-05
+    role_tag: SWE
+    period: 2024 Q4
+    title:
+      en: Online assessment for a software engineering role
+      zh: 软件工程岗位在线测评
+    rounds:
+      - name:
+          en: Online assessment
+          zh: 在线测评
+        questions:
+          en:
+            - For each word in a list of bank service labels, reverse it if its length is even; otherwise, convert it to uppercase.
+            - Given two digit strings representing transaction codes, add corresponding digits from right to left, using the unmatched digit when one string is shorter, and concatenate the sums.
+            - Process deposit, withdrawal, and reversal events for account balances. Withdrawals consume funds from the lowest-rate eligible balance tier first; return the revenue from each withdrawal.
+            - After each query that adds all copies of a value or removes all copies, count the triples in the multiset whose values form an arithmetic progression with a given positive difference.
+          zh:
+            - 给定一组银行服务标签，长度为偶数的字符串反转，长度为奇数的字符串转为大写。
+            - 给定两个表示交易代码的数字字符串，从右向左相加对应位；较短字符串缺失的位沿用较长字符串的数字，并拼接各位之和。
+            - 处理账户余额的存入、支取和冲正事件。支取时优先扣除最低利率档中符合条件的资金，并返回每笔支取产生的收入。
+            - 每次查询将某个值的所有副本加入多重集合或全部删除后，统计其中相邻差为给定正数的等差三元组数量。
+  - id: capital-one-consulting-02
+    role_tag: Consulting
+    period: 2024 Q4
+    title:
+      en: Data analyst case interview
+      zh: 数据分析师商业案例面试
+    rounds:
+      - name:
+          en: "Power Day case: crop supply and payment network partnerships"
+          zh: Power Day 案例：作物供应与支付网络合作
+        questions:
+          en:
+            - How would you evaluate whether a regional grain processor should invest in a new crop collection site? Assess demand, capacity, pricing, costs, payback, and market risks.
+            - How would you assess a proposal for a bank to partner with a travel booking platform on a co-branded card? Estimate revenue, costs, break-even, and key risks.
+            - How would you convert an annual interest rate to a monthly or daily rate, and when would each conversion be appropriate?
+          zh:
+            - 如何评估一家区域粮食加工商是否应投资新建作物收购站？请分析需求、产能、定价、成本、回收期和市场风险。
+            - 如何评估银行与旅游预订平台推出联名卡的方案？请估算收入、成本和盈亏平衡点，并识别主要风险。
+            - 如何将年利率换算为月利率或日利率？分别适用于哪些情况？
+  - id: capital-one-data-03
+    role_tag: Data
+    period: 2024 Q1
+    title:
+      en: Data role interview on small-business banking and product analysis
+      zh: 小企业银行与产品分析数据岗位面试
+    rounds:
+      - name:
+          en: "Phone screen: small-business banking and data problem-solving"
+          zh: 电话初筛：小企业银行与数据解决问题
+        questions:
+          en:
+            - Why are you interested in Capital One's small-business banking work?
+            - Describe a time you used data to solve a business problem. What data did you use, and how did it shape your decision?
+          zh:
+            - 你为什么对 Capital One 的小企业银行业务感兴趣？
+            - 请讲述一次你运用数据解决业务问题的经历。你用了哪些数据，又如何据此作出决策？
+      - name:
+          en: "Mini case: home espresso machine design and warranty"
+          zh: 迷你案例：家用咖啡机设计与保修
+        questions:
+          en:
+            - Sketch a compact home espresso machine and assess the warranty considerations raised by the case.
+          zh:
+            - 画出一款紧凑型家用咖啡机，并分析案例中涉及的保修问题。
+  - id: capital-one-data-04
+    role_tag: Data
+    period: 2025 Q2
+    title:
+      en: "Data scientist interview: portfolio analysis and business cases"
+      zh: 数据科学家面试：业务分析与案例
+    rounds:
+      - name:
+          en: "Online assessment: data analysis"
+          zh: 在线测评：数据分析
+        questions:
+          en:
+            - Analyze a credit card portfolio CSV and identify useful patterns that support business decisions.
+          zh:
+            - 分析信用卡客户数据，找出能支持业务决策的有用规律。
+      - name:
+          en: "Data challenge: business insights"
+          zh: 数据挑战：业务洞察
+        questions:
+          en:
+            - Use transaction data to develop business insights, explain your processing choices, and support your conclusions with results.
+          zh:
+            - 利用交易数据提炼业务洞察，说明数据处理选择，并用分析结果支撑结论。
+      - name:
+          en: "Case 1: digital wallet analysis"
+          zh: 案例一：数字钱包分析
+        questions:
+          en:
+            - Analyze a digital wallet business case, show your reasoning, and use calculations to support your conclusions.
+          zh:
+            - 分析数字钱包业务案例，展示推理过程，并用计算结果支撑结论。
+      - name:
+          en: "Behavioral: helping, failure, and achievement"
+          zh: 行为面试：助人、挫折与成就
+        questions:
+          en:
+            - Tell me about a time you helped someone, a failure you learned from, and an accomplishment you are proud of.
+          zh:
+            - 请分别讲述一次帮助他人的经历、一次让你有所收获的失败经历，以及一项令你自豪的成就。
+      - name:
+          en: "Case 2: workplace benefits analysis"
+          zh: 案例二：员工福利分析
+        questions:
+          en:
+            - Analyze a workplace benefits case, explain each step and result, and break down the total profit by membership type.
+          zh:
+            - 分析员工福利业务案例，逐步说明分析过程与结果，并按会员类型拆分总利润。
+  - id: capital-one-data-05
+    role_tag: Data
+    period: 2024 Q3
+    title:
+      en: "Data Scientist interview: business cases and product improvement"
+      zh: 数据科学家面试：商业案例与产品改进
+    rounds:
+      - name:
+          en: Card rewards campaign case
+          zh: 信用卡奖励活动案例
+        questions:
+          en:
+            - For a card rewards campaign, calculate the sales level at which profit reaches zero.
+            - Compare the additional sales generated at each campaign stage with its marketing spend. Which stage is most cost-effective?
+          zh:
+            - 针对信用卡奖励活动，计算利润达到零时的销售额。
+            - 比较活动各阶段带来的新增销售额与营销支出，哪个阶段的投入产出效率最高？
+      - name:
+          en: Digital banking product interview
+          zh: 数字银行产品面试
+        questions:
+          en:
+            - Discuss a digital banking product, then propose six ways to improve it.
+          zh:
+            - 谈谈一款数字银行产品，并提出六种改进方式。
+      - name:
+          en: Banking data visualization case
+          zh: 银行数据可视化案例
+        questions:
+          en:
+            - Create a diagram to present the supplied data for a digital banking service.
+          zh:
+            - 根据给定数据绘制图表，展示数字银行服务的相关情况。

@@ -1,0 +1,62 @@
+company:
+  en: Tencent
+  zh: 腾讯
+slug: tencent
+sector:
+  en: Messaging & Social Platforms
+  zh: 即时通信与社交平台
+sessions:
+  - id: tencent-swe-messaging-01
+    role_tag: SWE
+    period: "2025 Q4"
+    title:
+      en: "Backend Engineer (C++ / Go) · Round 1 + Round 2"
+      zh: "后台开发（C++ / Go）· 一面 + 二面"
+    rounds:
+      - name:
+          en: "Round 1 · Networking and concurrency"
+          zh: "一面（网络与并发）"
+        questions:
+          en:
+            - "A gateway has thousands of sockets in TIME_WAIT at peak traffic. How would you check whether it's actually running out of local ports?"
+            - "A single recv call returns one complete chat message and part of the next. Write a decoder for length-prefixed TCP messages."
+            - "The goroutine count keeps climbing after traffic subsides. How would you find out where those goroutines are stuck?"
+            - "How would you use a Go execution trace to tell scheduler delays from GC pauses before tuning the service?"
+          zh:
+            - "高峰期网关上有大量 TCP 连接处于 TIME_WAIT，怎么判断是不是真的把本地端口耗尽了？"
+            - "一次 recv 读到一条半聊天消息，怎么处理 TCP 粘包和拆包？手写一个带长度头的解码器。"
+            - "流量下来了，goroutine 数还在涨，怎么查哪些 goroutine 泄漏了、卡在哪儿？"
+            - "Go 服务做调优之前，怎么看 trace 区分调度延迟和 GC 停顿？"
+      - name:
+          en: "Round 2 · Messaging system and incident response"
+          zh: "二面（IM 设计与线上排障）"
+        questions:
+          en:
+            - "After a Redis restart, two workers both think they hold the same lock. How do RDB and AOF affect recovery, and how would you prevent duplicate writes?"
+            - "Design offline sync and read receipts for a group chat across phones and desktops."
+            - "Only desktop users report missing messages after the latest release. Where would you look first?"
+          zh:
+            - "Redis 重启后两个任务都以为自己拿到了同一把分布式锁，RDB 和 AOF 两种持久化方式对恢复有什么影响？怎么防止重复写？"
+            - "设计一套支持手机和电脑多端登录的群聊 IM 系统，离线消息同步和已读回执怎么做？"
+            - "发版后只有电脑端反馈丢消息，线上先查哪里？"
+  - id: tencent-pm-social-01
+    role_tag: PM
+    period: "2025-2026"
+    title:
+      en: "Product Manager · WeChat Mini Programs"
+      zh: "产品经理 · 微信小程序"
+    rounds:
+      - name:
+          en: "Product sense and analytics"
+          zh: "产品设计与数据分析"
+        questions:
+          en:
+            - "How would you tell if sharing a mini program in a group chat brings users back a week later?"
+            - "A new sharing prompt improves retention but drives up group chat complaints. Would you roll it out across WeChat?"
+            - "Visits to one mini program fell by a third overnight. How would you separate a change in WeChat traffic sources from a tracking issue?"
+            - "Where would you try a paid placement in mini program search, and how would you check whether users still trust the results?"
+          zh:
+            - "小程序分享到微信群，怎么判断这个动作有没有带来一周后的用户回访？"
+            - "新分享引导让小程序留存涨了，群聊里的投诉也多了，站在微信生态的角度你会全量上线吗？"
+            - "某个小程序的访问量一夜之间掉了三分之一，怎么区分是微信入口流量变了，还是埋点出了问题？"
+            - "小程序搜索要做商业化，你会把付费推广位放在哪儿？怎么判断用户还信不信搜索结果？"

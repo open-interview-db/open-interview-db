@@ -1,0 +1,787 @@
+company:
+  en: Google
+  zh: 谷歌
+slug: google
+sector:
+  en: Search & Cloud Computing
+  zh: 搜索与云计算
+sessions:
+  - id: google-swe-infra-01
+    role_tag: SWE
+    period: "2025-2026"
+    title:
+      en: "Software Engineer (Infrastructure) · Onsite Loop"
+      zh: "软件工程师（基础设施）· 现场面试"
+    rounds:
+      - name:
+          en: "Coding and debugging"
+          zh: "编程与排障"
+        questions:
+          en:
+            - "Write an in-memory log query engine. Given a time range and a service name, return the count for each error code."
+            - "A test that calls three services in parallel occasionally times out, yet each service reports normal latency. How do you track down the missing time?"
+          zh:
+            - "写一个内存日志查询引擎，给定时间范围和服务名，统计每种错误码出现的次数。"
+            - "有个测试并行调三个服务，偶尔会超时，三个服务各自的耗时看着又都正常。怎么查时间花在哪儿了？"
+      - name:
+          en: "Design I · Search"
+          zh: "系统设计一 · 搜索"
+        questions:
+          en:
+            - "Design search autocomplete for users around the world. How would you get a sudden local trend into the top suggestions within minutes?"
+          zh:
+            - "设计面向全球用户的搜索自动补全服务。某个地区突然出现的热搜词，怎么在几分钟内排到当地候选词的前面？"
+      - name:
+          en: "Design II · Distributed coordination"
+          zh: "系统设计二 · 分布式协调"
+        questions:
+          en:
+            - "Design a distributed lock service for index writers. What stops a paused worker from overwriting a newer index after its lease expires?"
+          zh:
+            - "给写索引的任务设计一套分布式锁服务。一个进程暂停到租约过期才恢复，怎么防止它把新索引覆盖掉？"
+      - name:
+          en: "Googleyness and leadership"
+          zh: "Googleyness 与领导力"
+        questions:
+          en:
+            - "Tell me about a time a junior teammate challenged your design and changed your mind. How did you handle the discussion?"
+          zh:
+            - "讲一次资历比你浅的同事对方案提出质疑，最后说服了你的经历。当时你们是怎么讨论的？"
+  - id: google-data-quant-01
+    role_tag: Data
+    period: "2025 Q4"
+    title:
+      en: "Data Scientist / Quantitative Analyst · Analytics Loop"
+      zh: "数据科学家 / 量化分析师 · 两轮技术面"
+    rounds:
+      - name:
+          en: "Round 1 · SQL and statistics"
+          zh: "一面 · SQL 与统计"
+        questions:
+          en:
+            - "Write SQL to group viewers by the week they first watched a Short and calculate each cohort's week-four retention. Leave out cohorts with incomplete data."
+            - "A handful of viewers account for half the watch time. How would you size a test to detect a 1% lift in mean watch time with 80% power?"
+          zh:
+            - "按用户第一次看 Shorts 的周次分组，写 SQL 计算每组的第四周留存率，剔除观察期还没满的组。"
+            - "少数用户贡献了一半观看时长。要以 80% 的统计功效检出人均观看时长 1% 的提升，样本量怎么估？"
+      - name:
+          en: "Round 2 · Causal inference"
+          zh: "二面 · 因果推断"
+        questions:
+          en:
+            - "A new player rolled out country by country without a randomized holdout. How would you estimate its effect on watch time from historical logs?"
+            - "The first countries to launch were already growing faster. How would that affect your choice of comparison group?"
+          zh:
+            - "新版播放器分国家陆续上线，没留随机对照组。怎么用历史日志估计它对观看时长的影响？"
+            - "首批上线的国家原本就增长得更快，这会影响你怎么选对照组吗？"
+  - id: google-pm-workspace-01
+    role_tag: PM
+    period: "2026 Q1"
+    title:
+      en: "Product Manager (Workspace) · Product and Strategy Loop"
+      zh: "产品经理（Workspace）· 产品与策略面试"
+    rounds:
+      - name:
+          en: "Product design and metrics"
+          zh: "产品设计与指标"
+        questions:
+          en:
+            - "Meet can now send action items to Docs after a call. How would you tell if teams spend less time chasing updates?"
+            - "People open the notes but rarely mark tasks complete. What would you learn from talking to meeting organizers?"
+          zh:
+            - "Meet 会后能把待办事项同步到 Google 文档了。怎么判断团队花在追进度上的时间有没有减少？"
+            - "大家会打开会议纪要，却很少把任务标成已完成。你找会议组织者聊，最想弄清楚什么？"
+      - name:
+          en: "Strategy and execution"
+          zh: "策略与执行"
+        questions:
+          en:
+            - "With one quarter of engineering time, would you build cross-app task search or improve the quality of meeting notes? Who benefits most from each?"
+            - "Engineering wants to delay launch by a month to clean up technical debt, and sales has promised a date. How do you decide what to do?"
+          zh:
+            - "只有一个季度的研发资源，你会做跨应用任务搜索，还是提高会议纪要的质量？两种方案分别对谁最有用？"
+            - "研发想推迟一个月上线，先把技术债还掉，销售已经跟客户承诺了日期。你怎么定？"
+  - id: google-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering behavioral interview
+      zh: 软件工程行为面试
+    rounds:
+      - name:
+          en: Behavioral interview
+          zh: 行为面试
+        questions:
+          en:
+            - Introduce yourself and summarize your software engineering experience.
+            - Describe how you helped a teammate ramp up on an unfamiliar codebase and what you learned from the process.
+            - How would you address a teammate's code changes that do not meet the agreed quality bar?
+            - Describe how you handled an unexpected production issue affecting a cloud service.
+            - Describe a time you proactively improved a software workflow beyond the assigned requirements.
+          zh:
+            - 请介绍自己并概述你的软件工程经历。
+            - 请讲述你如何帮助同事熟悉陌生代码库，以及你从中学到了什么。
+            - 如果同事的代码改动未达到约定的质量标准，你会如何处理？
+            - 请讲述你如何处理影响云服务的突发生产问题。
+            - 请讲述一次你主动改进软件工作流程、超出既定要求的经历。
+  - id: google-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineering Algorithm Interview
+      zh: 软件工程算法面试
+    rounds:
+      - name:
+          en: Grid Connectivity
+          zh: 网格连通性
+        questions:
+          en:
+            - Given the required count of each number, arrange them in an n by n grid so each number occupies one connected component.
+          zh:
+            - 给定每个数字需要出现的次数，将数字放入 n×n 网格，使每种数字都占据一个连通区域。
+      - name:
+          en: Knapsack Algorithms
+          zh: 背包算法
+        questions:
+          en:
+            - For items with weights and values and a capacity limit, choose a subset to maximize total value.
+            - For item types with weights and values and a capacity limit, choose any number of each type to maximize total value.
+            - Given a tree of items with weights and values and a capacity limit, select items under the tree dependency constraints to maximize total value.
+          zh:
+            - 给定各物品的重量和价值以及容量上限，选择一个子集，使总价值最大。
+            - 给定各类物品的重量和价值以及容量上限，每类物品可选任意数量，求总价值最大时的选法。
+            - 给定具有树形依赖关系的物品及其重量和价值，在容量限制下选择物品，使总价值最大。
+  - id: google-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineering Coding and Behavioral Interview
+      zh: 软件工程编码与行为面试
+    rounds:
+      - name:
+          en: Technical Coding
+          zh: 技术编码
+        questions:
+          en:
+            - Given a binary tree representing a cloud resource hierarchy, return the rightmost resource at each depth using breadth-first search.
+            - Given two sorted arrays of cloud job durations and an integer k, return the k smallest pairwise sums using a min-heap.
+          zh:
+            - 给定一棵表示云资源层级的二叉树，用广度优先搜索返回每一层最右侧的资源。
+            - 给定两个已排序的云任务时长数组和整数 k，用最小堆返回最小的 k 个两两组合和。
+      - name:
+          en: Behavioral
+          zh: 行为面试
+        questions:
+          en:
+            - Why are you interested in Google, and what aspects of the company’s work appeal to you?
+            - Describe a challenging project you worked on and the specific contribution you made.
+            - How did you handle a tight deadline while maintaining the quality of your work?
+          zh:
+            - 你为什么想加入谷歌？谷歌的哪些工作方向吸引你？
+            - 介绍一个你参与过的有挑战性的项目，以及你具体做出的贡献。
+            - 你如何在紧迫的截止期限下完成工作并保证质量？
+  - id: google-swe-04
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Early Career Software Engineer: Coding and Behavioral Interview"
+      zh: 早期职业软件工程师：编程与行为面试
+    rounds:
+      - name:
+          en: "Coding: Ranked Subset Sums"
+          zh: 编程：子集和排序
+        questions:
+          en:
+            - Given distinct items with non-negative weights, return the k subsets with the largest sums in descending order. Similar to LC 2386.
+          zh:
+            - 给定权重非负且各不相同的物品，按总权重从高到低返回权重最大的 k 个子集。类似 LC 2386。
+      - name:
+          en: "Behavioral: Cross-Team Work and Learning"
+          zh: 行为面试：跨团队协作与学习
+        questions:
+          en:
+            - A partner team is slow to provide data needed for a search feature. How would you resolve the collaboration issue?
+            - A cloud reliability issue has no clear fix. How would you choose an approach and measure its impact?
+            - A search quality change produces an unexpected result. How would you respond and communicate the outcome?
+            - You learn a new technique for improving service reliability. How would you apply it to a cloud project?
+            - A planned improvement to a search service misses its goal. How would you investigate the gap and apply what you learned?
+          zh:
+            - 搜索功能依赖的合作团队迟迟未提供数据，你会如何解决协作问题？
+            - 云服务可靠性问题没有明确的解决方案，你会如何选择方案并衡量影响？
+            - 搜索质量改进产生了意料之外的结果，你会如何应对并说明结果？
+            - 你学会了一种提升服务可靠性的新方法，会如何应用到云项目中？
+            - 搜索服务的一项改进未达到预期目标，你会如何分析差距并运用所学？
+  - id: google-pm-01
+    role_tag: PM
+    period: 2024 Q3
+    title:
+      en: Product management internship interview
+      zh: 产品经理实习面试
+    rounds:
+      - name:
+          en: One-on-one product interview
+          zh: 一对一产品面试
+        questions:
+          en:
+            - Why are you moving from engineering into product management?
+            - Describe a challenge coordinating a cloud onboarding improvement. How did you resolve it?
+            - What are your career goals in product management?
+          zh:
+            - 你为什么从工程转向产品管理？
+            - 请描述一次协调改进云产品入门流程时遇到的挑战。你是如何解决的？
+            - 你在产品管理方面的职业目标是什么？
+      - name:
+          en: Product team interview
+          zh: 产品团队面试
+        questions:
+          en:
+            - How would you design a clearer onboarding flow for new Google Cloud customers?
+            - How would you build relationships with teams whose work is relevant to your product?
+          zh:
+            - 你会如何为 Google Cloud 新客户设计更清晰的入门流程？
+            - 你会如何与工作内容和你的产品相关的团队建立合作关系？
+  - id: google-swe-05
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software Engineering Intern: Streaming Data and Dynamic Graphs"
+      zh: 软件工程实习：流式数据与动态图
+    rounds:
+      - name:
+          en: Streaming Data
+          zh: 流式数据
+        questions:
+          en:
+            - Design an efficient real-time function that processes an infinite stream of telemetry readings and continuously returns the latest N values.
+          zh:
+            - 设计一个高效的实时函数，处理无限遥测读数流，并持续返回最新的 N 个值。
+      - name:
+          en: Dynamic Service Graph
+          zh: 动态服务图
+        questions:
+          en:
+            - Given a service dependency graph with edges added or removed over time, report the number of strongly connected components after each operation.
+          zh:
+            - 给定一个服务依赖图，边会随时间添加或删除；请在每次操作后报告强连通分量的数量。
+  - id: google-swe-06
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer Online Assessment
+      zh: 软件工程师在线测评
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Given an array of coin counts, each from 1 to 100, you may take three coins per move. Find the maximum number of coins you can take.
+            - Given an array of integers, find the largest number of elements that share a common digit.
+          zh:
+            - 给定一个元素在 1 到 100 之间的硬币数量数组，每次可以拿走 3 枚硬币。最多能拿走多少枚？
+            - 给定一个整数数组，找出共享某个数字的元素最多能有多少个。
+  - id: google-swe-07
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer Onsite Algorithms
+      zh: 软件工程师现场算法面试
+    rounds:
+      - name:
+          en: Onsite Algorithm Problems
+          zh: 现场算法题
+        questions:
+          en:
+            - Given meeting intervals [start, end), find the minimum number of rooms needed, allowing a room to be reused when one meeting ends as another starts.
+            - Return the k most frequent distinct elements in an integer array; the output may be in any order.
+          zh:
+            - 给定会议时间区间 [start, end)，求所需会议室的最少数量；一个会议结束时，会议室可立即分配给同时开始的另一场会议。
+            - 给定整数数组，返回出现频率最高的 k 个不同元素；结果顺序不限。
+  - id: google-data-01
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Data Scientist statistics and modeling interview
+      zh: 数据科学家统计与建模面试
+    rounds:
+      - name:
+          en: Cloud request latency statistics
+          zh: 云服务请求延迟统计
+        questions:
+          en:
+            - For a cloud service's mean request latency, what does a p-value from a statistical test mean?
+            - Given a sample mean and standard error for request latency, construct and interpret a 95% confidence interval for the population mean.
+            - How would you make the standard error of the latency estimate 0.01, and what can you change if the sample size is fixed?
+            - From sampled request durations, estimate the probability that a request exceeds 10 units and construct and interpret a 95% confidence interval for that probability.
+          zh:
+            - 检验云服务请求延迟的总体均值时，p 值表示什么？
+            - 给定请求延迟的样本均值和标准误，如何构造并解释总体均值的 95% 置信区间？
+            - 如何使延迟估计的标准误达到 0.01？如果样本量固定，还能改变什么？
+            - 根据抽样得到的请求时长，如何估计时长超过 10 个单位的概率，并构造和解释该概率的 95% 置信区间？
+      - name:
+          en: Search engagement modeling
+          zh: 搜索互动建模
+        questions:
+          en:
+            - Explain the bias-variance tradeoff when predicting whether a search result will receive an engagement.
+            - If a search engagement model performs better on training data than on test data, how would you diagnose and address the gap?
+            - How would you estimate the engagement conversion rate when starting with 1,000 candidate features?
+            - Assuming cloud request durations follow a normal distribution, how would you estimate its parameters from observed durations?
+          zh:
+            - 预测搜索结果是否会获得互动时，如何解释偏差与方差的权衡？
+            - 如果搜索互动模型在训练数据上的表现优于测试数据，你会如何诊断并缩小差距？
+            - 从 1,000 个候选特征开始时，如何估计互动转化率？
+            - 假设云服务请求时长服从正态分布，如何根据观测时长估计其参数？
+  - id: google-swe-08
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering intern technical interview
+      zh: 软件工程实习生技术面试
+    rounds:
+      - name:
+          en: Technical interview
+          zh: 技术面试
+        questions:
+          en:
+            - Given buildings as [start, end, height] tuples, return the skyline as a list of critical [x, height] points.
+          zh:
+            - 给定由 [起点, 终点, 高度] 元组表示的建筑物，返回由关键点 [x, 高度] 组成的天际线。
+  - id: google-swe-09
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Senior software engineering: data structures and team leadership"
+      zh: 高级软件工程：数据结构与团队领导
+    rounds:
+      - name:
+          en: Coding and behavioral interview
+          zh: 编程与行为面试
+        questions:
+          en:
+            - Design a set supporting add, delete, and getRandom in O(1) average time, including empty-set edge cases. How would you make concurrent operations safe?
+            - How would you lead a team building a new search indexing pipeline? Describe how you would set scope, divide work, plan milestones, and make technical decisions.
+            - A cloud service team is asked to launch a feature while requirements and success measures are still changing. How would you clarify the goal, validate assumptions, and deliver under uncertainty?
+            - You disagree with another engineering lead about whether to prioritize query latency or infrastructure cost. How would you gather evidence and influence the decision?
+            - Think of a major decision you made while migrating a search service. What would you do differently now, and why?
+            - An engineer on your team repeatedly misses milestones on a data storage project. How would you establish the impact, identify causes, and address the situation?
+          zh:
+            - 设计一个集合，支持平均 O(1) 时间的添加、删除和随机取值，并处理空集合等边界情况。如何保证并发操作安全？
+            - 如果要带领团队构建新的搜索索引流水线，你会如何确定范围、拆分工作、规划里程碑并做出技术决策？
+            - 云服务团队需要在需求和成功指标不断变化时上线一项功能。你会如何明确目标、验证假设并在不确定性下交付？
+            - 你与另一位工程负责人对查询延迟和基础设施成本的优先级有分歧。你会如何收集证据并影响决策？
+            - 回顾一次搜索服务迁移中的重要决策。如今你会做出哪些不同选择，为什么？
+            - 团队成员在数据存储项目中反复错过里程碑。你会如何确认影响、找出原因并处理？
+  - id: google-data-02
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: "Data Scientist Intern: Search Evaluation and Content Classification"
+      zh: 数据科学实习生：搜索评估与内容分类
+    rounds:
+      - name:
+          en: Search Data Evaluation and Business Similarity
+          zh: 搜索数据评估与企业相似度
+        questions:
+          en:
+            - How would you evaluate millions of long-tail local discovery queries with limited analyst capacity?
+            - How would you find companies similar to an existing regional logistics provider?
+          zh:
+            - 分析人力有限时，你会如何评估数百万条长尾本地发现查询？
+            - 你会如何为一家区域物流服务商寻找相似企业？
+      - name:
+          en: Platform Content Classification
+          zh: 平台内容分类
+        questions:
+          en:
+            - How would you build a classifier to detect deceptive livestreams on a video platform?
+            - Which models and embeddings would you consider, and how would you evaluate the classifier?
+          zh:
+            - 你会如何构建分类器，识别视频平台上的欺诈直播？
+            - 你会考虑哪些模型和嵌入表示，又会如何评估分类器？
+  - id: google-swe-10
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer: technical phone screen"
+      zh: 软件工程师：技术电话面试
+    rounds:
+      - name:
+          en: "Phone screen: shared expense settlement"
+          zh: 电话面试：共同开支结算
+        questions:
+          en:
+            - Given a list of shared expenses, calculate each person's net balance and return a set of payments that settles all debts with the fewest transactions.
+          zh:
+            - 给定共同开支记录，计算每个人的净余额，并返回一组结算所有欠款且交易次数最少的转账。
+  - id: google-swe-11
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineering Intern: Timed Action Streaks, Water Flow, and Grid Squares"
+      zh: 软件工程实习：限时操作连击、网格水流与方格计数
+    rounds:
+      - name:
+          en: Timed Action Streaks
+          zh: 限时操作连击
+        questions:
+          en:
+            - Given timestamped device events and a threshold T, determine whether there is a streak of multiple consecutive events whose gaps are each less than T. Implement the solution in Python.
+          zh:
+            - 给定带时间戳的设备事件和阈值 T，判断是否存在由多个连续事件组成的连击，且每相邻两次事件的间隔都小于 T。用 Python 实现。
+      - name:
+          en: Water Flow on a Tile Grid
+          zh: 网格水流与淹没区域
+        questions:
+          en:
+            - Given a tiled terrain map with specified drains, determine which tiles become flooded. Design an efficient algorithm and analyze its time complexity.
+          zh:
+            - 给定带指定排水口的地形网格，判断哪些网格会被淹没。设计高效算法并分析时间复杂度。
+      - name:
+          en: Counting Squares in a Grid
+          zh: 网格中的方格计数
+        questions:
+          en:
+            - Given a set of grid points, design a data structure for the mesh and use it to count all squares whose four edges and vertices are present.
+          zh:
+            - 给定一组网格点，设计用于表示网格的数据结构，并用它统计四条边和四个顶点都存在的正方形数量。
+  - id: google-swe-12
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "SWE Intern: String Subsequence Algorithms"
+      zh: 软件工程实习生：字符串子序列算法
+    rounds:
+      - name:
+          en: String Subsequence Problems
+          zh: 字符串子序列题
+        questions:
+          en:
+            - Given a string, determine whether every subsequence of length at least three is a valid English word. Analyze the time and space complexity.
+            - Given a string, determine whether every subsequence of length at least three can be rearranged into a valid English word. Analyze the time and space complexity.
+          zh:
+            - 给定一个字符串，判断其中长度至少为 3 的每个子序列是否都是有效的英语单词。分析时间和空间复杂度。
+            - 给定一个字符串，判断其中长度至少为 3 的每个子序列是否都能重排成有效的英语单词。分析时间和空间复杂度。
+  - id: google-swe-13
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering internship algorithm interviews
+      zh: 软件工程实习算法面试
+    rounds:
+      - name:
+          en: Array ordering and stream processing
+          zh: 数组排序与流处理
+        questions:
+          en:
+            - Given an integer array where each value can move forward at most k positions and backward without limit, design an algorithm to make the array as sorted as possible.
+            - Design a streaming processor that uses a deque and hashmap to track incoming event data.
+          zh:
+            - 给定一个整数数组，每个元素最多向前移动 k 个位置且可无限向后移动，设计算法使数组尽可能有序。
+            - 设计一个流式处理程序，使用双端队列和哈希表跟踪到达的事件数据。
+      - name:
+          en: Heap selection
+          zh: 堆选择
+        questions:
+          en:
+            - Given an array of sensor readings, find the k-th largest value using a heap.
+          zh:
+            - 给定一组传感器读数，使用堆找出第 k 大的值。
+  - id: google-swe-14
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software engineering: cloud cache expiration design"
+      zh: 软件工程：云缓存过期机制设计
+    rounds:
+      - name:
+          en: Cloud cache expiration design
+          zh: 云缓存过期机制设计
+        questions:
+          en:
+            - Design a cache expiration scheduler that supports multiple deadlines using a single underlying timer; how would you implement timer replacement, expiration handling, current-time lookup, and adding deadlines?
+          zh:
+            - 设计一个缓存过期调度器，用单个底层计时器支持多个截止时间；如何实现计时器替换、过期处理、当前时间查询和添加截止时间？
+  - id: google-swe-15
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineering: Streaming Word Analytics"
+      zh: 软件工程：流式词语分析
+    rounds:
+      - name:
+          en: "Technical Interview: Streaming Word Analytics"
+          zh: 技术面试：流式词语分析
+        questions:
+          en:
+            - Given a stream of search queries, maintain the top or bottom k terms, then extend the design to return the top or bottom k unique terms. How would you handle a stream too large to fit in memory?
+            - Build a next-word predictor from search query sequences by sampling the next term according to its observed frequency after the current term. How would you handle a vocabulary too large to fit in memory?
+          zh:
+            - 给定搜索查询流，持续维护频率最高或最低的 k 个词，并扩展为返回频率最高或最低的 k 个不重复词。数据流大到无法全部放入内存时，如何处理？
+            - 根据搜索查询序列构建下一个词预测器，按照当前词之后各词的出现频率随机抽样预测。词汇量大到无法放入内存时，如何处理？
+  - id: google-swe-16
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer: Algorithms, Capacity Systems, and Services"
+      zh: 软件工程师：算法、容量系统与服务
+    rounds:
+      - name:
+          en: Scheduling Algorithms
+          zh: 日程安排算法
+        questions:
+          en:
+            - Given meeting time intervals, find the minimum number of rooms required. How would you use binary search to optimize plans for meetings scheduled far in the future?
+          zh:
+            - 给定一组会议时间区间，求所需会议室的最少数量。如何用二分查找优化很久以后举行的会议安排？
+      - name:
+          en: Dictionary Segmentation
+          zh: 词典分词
+        questions:
+          en:
+            - Given a string and a dictionary, determine whether the string can be segmented into one or more dictionary words.
+          zh:
+            - 给定一个字符串和词典，判断能否将字符串拆分为一个或多个词典中的单词。
+      - name:
+          en: Venue Capacity System Design
+          zh: 活动场馆容量系统设计
+        questions:
+          en:
+            - Design an entry system for a cloud conference venue that enforces a maximum occupancy, tracks the current attendee count on every entry and exit, and supports multiple gates.
+          zh:
+            - 为云计算大会场馆设计入场系统，限制场内人数不超过上限，在每次入场和离场时更新当前人数，并支持多个闸口。
+      - name:
+          en: Workspace Data Service
+          zh: 工作区数据服务
+        questions:
+          en:
+            - Design an internal service that retrieves workspace subscription details from a database. Support caching, lazy loading with IEnumerable, and concurrent requests.
+          zh:
+            - 设计一个从数据库读取工作区订阅信息的内部服务，支持缓存、使用 IEnumerable 延迟加载以及并发请求。
+      - name:
+          en: Observability Project Discussion
+          zh: 可观测性项目讨论
+        questions:
+          en:
+            - Describe an observability dashboard project you found especially challenging. What obstacles arose, and how did you resolve disagreements with partner teams?
+          zh:
+            - 介绍一个你认为颇具挑战的可观测性仪表盘项目。遇到了哪些困难，你如何解决与协作团队之间的分歧？
+  - id: google-data-03
+    role_tag: Data
+    period: 2024 Q4
+    title:
+      en: "Data Scientist interview: statistics, data intuition, and coding"
+      zh: 数据科学家面试：统计、数据直觉与编程
+    rounds:
+      - name:
+          en: Statistics and data intuition
+          zh: 统计与数据直觉
+        questions:
+          en:
+            - Explain Simpson's paradox using an example where an overall search result comparison reverses within user groups.
+            - Define a segregation metric for three types of businesses across neighborhoods.
+            - Estimate the effect of promoted local service listings on bookings from a regression, and identify potential confounding and how you would test causality.
+            - How would you reduce a study's margin of error if sample size and confidence level are fixed? Explain why bootstrap can help.
+          zh:
+            - 用搜索结果在不同用户群体中的比较说明辛普森悖论，以及总体趋势为何可能与分组趋势相反。
+            - 为三个类别的商家设计一个衡量其在不同社区中分布隔离程度的指标。
+            - 用回归估计推广本地服务商家信息对预约量的影响，并指出潜在混杂因素及如何检验因果关系。
+            - 样本量和置信水平都固定时，如何降低研究的误差范围？请解释自助法为何有帮助。
+      - name:
+          en: Team decision and disagreement
+          zh: 团队决策与意见分歧
+        questions:
+          en:
+            - After a team chooses a product launch format by vote, a colleague objects. How would you understand their concerns and handle the disagreement while moving the decision forward?
+          zh:
+            - 团队投票选定产品发布形式后，一位同事提出反对。你会如何了解对方的顾虑、处理分歧并推动决策落地？
+      - name:
+          en: Statistical coding simulation
+          zh: 统计编程模拟
+        questions:
+          en:
+            - Simulate repeated trials of a biased search result being selected, and calculate a p-value from its definition.
+          zh:
+            - 模拟多次选择偏置搜索结果的试验，并根据定义计算 p 值。
+  - id: google-data-04
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Data science measurement and experimentation
+      zh: 数据科学测量与实验
+    rounds:
+      - name:
+          en: Measurement and retention modeling
+          zh: 测量与留存建模
+        questions:
+          en:
+            - A major Google Workspace customer reports frequent failures in shared document editing. How would you analyze the issue, estimate its retention impact, build and evaluate a renewal prediction model, and choose between fixing the defect and developing a new feature?
+            - A team has released an updated file synchronization feature but cannot run an A/B test. How would you assess its effectiveness using available data?
+          zh:
+            - 一位大型 Google Workspace 客户反馈共享文档编辑频繁失败。你会如何分析问题、估算其对留存的影响、建立并评估续约预测模型，并决定修复缺陷还是开发新功能？
+            - 团队发布了更新版文件同步功能，但无法进行 A/B 测试。你会如何利用现有数据评估其效果？
+      - name:
+          en: Product experimentation and segmentation
+          zh: 产品实验与用户分群
+        questions:
+          en:
+            - Google Maps is considering recommending scenic cycling routes. How would you measure the idea's value, design an experiment, choose success metrics and trigger conditions, and determine the minimum detectable effect?
+            - How would you segment Google Drive users and use those segments to guide product decisions?
+          zh:
+            - Google 地图考虑推荐风景骑行路线。你会如何衡量这一想法的价值、设计实验、选择成功指标与触发条件，并确定最小可检测效应？
+            - 你会如何划分 Google Drive 用户群体，并利用这些分群指导产品决策？
+  - id: google-data-05
+    role_tag: Data
+    period: 2026 Q1
+    title:
+      en: Data science research and experimentation
+      zh: 数据科学研究与实验
+    rounds:
+      - name:
+          en: Project and search experimentation
+          zh: 项目与搜索实验
+        questions:
+          en:
+            - Describe a project where you made a meaningful contribution.
+            - Design metrics and an A/B test to compare two approaches to ranking local service listings.
+          zh:
+            - 介绍一个你做出重要贡献的项目。
+            - 设计指标和 A/B 测试，比较两种本地服务列表排序方案。
+      - name:
+          en: Causal analysis and research challenges
+          zh: 因果分析与研究挑战
+        questions:
+          en:
+            - How would you estimate the effect of commute disruptions on the use of a navigation app, and address potential confounders?
+            - Describe a difficult research challenge and how you made progress toward your goal.
+          zh:
+            - 如何估计通勤中断对导航应用使用情况的影响，并处理潜在混杂因素？
+            - 介绍一个有挑战的研究问题，以及你如何逐步实现目标。
+  - id: google-swe-17
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer coding interviews
+      zh: 软件工程师编程面试
+    rounds:
+      - name:
+          en: Coding interview 1
+          zh: 编程面试一
+        questions:
+          en:
+            - Given an array and a signed offset, return the first offset elements when positive or the last abs(offset) elements when negative. How would you adapt this to a stream with hasNext() and getNext() without changing the offset?
+          zh:
+            - 给定数组和有符号偏移量，正数时返回前 offset 个元素，负数时返回末尾 abs(offset) 个元素。若输入改为仅提供 hasNext() 和 getNext() 的数据流，如何在不改变偏移量含义的情况下实现？
+      - name:
+          en: Coding interview 2
+          zh: 编程面试二
+        questions:
+          en:
+            - Given an undirected acyclic graph, determine whether it forms a binary tree and return its root if valid. Then determine whether its nodes can form a binary tree whose nodes at each depth all share the same black or white color.
+          zh:
+            - 给定无向无环图，判断它是否构成二叉树；若是，返回根节点。再判断是否能构成一棵二叉树，使每一层的节点颜色都相同，颜色为黑或白。
+  - id: google-data-06
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: "Data Scientist interview: marketplace profitability, SQL retention, and experimentation"
+      zh: 数据科学家面试：市场盈利、SQL留存与实验
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话初筛
+        questions:
+          en:
+            - How would you compare the profit of two local service listing campaigns, accounting for their costs and revenue?
+          zh:
+            - 如何比较两个本地服务商家推广活动的利润，并考虑各自的成本和收入？
+      - name:
+          en: Marketplace case and user analytics
+          zh: 市场案例与用户分析
+        questions:
+          en:
+            - How would you compare the profit of two local service listing campaigns, accounting for their costs and revenue?
+            - Write a SQL query that filters a table of cloud storage plans using WHERE.
+            - Using a table of users subscribing to cloud storage plans, calculate customer retention across periods with multiple eligibility and activity conditions. Use LAG where appropriate.
+            - How would you design an A/B test for changing the color of a cloud storage upgrade button, and which specific metric would you use to evaluate its effect?
+          zh:
+            - 如何比较两个本地服务商家推广活动的利润，并考虑各自的成本和收入？
+            - 编写一条 SQL 查询，使用 WHERE 筛选云存储套餐表中的记录。
+            - 基于云存储套餐订阅用户表，在多项资格和活跃条件下计算各期客户留存率；适当使用 LAG。
+            - 如何为云存储升级按钮换色设计 A/B 测试？你会用哪个具体指标评估效果？
+  - id: google-swe-18
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineering Intern Technical Interview
+      zh: 软件工程实习生技术面试
+    rounds:
+      - name:
+          en: Two-Dimensional Dynamic Programming
+          zh: 二维动态规划
+        questions:
+          en:
+            - Solve a hard two-dimensional dynamic programming problem about combining batches of recycled server components, similar to LC 1000.
+          zh:
+            - 解决一道关于合并回收服务器部件批次的困难二维动态规划题，类似 LC 1000。
+      - name:
+          en: Zigzag Iterator
+          zh: 交错迭代器
+        questions:
+          en:
+            - Implement a zigzag iterator that alternates between multiple lists of transit maintenance tasks, similar to LC 281.
+          zh:
+            - 实现一个交错迭代器，在多个公共交通维护任务列表之间轮流遍历，类似 LC 281。
+  - id: google-swe-19
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering technical interview
+      zh: 软件工程技术面试
+    rounds:
+      - name:
+          en: Technical interview
+          zh: 技术面试
+        questions:
+          en:
+            - Identify the hidden word from a list of equal-length candidates using positional match feedback, with at most 10 guesses.
+          zh:
+            - 从等长候选词列表中，根据位置匹配反馈找出隐藏词，最多猜测 10 次。
+  - id: google-swe-20
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software Engineer interviews: API implementation and project challenges"
+      zh: 软件工程师面试：API 实现与项目挑战
+    rounds:
+      - name:
+          en: "Virtual onsite: cloud resource API"
+          zh: 虚拟现场面试：云资源 API
+        questions:
+          en:
+            - Design and implement a cloud resource API that uses suitable algorithms and data structures. Explain its time and space complexity, and define tests for correctness.
+          zh:
+            - 设计并实现一个云资源 API，使用合适的算法和数据结构。说明时间与空间复杂度，并设计验证正确性的测试。
+      - name:
+          en: "Behavioral: infrastructure migration project"
+          zh: 行为面试：基础设施迁移项目
+        questions:
+          en:
+            - Describe a challenge during an infrastructure migration project, the steps you took to resolve it, and the outcome.
+          zh:
+            - 讲述基础设施迁移项目中遇到的一项挑战、你采取的解决步骤以及最终结果。
+  - id: google-swe-21
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering coding interview
+      zh: 软件工程编程面试
+    rounds:
+      - name:
+          en: Algorithm problems
+          zh: 算法题
+        questions:
+          en:
+            - Given a node number in a complete binary tree labeled level by level from left to right, return its binary representation.
+          zh:
+            - 给定按层从左到右编号的满二叉树节点编号，返回该编号的二进制表示。

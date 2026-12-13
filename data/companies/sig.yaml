@@ -1,0 +1,50 @@
+company:
+  en: Susquehanna (SIG)
+  zh: 海纳国际 (SIG)
+slug: sig
+sector:
+  en: Quantitative Trading
+  zh: 量化交易
+sessions:
+  - id: sig-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering online assessment
+      zh: 软件工程在线笔试
+    rounds:
+      - name:
+          en: Online assessment
+          zh: 在线笔试
+        questions:
+          en:
+            - Count how many strings in an array have odd length and contain at least one vowel.
+            - "Process section commands: switch sections on read, append entries on add, then return the section with the most entries."
+            - In a matrix, count cells where every other value in the same row and column is equal.
+            - Process updates that add a value to an indexed array element and queries that count cross-array pairs with a specified sum; return each query result.
+          zh:
+            - 统计数组中长度为奇数且至少包含一个元音字母的字符串数量。
+            - 处理分区指令：read 切换当前分区，add 将条目加入当前分区，最后返回条目最多的分区。
+            - 统计矩阵中满足同行和同列的其他元素数值都相等的单元格数量。
+            - 处理两类指令：更新数组指定位置的值，以及查询两个数组中和为指定值的配对数量；返回每次查询结果。
+  - id: sig-finance-01
+    role_tag: Finance
+    period: 2025 Q3
+    title:
+      en: Capital markets online assessment
+      zh: 资本市场在线测评
+    rounds:
+      - name:
+          en: Online assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Calculate expected value for a simple probability problem, using symmetry to reduce the work.
+            - Compare valuation multiples and explain how earnings per share relates to a stock's price-to-earnings ratio.
+            - Answer questions about financial statements for a regional logistics company.
+            - Assess an acquisition proposal and explain how board structure affects corporate oversight.
+          zh:
+            - 计算一道基础概率题的期望值，并利用对称性简化计算。
+            - 比较估值倍数，并说明每股收益与股票市盈率之间的关系。
+            - 回答有关区域物流公司的财务报表问题。
+            - 评估一项收购方案，并说明董事会架构如何影响公司治理。

@@ -1,0 +1,116 @@
+company:
+  en: Roblox
+  zh: Roblox
+slug: roblox
+sector:
+  en: Gaming & UGC Platform
+  zh: 游戏与创作平台
+sessions:
+  - id: roblox-data-01
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Data Scientist Online Assessment
+      zh: 数据科学家在线测评
+    rounds:
+      - name:
+          en: Python and Pandas Data Processing
+          zh: Python 与 Pandas 数据处理
+        questions:
+          en:
+            - Use Python and Pandas to query, explore, clean, and preprocess a dataset of game experiences, then build and evaluate a predictive model.
+          zh:
+            - 使用 Python 和 Pandas 查询、探索、清理并预处理游戏体验数据集，然后构建并评估预测模型。
+      - name:
+          en: Game Operations Simulations
+          zh: 游戏运营模拟
+        questions:
+          en:
+            - Complete a factory operations simulation and a vehicle assembly simulation.
+          zh:
+            - 完成工厂运营模拟和车辆组装模拟。
+      - name:
+          en: Workplace Judgment
+          zh: 工作情境判断
+        questions:
+          en:
+            - For each workplace scenario, select the most effective and least effective response.
+          zh:
+            - 针对每个工作情境，分别选择最有效和最无效的应对方式。
+  - id: roblox-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer onsite interview: coding and multiplayer game matchmaking"
+      zh: 软件工程师现场面试：算法与多人游戏匹配
+    rounds:
+      - name:
+          en: "Coding: dependency scheduling for creator tools"
+          zh: 算法：创作工具的依赖调度
+        questions:
+          en:
+            - Given creator tools and their prerequisites, return a valid build order by repeatedly choosing the available tool with the smallest ID. Use topological sorting with a priority queue.
+          zh:
+            - 给定创作工具及其前置依赖，按每步选择当前可用 ID 最小的工具，返回有效构建顺序。使用拓扑排序和优先队列。
+      - name:
+          en: "System design: multiplayer game matchmaking"
+          zh: 系统设计：多人游戏匹配
+        questions:
+          en:
+            - Design a matchmaking service for multiplayer games.
+          zh:
+            - 设计一个多人游戏匹配服务。
+  - id: roblox-data-02
+    role_tag: Data
+    period: 2024 Q3
+    title:
+      en: Data science interview on discovery experiments and metrics
+      zh: 数据科学面试：内容发现实验与指标
+    rounds:
+      - name:
+          en: Discovery experiment case
+          zh: 内容发现实验案例
+        questions:
+          en:
+            - How would you evaluate adding a recommended-experiences carousel to the game discovery page, and which metrics would you track?
+            - How would you choose the sample size and duration for an A/B test of the carousel?
+            - If a three-day test shows a significant positive result, what could make that result unreliable?
+            - What else would you account for when designing and interpreting this experiment?
+          zh:
+            - 如何评估在游戏发现页添加推荐体验轮播栏的效果？你会跟踪哪些指标？
+            - 如何为推荐轮播栏的 A/B 测试确定样本量和实验时长？
+            - 如果三天测试显示结果显著为正，哪些因素可能导致结果不可靠？
+            - 设计和解读这项实验时还应考虑哪些因素？
+      - name:
+          en: Experiment metrics and string search coding
+          zh: 实验指标 SQL 与字符串查找
+        questions:
+          en:
+            - Using enrollment and daily metric tables, count users in each carousel variant, then calculate each variant's average total playtime and sample standard deviation during the experiment window.
+            - Given two strings, return the index of the first occurrence of the needle in the haystack, or -1 if it is absent.
+          zh:
+            - 使用实验分组表和每日指标表，统计各轮播方案的用户数，并计算实验期间各组用户总游戏时长的平均值和样本标准差。
+            - 给定两个字符串，返回 needle 在 haystack 中首次出现的位置；如果不存在则返回 -1。
+  - id: roblox-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering interview focused on string matching and prefix trees
+      zh: 聚焦字符串匹配与前缀树的软件工程面试
+    rounds:
+      - name:
+          en: "Technical round 1: avatar catalog string matching"
+          zh: 技术轮一：虚拟形象目录字符串匹配
+        questions:
+          en:
+            - Given a target string and a catalog string, determine whether any permutation of the target appears as a contiguous substring of the catalog.
+          zh:
+            - 给定目标字符串和目录字符串，判断目录字符串中是否包含目标字符串任意排列组成的连续子串。
+      - name:
+          en: "Technical round 2: creator asset prefix tree"
+          zh: 技术轮二：创作者素材前缀树
+        questions:
+          en:
+            - Design a trie for creator asset names that supports efficient prefix lookup.
+          zh:
+            - 为创作者素材名称设计前缀树，支持高效的前缀查询。

@@ -1,0 +1,54 @@
+company:
+  en: Waymo
+  zh: Waymo
+slug: waymo
+sector:
+  en: Autonomous Driving
+  zh: 自动驾驶
+sessions:
+  - id: waymo-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineering Coding Interviews
+      zh: 软件工程编程面试
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Given a custom character order and a string of scan-result labels, sort the labels in linear time according to that order.
+          zh:
+            - 给定自定义字符顺序和一串激光雷达扫描标签，如何在线性时间内按该顺序排序？
+  - id: waymo-ml-01
+    role_tag: AI/ML
+    period: 2025 Q4
+    title:
+      en: Machine learning and prediction interviews
+      zh: 机器学习与预测面试
+    rounds:
+      - name:
+          en: Road user motion prediction design
+          zh: 道路参与者运动预测设计
+        questions:
+          en:
+            - Design a motion prediction model for nearby road users. What inputs and outputs would you use, how would you represent uncertainty, and what predictions should downstream planning receive?
+          zh:
+            - 设计一个预测周边道路参与者运动的模型。你会使用哪些输入和输出、如何表示不确定性，以及向下游规划模块提供什么预测结果？
+      - name:
+          en: Constrained trajectory fitting
+          zh: 约束轨迹拟合
+        questions:
+          en:
+            - Write a program to find nonnegative integer values of x and y that satisfy ax + by = c and optimize the specified objective.
+          zh:
+            - 编写程序，求满足 ax + by = c 的非负整数 x 和 y，并使给定目标函数达到最优。
+      - name:
+          en: Transformer for driving sensor sequences
+          zh: 面向驾驶传感器序列的 Transformer
+        questions:
+          en:
+            - Implement a basic Transformer model for driving sensor sequences, including embeddings, multi-head attention, feedforward layers, and residual connections.
+          zh:
+            - 为驾驶传感器序列实现一个基础 Transformer 模型，包含嵌入层、多头注意力、前馈层和残差连接。

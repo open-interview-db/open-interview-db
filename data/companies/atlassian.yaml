@@ -1,0 +1,48 @@
+company:
+  en: Atlassian
+  zh: Atlassian
+slug: atlassian
+sector:
+  en: Developer & Collaboration SaaS
+  zh: 研发协作软件
+sessions:
+  - id: atlassian-swe-01
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineer technical interview
+      zh: 软件工程师技术面试
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Implement a basic Snake game on an n × n grid, supporting directional movement, food collection, growth, and collision rules.
+            - Given a tree representing an engineering team's reporting structure, find the lowest common ancestor of two employees.
+          zh:
+            - 在 n × n 网格上实现基础贪吃蛇游戏，支持方向移动、吃食物后增长以及碰撞规则。
+            - 给定表示工程团队汇报关系的树，找出两名员工的最近共同祖先。
+      - name:
+          en: System design
+          zh: 系统设计
+        questions:
+          en:
+            - Design a web crawler that extracts and stores image URLs from crawled HTML pages. Cover API design and database schema.
+          zh:
+            - 设计一个网页爬虫，从抓取的 HTML 页面中提取并存储图片 URL，并说明 API 设计和数据库 schema。
+  - id: atlassian-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer coding interview
+      zh: 软件工程师编程面试
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - For an agent voting system, compute each agent's average rating and sort the agents by average rating.
+          zh:
+            - 为智能体投票系统计算每个智能体的平均评分，并按平均评分排序。

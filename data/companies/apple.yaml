@@ -1,0 +1,273 @@
+company:
+  en: Apple
+  zh: 苹果
+slug: apple
+sector:
+  en: Consumer Technology
+  zh: 消费电子
+sessions:
+  - id: apple-swe-client-01
+    role_tag: SWE
+    period: "2025 Q4"
+    title:
+      en: "Systems & Client Engineer · Phone Screen + Onsite"
+      zh: "系统与客户端开发 · 电话面 + 现场面"
+    rounds:
+      - name:
+          en: "Technical phone screen (45 min)"
+          zh: "技术电话面（45 分钟）"
+        questions:
+          en:
+            - "Sketch the classes for a thread-safe image cache with LRU eviction. How would you let a caller switch to LFU without changing the cache API?"
+          zh:
+            - "给线程安全的 LRU 图片缓存画个类图。要让调用方切换成 LFU，怎么做到缓存接口不变？"
+      - name:
+          en: "Onsite · Sync and performance"
+          zh: "现场面 · 同步与性能"
+        questions:
+          en:
+            - "Design offline-first sync for Notes. What happens when I delete a note on my phone and edit it on my laptop before either device reconnects?"
+            - "Scrolling through notes stutters the first time thumbnails appear. How would you find out what's blocking the main thread?"
+            - "Tell me about a bug that only showed up on one device model. How did you work with the hardware team to narrow it down?"
+          zh:
+            - "给备忘录设计一套离线也能用的同步方案。手机上删了一条，电脑上又改了同一条，两台设备重新联网后怎么办？"
+            - "滚动备忘录列表，缩略图第一次出来时会卡一下。怎么定位主线程被什么操作堵住了？"
+            - "讲一个只在某款设备上复现的问题。你跟硬件团队是怎么一起缩小排查范围的？"
+  - id: apple-data-ml-01
+    role_tag: Data
+    period: "2026 Q1"
+    title:
+      en: "Data & ML Engineer · Analytics + Model Deployment"
+      zh: "数据与机器学习工程师 · 数据分析 + 模型部署"
+    rounds:
+      - name:
+          en: "App Store analytics"
+          zh: "App Store 数据分析"
+        questions:
+          en:
+            - "Use subscription start and end dates to calculate monthly churn by app in SQL. What fraction of subscribers paying on day one are gone by month-end?"
+            - "We only get delayed, aggregated conversion counts for each ad campaign. How would you attribute App Store purchases without linking impressions to individual users?"
+          zh:
+            - "根据订阅起止时间，用 SQL 算每个应用的月流失率。月初还在付费的用户，到月底有多大比例不再订阅了？"
+            - "每个广告活动只能拿到延迟汇总的转化数，不能把曝光记录关联到个人。怎么做 App Store 购买归因？"
+      - name:
+          en: "On-device inference"
+          zh: "端侧推理"
+        questions:
+          en:
+            - "How would you compare battery drain and end-to-end latency for a photo classifier running on the phone versus in the cloud?"
+            - "The model runs quickly at first but slows down after a few minutes. How would you test whether thermal throttling explains the difference?"
+          zh:
+            - "照片分类模型放在手机上跑或放在云端跑，怎么实测两种方案的耗电和端到端延迟？"
+            - "手机刚开始跑模型时很快，几分钟后就变慢了。怎么验证是不是发热降频导致的？"
+  - id: apple-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer Phone Screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Phone Screen
+          zh: 电话面试
+        questions:
+          en:
+            - In Java, how do Runnable and Callable differ, and when would you use each in a background task?
+            - How can a lazily initialized cache use the Singleton pattern safely across concurrent requests?
+            - Describe an LLM research project for an on-device language-learning feature and explain your contribution.
+          zh:
+            - 在 Java 中，Runnable 和 Callable 有什么区别？在后台任务中分别适用于什么场景？
+            - 如何让延迟初始化的缓存通过 Singleton 模式在并发请求下保持线程安全？
+            - 请介绍一个面向设备端语言学习功能的 LLM 研究项目，并说明你负责的工作。
+  - id: apple-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Compute platform software engineer phone screen
+      zh: 计算平台软件工程师电话初筛
+    rounds:
+      - name:
+          en: "Coding: authentication log analysis"
+          zh: 编程：身份验证日志分析
+        questions:
+          en:
+            - Given compute node authentication logs with timestamps, node names, IP addresses, and success or failure statuses, list each IP address and node with failed attempts, sorted by failure count.
+          zh:
+            - 给定包含时间戳、计算节点名称、IP 地址及成功或失败状态的身份验证日志，列出发生失败尝试的 IP 地址及对应节点，并按失败次数排序。
+  - id: apple-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: System Infrastructure Scripting Interview
+      zh: 系统基础设施脚本面试
+    rounds:
+      - name:
+          en: Phone Screen
+          zh: 电话初筛
+        questions:
+          en:
+            - Write a Bash script that recursively finds diagnostic log files and reports the line count for each file. Handle empty lines and filenames with special characters.
+          zh:
+            - 编写一个 Bash 脚本，递归查找诊断日志文件并输出每个文件的行数。处理空行和包含特殊字符的文件名。
+  - id: apple-frontend-01
+    role_tag: Frontend
+    period: 2025 Q3
+    title:
+      en: "Frontend engineering: JavaScript object-oriented design and CSS"
+      zh: 前端工程：JavaScript 面向对象设计与 CSS
+    rounds:
+      - name:
+          en: JavaScript object-oriented design
+          zh: JavaScript 面向对象设计
+        questions:
+          en:
+            - Design an object-oriented JavaScript model for managing device setup steps, including how each step tracks its state and transitions.
+          zh:
+            - 请用面向对象的方式设计一个管理设备设置步骤的 JavaScript 模型，说明每个步骤如何记录状态并进行状态转换。
+      - name:
+          en: CSS layout and styling
+          zh: CSS 布局与样式
+        questions:
+          en:
+            - How would you style a responsive device comparison page with CSS so its product cards adapt to narrow and wide screens?
+          zh:
+            - 如何用 CSS 为响应式设备对比页编写样式，使产品卡片能适配窄屏和宽屏？
+  - id: apple-swe-04
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering interview focused on object-oriented design
+      zh: 面向对象设计软件工程面试
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Design a randomized playlist sampler with Track and Playlist classes. Implement a uniform shuffle and draw operation, ensuring each track is equally likely to be selected.
+          zh:
+            - 设计随机播放列表采样器，包含曲目和播放列表类。实现均匀洗牌和抽取操作，确保每首曲目被选中的概率相同。
+  - id: apple-ml-01
+    role_tag: AI/ML
+    period: 2026 Q1
+    title:
+      en: ML engineering and productization
+      zh: 机器学习工程与产品落地
+    rounds:
+      - name:
+          en: Hiring manager discussion
+          zh: 招聘经理交流
+        questions:
+          en:
+            - Given a string, determine whether it is a palindrome after ignoring case and removing all characters except letters and digits.
+            - What motivates a move from an established consumer technology company to Apple, and what growth and scope would you seek in an ML engineering role?
+            - Describe a major achievement in launching an on-device recommendation feature and how you measured its impact.
+            - For an Apple Music discovery team, which customer usage KPIs would you track, and how would you monitor them?
+            - Which programming languages would you choose for an on-device personalization pipeline, and why?
+            - How would you balance research exploration with shipping a generative AI feature in a consumer product?
+          zh:
+            - 给定一个字符串，忽略大小写并移除除字母和数字以外的字符后，判断它是否为回文。
+            - 从成熟的消费科技公司转到苹果，哪些因素会促使你做出这个选择？你希望在机器学习工程岗位上获得怎样的成长并承担哪些职责？
+            - 请介绍一次你推动设备端推荐功能上线的重要成果，并说明你如何衡量其影响。
+            - 对于 Apple Music 的发现功能团队，你会跟踪哪些客户使用指标，又会如何监测？
+            - 为设备端个性化处理流程选择编程语言时，你会选哪些语言，为什么？
+            - 在消费产品中推出生成式人工智能功能时，你会如何平衡研究探索与产品交付？
+  - id: apple-swe-05
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer interview on grid pathfinding
+      zh: 软件工程师网格寻路面试
+    rounds:
+      - name:
+          en: Grid pathfinding coding round
+          zh: 网格寻路编程轮
+        questions:
+          en:
+            - Given a 2D grid with start and destination cells and several travel modes, each with a time and cost per step, return the mode with the shortest travel time; break ties by lowest cost.
+          zh:
+            - 给定一个二维网格，包含起点、终点和多种出行方式，每种方式有单步时间和费用，返回总时间最短的方式；时间相同时选费用最低的方式。
+  - id: apple-swe-06
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineering Intern Technical Interview
+      zh: 软件工程实习生技术面试
+    rounds:
+      - name:
+          en: Interval Scheduling
+          zh: 区间调度
+        questions:
+          en:
+            - Given service appointments as start and end intervals, determine whether one service station can handle them all; if not, find the minimum additional stations needed.
+          zh:
+            - 给定服务预约的起止时间，判断一个服务站能否安排全部预约；如果不能，求至少还需要增加多少个服务站。
+  - id: apple-frontend-02
+    role_tag: Frontend
+    period: 2026 Q1
+    title:
+      en: Frontend Engineer phone screen
+      zh: 前端工程师电话面试
+    rounds:
+      - name:
+          en: Frontend fundamentals and coding
+          zh: 前端基础与编码
+        questions:
+          en:
+            - Given closed maintenance windows for Apple Store devices, merge all overlapping intervals and return the merged list.
+            - For an Apple Store device comparison page, explain what the Virtual DOM represents and how it relates to real DOM nodes.
+            - When product options change on a React device comparison page, explain how reconciliation and the commit phase update the DOM, including how keys affect list diffing.
+            - For interactive product filters, which React Hooks would you use for state, effects, memoization, references, and shared context, and what common dependency or closure pitfalls would you watch for?
+            - On a React product search page, explain how concurrent rendering keeps urgent input responsive while deferring expensive results, including when to use startTransition, useTransition, and useDeferredValue.
+            - Implement a trailing debounce for a product search input that waits for a quiet interval, preserves this and arguments, and supports cancellation.
+            - For a product detail page, compare Server and Client Components by runtime, state and browser API access, bundle impact, data fetching, and suitable responsibilities.
+            - On a device trade-in flow, explain how you would handle render errors with Error Boundaries and async or event-handler failures, providing fallback UI, reporting, and retries where appropriate.
+          zh:
+            - 给 Apple Store 设备的维护时段合并所有重叠的闭区间，并返回合并后的列表。
+            - 在 Apple Store 设备对比页中，说明虚拟 DOM 表示什么，以及它与真实 DOM 节点的关系。
+            - React 设备对比页的产品选项变化时，说明协调过程和提交阶段如何更新 DOM，并解释列表 diff 中 key 的作用。
+            - 交互式产品筛选器需要状态、副作用、记忆化、引用和共享上下文时，你会用哪些 React Hooks？如何避免依赖项或闭包的常见问题？
+            - 在 React 产品搜索页中，说明并发渲染如何保持紧急输入响应并延后计算量大的结果，以及何时使用 startTransition、useTransition 和 useDeferredValue。
+            - 为产品搜索输入框实现尾随防抖：等待一段无输入的间隔后调用，保留 this 和参数，并支持取消。
+            - 针对产品详情页，比较服务端组件和客户端组件的运行位置、状态与浏览器 API 使用、打包影响、数据获取方式及适用职责。
+            - 在设备折抵估价流程中，说明如何用错误边界处理渲染错误，以及如何处理异步操作或事件处理器失败，并在适当时提供备用界面、上报和重试。
+  - id: apple-swe-07
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Quality Engineer interview: API testing and collaboration"
+      zh: 质量工程师面试：API 测试与协作
+    rounds:
+      - name:
+          en: API data retrieval and coding
+          zh: API 数据获取与编程
+        questions:
+          en:
+            - Write a Python program that calls an external API, parses its JSON response, and prints a specified field.
+          zh:
+            - 用 Python 调用外部 API，解析其 JSON 响应，并打印指定字段。
+      - name:
+          en: Team collaboration and resilience
+          zh: 团队协作与应对挫折
+        questions:
+          en:
+            - How would you resolve a disagreement with a hardware validation team about a device test plan? Describe a work setback and how you recovered, and explain a weakness you manage.
+          zh:
+            - 如果你与硬件验证团队对设备测试计划意见不合，你会如何解决？请谈一次工作挫折及应对方式，并说明你如何管理自己的弱点。
+  - id: apple-ml-02
+    role_tag: AI/ML
+    period: 2025 Q3
+    title:
+      en: Phone interview for evaluation systems
+      zh: 评估系统电话面试
+    rounds:
+      - name:
+          en: Phone interview
+          zh: 电话面试
+        questions:
+          en:
+            - Build a bag-of-words text similarity search from scratch, including tokenization and a similarity function, to compare an input text with a set of target texts.
+            - What does annotation agreement rate measure, and what are its limitations? Compare human and LLM judges, and explain how to improve LLM judge performance.
+          zh:
+            - 从零实现基于词袋模型的文本相似度搜索，包括分词和相似度函数，用于比较输入文本与一组目标文本。
+            - 标注一致率衡量什么，有哪些局限？比较人工评审与大语言模型评审，并说明如何提升大语言模型评审的表现。

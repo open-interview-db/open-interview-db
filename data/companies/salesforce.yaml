@@ -1,0 +1,85 @@
+company:
+  en: Salesforce
+  zh: Salesforce
+slug: salesforce
+sector:
+  en: Enterprise CRM & Cloud
+  zh: 企业云与 CRM
+sessions:
+  - id: salesforce-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineer onsite coding interview
+      zh: 软件工程师现场编程面试
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Implement an LFU cache with get and put operations. When frequencies tie, evict the least recently used item among those with the lowest frequency.
+          zh:
+            - 实现支持 get 和 put 操作的 LFU 缓存。频次相同时，淘汰最低频次中最近最少使用的条目。
+  - id: salesforce-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software engineering: coding, AWS operations, and cloud architecture"
+      zh: 软件工程：编程、AWS 运维与云架构
+    rounds:
+      - name:
+          en: HackerRank coding
+          zh: HackerRank 编程
+        questions:
+          en:
+            - Given a positive integer, find the minimum operations to reduce it to zero, where even values can be halved and odd values can increase or decrease by one.
+          zh:
+            - 给定一个正整数，每步可将偶数除以二，或将奇数加一、减一；求将其变为零所需的最少操作数。
+      - name:
+          en: AWS cloud operations
+          zh: AWS 云运维
+        questions:
+          en:
+            - How would you diagnose and resolve a production service outage involving AWS compute, networking, and storage?
+          zh:
+            - 生产服务发生故障并涉及 AWS 计算、网络和存储时，你会如何诊断并恢复服务？
+      - name:
+          en: Kubernetes pipeline design
+          zh: Kubernetes 流水线设计
+        questions:
+          en:
+            - Design a Kubernetes based deployment pipeline for CRM data integrations, covering release flow, reliability, and failure recovery.
+          zh:
+            - 为 CRM 数据集成设计基于 Kubernetes 的部署流水线，说明发布流程、可靠性保障和故障恢复方案。
+      - name:
+          en: Onsite system design
+          zh: 现场系统设计
+        questions:
+          en:
+            - Design a scalable architecture for processing customer activity events, and explain how you would address its main reliability and performance constraints.
+          zh:
+            - 设计一个可扩展的客户活动事件处理架构，并说明如何应对主要的可靠性和性能约束。
+      - name:
+          en: Onsite coding
+          zh: 现场编程
+        questions:
+          en:
+            - Implement an LFU cache with efficient lookup, insertion, and eviction.
+          zh:
+            - 实现 LFU 缓存，支持高效查找、插入和淘汰。
+  - id: salesforce-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering interview focused on graph connectivity
+      zh: 软件工程面试：图的连通性
+    rounds:
+      - name:
+          en: Graph connectivity screen
+          zh: 图连通性考察
+        questions:
+          en:
+            - Given an undirected graph with nodes numbered from 0 and a list of edges, determine whether the graph is connected.
+          zh:
+            - 给定节点编号从 0 开始的无向图及其边列表，判断该图是否连通。

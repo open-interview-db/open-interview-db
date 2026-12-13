@@ -1,0 +1,60 @@
+company:
+  en: Meituan
+  zh: 美团
+slug: meituan
+sector:
+  en: Local Services & Food Delivery
+  zh: 本地生活与外卖
+sessions:
+  - id: meituan-swe-orders-01
+    role_tag: SWE
+    period: "2026 Q2"
+    title:
+      en: "Backend Engineer · Round 1 + Round 2"
+      zh: "后端开发 · 一面 + 二面"
+    rounds:
+      - name:
+          en: "Round 1 · Order queries and caching"
+          zh: "一面（订单查询与缓存）"
+        questions:
+          en:
+            - "How would you shard a MySQL order table when customers look up orders by user ID and restaurants look them up by store ID?"
+            - "A merchant's order history slows to a crawl past page 1,000. How would you paginate by creation time if many orders share the same timestamp?"
+            - "MySQL traffic spikes when requests hit nonexistent deal IDs or when thousands of Redis keys expire together. How would you handle each case?"
+          zh:
+            - "MySQL 订单表怎么分库分表，才能兼顾用户按用户 ID 查订单和商家按门店 ID 查订单这两种场景？"
+            - "商家后台翻到一千页以后查订单特别慢，深分页怎么优化？按创建时间排序时，同一秒有很多笔订单怎么办？"
+            - "有人拿不存在的团购 ID 反复查，还有一批 Redis 缓存同时过期，MySQL 压力都上来了。缓存穿透和雪崩分别怎么处理？"
+      - name:
+          en: "Round 2 · Coupon sale design"
+          zh: "二面（团购券秒杀）"
+        questions:
+          en:
+            - "A restaurant drops 2,000 half-price vouchers at noon, one per user. How would you handle concurrent claims and make retries idempotent?"
+            - "Use a delay queue to cancel orders left unpaid for 15 minutes. What happens if a payment callback arrives just as the timeout fires?"
+            - "The order was canceled, but the voucher service never restored the stock. How would you get the two services back in sync?"
+          zh:
+            - "中午十二点商家放 2000 张半价团购券，每人限抢一张。高并发下怎么防超发，重复请求怎么做幂等？"
+            - "用延迟队列做下单 15 分钟未支付自动关单，支付回调和关单消息同时到了怎么办？"
+            - "订单服务关单成功，券服务没把库存加回来，这种跨服务的操作怎么保证最终一致性？"
+  - id: meituan-data-delivery-01
+    role_tag: Data
+    period: "2025 Q4"
+    title:
+      en: "Business Analyst · Food Delivery"
+      zh: "商业分析 · 外卖业务"
+    rounds:
+      - name:
+          en: "SQL and business case (~45 min)"
+          zh: "SQL 与业务分析（约 45 分钟）"
+        questions:
+          en:
+            - "Write SQL to calculate each store's monthly GMV and the share of its first-time buyers that month who placed another order there within 30 days."
+            - "Weekend orders rose after a coupon campaign. How would you estimate the return on subsidies after accounting for orders that would have happened anyway?"
+            - "Free delivery lifts conversion, but more orders now come from over five kilometers away. How would you weigh the extra cost when setting the free delivery radius?"
+            - "Lunch orders fell sharply in one district while the rest of the city stayed flat. What data would help you tell a demand drop from a shortage of couriers?"
+          zh:
+            - "写 SQL 算每家门店每月的 GMV，再按首单月份分组，算这批新客 30 天内在同一家店的复购率。"
+            - "周末发券后单量涨了，怎么扣掉本来就会下的订单，算出补贴的实际 ROI？"
+            - "免配送费后转化率涨了，但五公里以外的订单也多了。考虑配送成本，你会把免配送费的范围定在几公里内？"
+            - "全市其他地方单量没变，只有一个区的午高峰订单大跌，看哪些数据能分清是需求少了还是骑手不够？"

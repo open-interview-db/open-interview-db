@@ -1,0 +1,120 @@
+company:
+  en: Citadel
+  zh: 城堡投资 (Citadel)
+slug: citadel
+sector:
+  en: Hedge Fund & Market Making
+  zh: 对冲基金与做市商
+sessions:
+  - id: citadel-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineering Coding Interview
+      zh: 软件工程编程面试
+    rounds:
+      - name:
+          en: Phone Screen
+          zh: 电话初筛
+        questions:
+          en:
+            - Given a row of students with ratings, find the minimum candies needed so each student gets at least one and any student with a higher rating than a neighbor gets more candies.
+          zh:
+            - 给一排评分各异的学生分糖果，求最少糖果数：每人至少一颗，评分高于相邻学生的人必须拿到更多糖果。
+  - id: citadel-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering coding and cloud design
+      zh: 软件工程编程与云系统设计
+    rounds:
+      - name:
+          en: Online assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Complete one coding problem; the exact prompt was not recorded.
+          zh:
+            - 完成一道编程题，具体题干未记录。
+      - name:
+          en: Coding and behavioral interview
+          zh: 编程与行为面试
+        questions:
+          en:
+            - Merge three arrays of telemetry readings into one deduplicated array. Design an efficient solution.
+            - Describe how you would resolve a disagreement with a teammate over a production change.
+          zh:
+            - 将三个遥测读数数组合并为一个去重数组，并设计高效方案。
+            - 说说你如何处理与队友对生产变更的意见分歧。
+      - name:
+          en: Coding and cloud design
+          zh: 编程与云系统设计
+        questions:
+          en:
+            - Implement a round-robin scheduler that assigns queued data-processing jobs to available workers.
+            - Design a cloud service for storing and retrieving application logs, and explain its key components.
+          zh:
+            - 实现一个轮询调度器，将排队的数据处理任务分配给可用工作进程。
+            - 设计一个存储和检索应用日志的云服务，并说明其关键组件。
+      - name:
+          en: Team matching
+          zh: 团队匹配
+        questions:
+          en:
+            - Describe how you would handle a conflict with a prospective teammate about prioritizing a reliability fix.
+          zh:
+            - 说说你会如何处理与潜在队友在可靠性修复优先级上的分歧。
+      - name:
+          en: Team matching
+          zh: 团队匹配
+        questions:
+          en:
+            - Describe how you would coordinate with a prospective teammate to plan a service migration.
+          zh:
+            - 说说你会如何与潜在队友协作制定服务迁移计划。
+      - name:
+          en: Team matching and coding
+          zh: 团队匹配与编程
+        questions:
+          en:
+            - Simulate a parcel fulfillment system that processes dispatch and cancellation requests while updating available inventory efficiently.
+          zh:
+            - 模拟一个包裹履约系统，高效处理发货与取消请求并更新可用库存。
+  - id: citadel-ml-01
+    role_tag: AI/ML
+    period: 2025 Q4
+    title:
+      en: Quantitative research technical interview
+      zh: 量化研究技术面试
+    rounds:
+      - name:
+          en: "First round: continuous strategy modeling"
+          zh: 第一轮：连续策略建模
+        questions:
+          en:
+            - Model a continuous strategy game between competing market makers, derive the resulting differential equation, and approximate its solution numerically in C++.
+          zh:
+            - 为相互竞争的做市商建立连续策略博弈模型，推导相应的微分方程，并用 C++ 数值近似求解。
+      - name:
+          en: "First round: regression geometry"
+          zh: 第一轮：回归几何关系
+        questions:
+          en:
+            - Given two-dimensional observations, derive the slopes for regressing y on x and x on y, then relate their product to the cosine similarity of the centered data.
+          zh:
+            - 给定二维观测数据，推导 y 对 x 和 x 对 y 的回归斜率，并说明两者乘积与中心化数据余弦相似度的关系。
+  - id: citadel-data-01
+    role_tag: Data
+    period: 2025 Q3
+    title:
+      en: Data analysis and baseline modeling for market signals
+      zh: 市场信号的数据分析与基线建模
+    rounds:
+      - name:
+          en: "Phone screen: prepare market signal data"
+          zh: 电话初筛：整理市场信号数据
+        questions:
+          en:
+            - Given a CSV of market signals and outcomes, identify each feature's type and scale, handle missing values, inspect correlations, and build a baseline linear regression pipeline.
+          zh:
+            - 给定包含市场信号与结果的 CSV，判断各特征的类型和尺度，处理缺失值，检查相关性，并构建基线线性回归流程。

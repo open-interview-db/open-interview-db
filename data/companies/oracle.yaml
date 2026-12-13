@@ -1,0 +1,91 @@
+company:
+  en: Oracle
+  zh: 甲骨文
+slug: oracle
+sector:
+  en: Database & Cloud Infrastructure
+  zh: 数据库与云基础设施
+sessions:
+  - id: oracle-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering interview
+      zh: 软件工程面试
+    rounds:
+      - name:
+          en: Course scheduling algorithm
+          zh: 课程安排算法
+        questions:
+          en:
+            - Given courses and prerequisite relations forming a DAG with no multiple dependencies, find all valid course orders.
+          zh:
+            - 给定构成有向无环图且不存在多重依赖的课程及先修关系，找出所有有效的课程安排顺序。
+      - name:
+          en: Job scheduler system design
+          zh: 作业调度系统设计
+        questions:
+          en:
+            - Design a job scheduler.
+          zh:
+            - 设计一个作业调度系统。
+  - id: oracle-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineer: data structures, coding, API design, and prioritization"
+      zh: 软件工程师：数据结构、编程、API 设计与优先级判断
+    rounds:
+      - name:
+          en: "Screening: cloud resource store"
+          zh: 初筛：云资源存储
+        questions:
+          en:
+            - "In Go, implement a simplified cloud resource store with string values and lists: support set, push to list head, get, and remove the first N matches, last N matches, or all matches based on count; defer expiration."
+          zh:
+            - 用 Go 实现简化的云资源存储，支持字符串值和列表：实现 set、向列表头部推入、get，以及按 count 删除前 N 个、后 N 个或全部匹配项；过期功能暂缓。
+      - name:
+          en: "Video interview: coding"
+          zh: 视频面试：编程
+        questions:
+          en:
+            - Implement an LFU cache.
+            - Merge two sorted linked lists; then extend the solution to merge K sorted linked lists.
+            - Delete target-valued leaf nodes from a binary tree, continuing as deletions expose new target-valued leaves.
+          zh:
+            - 实现 LFU 缓存。
+            - 合并两个有序链表；再将方案扩展为合并 K 个有序链表。
+            - 删除二叉树中值为目标值的叶节点，并继续删除因而新暴露出的目标值叶节点。
+      - name:
+          en: "Project deep dive and coding: database maintenance scheduling API"
+          zh: 项目深入讨论与编程：数据库维护排期 API
+        questions:
+          en:
+            - Design a stateful API that books the first available 15-minute maintenance window from 9 AM to 5 PM for a specified database cluster on a given date, across 1,000 clusters; return the booked slot or an error if none is available.
+          zh:
+            - 设计有状态 API，为指定日期的数据库集群预订上午 9 点至下午 5 点之间首个可用的 15 分钟维护时段；系统需支持 1,000 个集群，并返回预订时段或无空位错误。
+      - name:
+          en: "Hiring manager: cloud service decisions"
+          zh: 招聘经理面试：云服务决策
+        questions:
+          en:
+            - How would you prioritize competing reliability work for a cloud database service when engineering capacity is limited?
+            - Describe how you would handle a failed database release that affects customers, from assessing impact through recovery.
+          zh:
+            - 云数据库服务的工程资源有限、可靠性工作相互竞争时，你会如何确定优先级？
+            - 数据库版本发布失败并影响客户时，你会如何处理，从评估影响到恢复服务？
+  - id: oracle-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer coding screen
+      zh: 软件工程师编程初筛
+    rounds:
+      - name:
+          en: Phrase token anagram matching
+          zh: 短语词元异位词匹配
+        questions:
+          en:
+            - Given a list of cloud service descriptions and candidate terms, find each token position whose token is an anagram of a candidate term. Return the positions as integers.
+          zh:
+            - 给定云服务描述列表和候选词列表，找出每个描述中与候选词互为字母异位词的词元位置，并以整数列表返回。

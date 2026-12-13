@@ -1,0 +1,152 @@
+company:
+  en: Pinterest
+  zh: Pinterest
+slug: pinterest
+sector:
+  en: Visual Discovery & Social
+  zh: 视觉发现与社区
+sessions:
+  - id: pinterest-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer interview: system design and coding"
+      zh: 软件工程师面试：系统设计与编程
+    rounds:
+      - name:
+          en: "Onsite: warehouse lift scheduling"
+          zh: 现场面试：仓储升降机调度
+        questions:
+          en:
+            - Design a scheduling system for warehouse lifts serving multiple levels. How would you queue requests, track lift positions, and dispatch the next request?
+          zh:
+            - 为服务多个楼层的仓储升降机设计调度系统。如何排队处理请求、跟踪升降机位置并调度下一项请求？
+      - name:
+          en: "OA Design 1: creator save event aggregation"
+          zh: 线上评估设计一：创作者内容收藏事件聚合
+        questions:
+          en:
+            - Design a system to aggregate creator content save events. How would you handle event volume and produce accurate aggregates?
+          zh:
+            - 设计一个聚合创作者内容收藏事件的系统。如何处理事件流量并生成准确的聚合数据？
+      - name:
+          en: "OA Design 2: category discovery ranking"
+          zh: 线上评估设计二：分类发现排名
+        questions:
+          en:
+            - Design a leaderboard that ranks room inspiration collections by category using saves. How would you keep rankings current and handle ties?
+          zh:
+            - 设计一个按类别展示房间灵感合集收藏排名的榜单。如何保持排名及时更新并处理并列？
+      - name:
+          en: "OA Code 2: concurrent delayed processing queue"
+          zh: 线上评估编程二：并发延迟处理队列
+        questions:
+          en:
+            - Implement a thread-safe delayed queue for scheduled thumbnail processing jobs. How would workers wait for jobs and process them when due?
+          zh:
+            - 实现一个用于定时处理缩略图任务的线程安全延迟队列。工作线程如何等待任务并在到期时处理？
+  - id: pinterest-swe-02
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer Phone Screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Grid Connectivity Coding
+          zh: 网格连通性编程
+        questions:
+          en:
+            - Given a 2D grid of 0s and 1s, count the connected groups of 1s using horizontal and vertical adjacency.
+          zh:
+            - 给定一个由 0 和 1 组成的二维网格，按上下左右相邻的规则，计算 1 连通区域的数量。
+  - id: pinterest-swe-03
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer technical interview
+      zh: 软件工程师技术面试
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - "Live coding: two easy-to-medium algorithm problems (exact prompts not recorded)."
+          zh:
+            - 现场手撕 2 道中等偏简单算法题（未记录具体题干）。
+      - name:
+          en: Conversational Board Recommendations
+          zh: 对话式灵感板推荐
+        questions:
+          en:
+            - Design a conversational recommendation bot that helps home renovators discover relevant project ideas.
+          zh:
+            - 设计一个对话式推荐机器人，帮助房屋翻新者发现相关项目灵感。
+      - name:
+          en: Search for Renovation Ideas
+          zh: 翻新灵感搜索
+        questions:
+          en:
+            - Design a search engine for a large collection of home renovation ideas, including how to retrieve relevant results at scale.
+          zh:
+            - 为海量房屋翻新灵感设计搜索引擎，并说明如何大规模检索相关结果。
+      - name:
+          en: Behavioral
+          zh: 行为面试
+        questions:
+          en:
+            - Describe a project you led to launch a new home design discovery feature. What was your role and impact?
+            - Describe a difficult technical issue you debugged in a visual discovery product. How did you find the cause and resolve it?
+            - Describe a disagreement with teammates about prioritizing a home design discovery feature. How did you handle it?
+          zh:
+            - 请介绍一个你主导上线的家居设计发现功能项目，并说明你的职责和成果。
+            - 请介绍一次你在视觉发现产品中排查疑难技术问题的经历，你如何找到原因并解决？
+            - 请介绍一次你与团队成员在家居设计发现功能优先级上有分歧的经历，你如何处理？
+  - id: pinterest-swe-04
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer: Discovery and Marketplace Systems"
+      zh: 软件工程师：发现与市场系统
+    rounds:
+      - name:
+          en: "Onsite: Collection Comparison"
+          zh: 现场面试：集合比较
+        questions:
+          en:
+            - Given two integer collections, determine whether they contain the same elements regardless of order.
+          zh:
+            - 给定两个整数集合，判断它们是否包含相同元素，且不考虑顺序。
+      - name:
+          en: "Coding: Promotion Analytics and Inventory"
+          zh: 编程面试：推广分析与库存
+        questions:
+          en:
+            - Scan event logs to find the top k promoted pins, then implement impression ingestion over a sliding time window.
+          zh:
+            - 扫描事件日志找出排名前 k 的推广图钉，并实现滑动时间窗口内的曝光数据写入。
+      - name:
+          en: "Coding: Character Availability"
+          zh: 编程面试：字符可用性
+        questions:
+          en:
+            - Given source and target strings, determine whether the target can be formed using characters from the source.
+          zh:
+            - 给定源字符串和目标字符串，判断能否使用源字符串中的字符组成目标字符串。
+      - name:
+          en: "System Design: Related Pin Suggestions"
+          zh: 系统设计：相关图钉推荐
+        questions:
+          en:
+            - Design a real-time system that suggests related pins as a user enters a search query, using a predefined query catalog.
+          zh:
+            - 设计一个实时系统，根据用户输入的搜索词，从预定义的查询目录中推荐相关图钉。
+      - name:
+          en: "System Design: Creator Catalog Editing"
+          zh: 系统设计：创作者目录编辑
+        questions:
+          en:
+            - Design a system that lets creators update catalog entries individually or in bulk.
+          zh:
+            - 设计一个系统，让创作者能够单独或批量更新目录条目。

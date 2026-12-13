@@ -1,0 +1,490 @@
+company:
+  en: OpenAI
+  zh: OpenAI
+slug: openai
+sector:
+  en: AI Research Lab
+  zh: 人工智能研究实验室
+sessions:
+  - id: openai-swe-infra-01
+    role_tag: SWE
+    period: "2026 Q1"
+    title:
+      en: "Software Engineer (Backend / Infra) · Full Loop"
+      zh: "软件工程师（后端 / 基础设施）· 全流程"
+    rounds:
+      - name:
+          en: "Technical screen"
+          zh: "技术初面"
+        questions:
+          en:
+            - "Build a GPU credit ledger that spends the credits closest to expiry first. Can you return the balance at noon if a morning usage event arrives late?"
+          zh:
+            - "写一个 GPU 额度账本，扣费时先用快到期的那笔额度。上午的一条用量记录晚到了，怎么查中午 12 点的余额？"
+      - name:
+          en: "Coding interviews"
+          zh: "编程面试"
+        questions:
+          en:
+            - "Implement a KV store with a TTL per key. On restore, each key should have as much time left as it did when the snapshot was taken."
+            - "Write an evaluator for arithmetic expressions with parentheses and named variables. A variable can refer to another expression."
+          zh:
+            - "实现一个能给每个键单独设 TTL 的 KV 存储。从快照恢复时，每个键的剩余有效期要和拍快照那一刻一样。"
+            - "写一个带括号和变量的算术表达式求值器，变量的值也可以是表达式。"
+      - name:
+          en: "System design"
+          zh: "系统设计"
+        questions:
+          en:
+            - "Design a multi-tenant LLM gateway for both interactive chat and batch jobs. How do you keep one customer's batch run from slowing down everyone else's chats?"
+          zh:
+            - "设计一个多租户大模型网关，同时接对话和批处理请求。一个客户突然跑大批量任务，怎么保证其他人的对话不卡？"
+      - name:
+          en: "Hiring manager"
+          zh: "主管面"
+        questions:
+          en:
+            - "Tell me about a time you and the team running your service disagreed on whether it was ready to ship. How did you settle it?"
+          zh:
+            - "讲一次你和负责运维的同事对服务能不能上线意见不一致的经历，最后怎么定的？"
+  - id: openai-ml-inference-01
+    role_tag: AI/ML
+    period: "2025 Q4"
+    title:
+      en: "AI/ML Engineer · Inference and Evaluation Loop"
+      zh: "机器学习工程师 · 推理与评测面试"
+    rounds:
+      - name:
+          en: "Model serving"
+          zh: "推理服务"
+        questions:
+          en:
+            - "Short chats and long documents share a GPU pool. How do you decide which requests to batch together when the KV cache is almost full?"
+            - "After a scheduler change, time to first token doubled at p95 but tokens per second stayed flat. What would you trace?"
+          zh:
+            - "短对话和长文档共用一批 GPU，KV Cache 快满的时候，下一批请求怎么选？"
+            - "换了调度策略后，首个 token 的 P95 延迟翻了一倍，每秒生成的 token 数却没变。你从哪儿开始查？"
+      - name:
+          en: "Retrieval and evaluation"
+          zh: "检索与评测"
+        questions:
+          en:
+            - "Our RAG assistant cites real documents for claims they don't support. How would you test whether retrieval or generation is responsible?"
+            - "Some questions have no answer in the corpus. How would you measure whether the model knows when to abstain?"
+          zh:
+            - "RAG 助手引用的文档确实存在，里面却找不到回答的依据。怎么判断是检索出了问题，还是模型在编？"
+            - "有些问题在知识库里根本没有答案。怎么评估模型能否分清哪些该答、哪些该拒答？"
+      - name:
+          en: "Team interview"
+          zh: "团队面"
+        questions:
+          en:
+            - "When did you flag a safety regression that the usual launch checks missed? What did you personally do before the next release?"
+          zh:
+            - "讲一次常规上线检查没发现、但你注意到的模型安全问题。下次发版前你具体做了什么？"
+  - id: openai-frontend-product-01
+    role_tag: Frontend
+    period: "2025 Q3"
+    title:
+      en: "Product Engineer (Frontend) · Phone Screen + Onsite"
+      zh: "产品研发工程师（前端）· 电话面 + 现场面"
+    rounds:
+      - name:
+          en: "Phone screen (~45 min)"
+          zh: "电话面（约 45 分钟）"
+        questions:
+          en:
+            - "A long Markdown answer makes the chat UI stutter as tokens stream in. How would you find and cut the work done per token?"
+            - "How should the view behave if I scroll up to read an earlier message while the reply is still coming in?"
+          zh:
+            - "流式输出 Markdown 时，回复越长，聊天页面越卡。怎么定位并减少每个 token 触发的渲染开销？"
+            - "回复还没生成完，我往上翻看之前的消息，这时候页面应该怎么滚动？"
+      - name:
+          en: "Onsite · Frontend architecture"
+          zh: "现场面 · 前端架构"
+        questions:
+          en:
+            - "Design a shared prompt editor. How do you sync local edits when two people reconnect with changes to the same paragraph?"
+            - "The run API times out after I click Submit. How can I retry without losing my draft or starting a second run?"
+          zh:
+            - "设计一个多人协作的提示词编辑器。两个人离线时都改了同一段，重新连上后怎么同步？"
+            - "点提交后运行接口超时了，怎么让用户重试，既保住草稿又避免重复执行？"
+  - id: openai-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineer phone screen: memory allocation"
+      zh: 软件工程师电话面试：内存分配
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Implement a memory allocator with allocator(size), malloc(size), and free(pointer). Return whether free succeeds, and improve on a linear time allocation approach.
+          zh:
+            - 实现一个内存分配器，支持 allocator(size)、malloc(size) 和 free(pointer)。free 返回操作是否成功，并将线性时间的分配方案优化到更优。
+  - id: openai-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering interview focused on vectorized numerical routines
+      zh: 软件工程面试：向量化数值计算
+    rounds:
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - "Live coding: two easy-to-medium algorithm problems (exact prompts not recorded)."
+          zh:
+            - 现场手撕 2 道中等偏简单算法题（未记录具体题干）。
+      - name:
+          en: Vectorized numerical coding
+          zh: 向量化数值编程
+        questions:
+          en:
+            - Implement a numerical routine for ranking research paper vectors using arrays and basic math; prioritize accuracy, vectorized performance, and edge cases.
+          zh:
+            - 用数组和基础数学运算实现研究论文向量排序数值例程；兼顾准确性、向量化性能和边界情况。
+  - id: openai-swe-03
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software engineering interview on GPU credit allocation and team messaging architecture
+      zh: 软件工程面试：GPU额度分配与团队消息系统架构
+    rounds:
+      - name:
+          en: "Coding: allocate GPU credits across model training jobs"
+          zh: 编程：为模型训练任务分配GPU额度
+        questions:
+          en:
+            - Design an algorithm to allocate limited GPU credits across model training jobs while meeting their resource needs.
+          zh:
+            - 设计一种算法，在满足模型训练任务资源需求的同时分配有限的GPU额度。
+      - name:
+          en: "System design: team messaging for research collaboration"
+          zh: 系统设计：面向研究协作的团队消息系统
+        questions:
+          en:
+            - Design a scalable, secure, and reliable messaging system for AI research teams, covering direct messages, channel management, and message management.
+          zh:
+            - 为人工智能研究团队设计可扩展、安全且可靠的消息系统，涵盖私信、频道管理和消息管理。
+  - id: openai-swe-04
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Full-stack interview focused on refactoring an AI evaluation dashboard
+      zh: 全栈面试：重构人工智能评测仪表盘
+    rounds:
+      - name:
+          en: "Coding: refactor an AI evaluation dashboard"
+          zh: 编程：重构人工智能评测仪表盘
+        questions:
+          en:
+            - Refactor code that processes AI evaluation results to improve readability, efficiency, or maintainability while preserving its behavior. What tests would verify that the refactored code returns the same outputs?
+          zh:
+            - 重构处理人工智能评测结果的代码，提升可读性、效率或可维护性，同时保持原有行为。编写哪些测试来验证重构后的代码输出一致？
+  - id: openai-swe-05
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer phone screen on API usage metering and data consistency
+      zh: 软件工程师电话初筛：API 用量计量与数据一致性
+    rounds:
+      - name:
+          en: "Phone screen: API usage and model metadata"
+          zh: 电话初筛：API 用量与模型元数据
+        questions:
+          en:
+            - How would you design a scalable architecture to meter API usage and calculate customer charges reliably?
+            - How would you maintain data consistency in a key-value store that holds model deployment metadata?
+          zh:
+            - 你会如何设计可扩展的架构，可靠地计量 API 用量并计算客户费用？
+            - 如何保证存储模型部署元数据的键值存储中的数据一致性？
+  - id: openai-swe-06
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer System Design
+      zh: 软件工程师系统设计
+    rounds:
+      - name:
+          en: Video Generation Scheduling
+          zh: 视频生成调度
+        questions:
+          en:
+            - Design a video rendering system that schedules client jobs across a variable-capacity, preemptible external GPU pool. Each worker can render one video at a time; how would you handle scheduling, worker lifecycle, and failures?
+          zh:
+            - 设计一个视频渲染系统，将客户端任务调度到容量变化且可抢占的外部 GPU 池。每个工作进程一次只能渲染一个视频；你会如何处理调度、工作进程生命周期和故障？
+  - id: openai-swe-07
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineering Interview
+      zh: 软件工程面试
+    rounds:
+      - name:
+          en: Onsite
+          zh: 现场面试
+        questions:
+          en:
+            - Model how an infection spreads through a contact network and determine which nodes become infected.
+          zh:
+            - 建模感染如何在接触网络中传播，并判断哪些节点会被感染。
+      - name:
+          en: Interview
+          zh: 面试
+        questions:
+          en:
+            - Design a billing system for metering AI API usage and charging customers accurately.
+          zh:
+            - 设计一套 AI API 计费系统，准确统计用量并向客户收费。
+  - id: openai-swe-08
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer interview focused on coding
+      zh: 软件工程师编码面试
+    rounds:
+      - name:
+          en: Onsite coding
+          zh: 现场编码
+        questions:
+          en:
+            - Given a list of integers, find the maximum product of a contiguous subarray, handling negative numbers and zeros efficiently.
+          zh:
+            - 给定一个整数列表，求乘积最大的连续子数组，并高效处理负数和零。
+  - id: openai-swe-09
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering coding interview
+      zh: 软件工程编程面试
+    rounds:
+      - name:
+          en: Incremental IP address parsing
+          zh: 增量式 IP 地址解析
+        questions:
+          en:
+            - Parse an IP address through a sequence of incremental parts, handling each part as it arrives.
+          zh:
+            - 按顺序接收 IP 地址的多个片段并逐步解析，处理每个片段到达时的状态。
+  - id: openai-swe-10
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering technical interview
+      zh: 软件工程技术面试
+    rounds:
+      - name:
+          en: "Coding: Grid infection simulation"
+          zh: 编程：网格感染模拟
+        questions:
+          en:
+            - Given a grid of infected and healthy cells, how many days of simultaneous spread to all 8 neighboring cells are needed to reach a stable state?
+            - Add immune cells that never become infected. How many days pass before no new infections occur?
+            - Now each infected cell recovers after D days and becomes immune. How would you simulate the spread and recovery to find when the grid stabilizes?
+            - How would you compute the spread on a grid too large to fit in memory on one machine?
+          zh:
+            - 给定由感染和健康细胞组成的网格，每天同时向 8 个相邻方向传播，达到稳定状态需要多少天？
+            - 加入永远不会感染的免疫细胞后，多久才不会再出现新感染？
+            - 现在每个感染细胞会在 D 天后康复并获得免疫力。如何模拟传播与康复，求出网格稳定所需时间？
+            - 如果网格太大，无法装入单机内存，如何计算感染传播？
+      - name:
+          en: "System design: Online strategy game platform"
+          zh: 系统设计：在线策略游戏平台
+        questions:
+          en:
+            - Design an online strategy game platform. Cover player matching and invitations, validated move submission and broadcast, and accurate distributed turn clocks with reconnects and timeouts.
+            - Design billing for an AI model platform. Cover payment processing, risk checks, order states, an auditable ledger, reconciliation, refunds, idempotent retries, and provider webhooks.
+            - Design a collaborative workspace for AI research teams. Cover channels and permissions, message storage and search, presence, multi-device sync, offline catch-up, ordering, and scale.
+            - Design a model training and deployment pipeline. Cover triggers, worker scheduling and isolation, caching, artifact storage, rollback, secrets, observability, and reliability.
+            - Design an event webhook platform for AI tools. Cover subscriptions, signed delivery, retries and dead-letter handling, idempotency, replay, rate limits, and throughput.
+          zh:
+            - 设计一个在线策略游戏平台，涵盖玩家匹配与邀请、经过验证的行动提交与广播，以及支持重连和超时处理的准确分布式回合计时。
+            - 为 AI 模型平台设计计费系统，涵盖支付处理、风险检查、订单状态、可审计账本、对账、退款、幂等重试和支付服务商 Webhook。
+            - 为 AI 研究团队设计协作工作空间，涵盖频道与权限、消息存储和搜索、在线状态、多设备同步、离线补取、消息顺序与扩展能力。
+            - 设计模型训练与部署流水线，涵盖触发器、工作节点调度与隔离、缓存、制品存储、回滚、密钥、可观测性和可靠性。
+            - 为 AI 工具设计事件 Webhook 平台，涵盖订阅、签名投递、重试与死信处理、幂等性、重放、速率限制和吞吐能力。
+  - id: openai-swe-11
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software Engineer phone screen: coding and payment infrastructure"
+      zh: 软件工程师电话面试：编程与支付基础设施
+    rounds:
+      - name:
+          en: Research collaboration history coding
+          zh: 研究协作关系历史编程
+        questions:
+          en:
+            - Implement a research collaboration graph with follow and unfollow operations, plus snapshot queries that determine whether one researcher followed another at a given snapshot.
+          zh:
+            - 实现研究协作关系图，支持关注、取消关注和快照查询，判断一位研究人员在指定快照时是否关注另一位。
+      - name:
+          en: Compute service payment design
+          zh: 计算服务支付系统设计
+        questions:
+          en:
+            - Design a payment system for compute service usage that can hold funds, batch process them, and charge customers. Explain the main components and how they coordinate.
+          zh:
+            - 为计算服务用量设计支付系统，支持暂扣资金、批量处理和向客户收费。说明主要组件及其协作方式。
+  - id: openai-ml-01
+    role_tag: AI/ML
+    period: 2025 Q4
+    title:
+      en: Machine learning engineering and assistant experience
+      zh: 机器学习工程与助手体验
+    rounds:
+      - name:
+          en: Machine learning coding and assistant design
+          zh: 机器学习编程与助手设计
+        questions:
+          en:
+            - Debug a PyTorch transformer that produces inconsistent outputs, then modify its attention layer to support longer code context. How would you isolate the bug and validate the change?
+            - Design an experience for a coding assistant that cannot confidently answer a question about an unfamiliar library. How should it communicate uncertainty and help users proceed?
+          zh:
+            - 调试一个输出不一致的 PyTorch Transformer，并修改其注意力层以支持更长的代码上下文。你会如何定位问题并验证修改？
+            - 为无法有把握回答陌生库相关问题的编程助手设计交互体验。它应如何表达不确定性并帮助用户继续解决问题？
+  - id: openai-swe-12
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer system architecture
+      zh: 软件工程师系统架构设计
+    rounds:
+      - name:
+          en: Model serving architecture
+          zh: 模型服务架构设计
+        questions:
+          en:
+            - Design a system to serve model inference requests at scale. Explain your architecture and defend the tradeoffs in reliability, latency, and capacity.
+          zh:
+            - 设计一个可大规模处理模型推理请求的服务系统。说明架构，并阐述在可靠性、延迟和容量方面的取舍。
+  - id: openai-swe-13
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software engineering interview: map serialization and AI safety"
+      zh: 软件工程面试：地图序列化与人工智能安全
+    rounds:
+      - name:
+          en: "Phone coding: terrain map encoding"
+          zh: 电话编程：地形地图编码
+        questions:
+          en:
+            - Design serialize and deserialize methods for a 2D character grid containing empty cells and terrain.
+          zh:
+            - 为包含空地和地形的二维字符网格设计序列化与反序列化方法。
+      - name:
+          en: "Voice interview: AI deployment and workforce impact"
+          zh: 语音面试：人工智能部署与就业影响
+        questions:
+          en:
+            - How should an AI lab weigh safety against deployment speed, including effects on jobs and the wider economy?
+          zh:
+            - 人工智能实验室应如何权衡安全与部署速度，并考虑对就业和整体经济的影响？
+  - id: openai-swe-14
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer phone screen
+      zh: 软件工程师电话面试
+    rounds:
+      - name:
+          en: Subscription data structures and ranking
+          zh: 订阅数据结构与排序
+        questions:
+          en:
+            - Implement subscribe and unsubscribe operations for an AI model directory, support checking subscription status at a past snapshot, and recommend the top K publishers ranked by the number of publishers each user subscribes to.
+          zh:
+            - 为 AI 模型目录实现订阅和取消订阅操作，支持查询历史快照中的订阅状态，并按用户订阅的发布者数量推荐排名前 K 的发布者。
+      - name:
+          en: AI API usage billing system design
+          zh: AI API 用量计费系统设计
+        questions:
+          en:
+            - Design a system to meter AI API usage and bill customers accurately.
+          zh:
+            - 设计一个准确统计 AI API 用量并向客户计费的系统。
+  - id: openai-ml-02
+    role_tag: AI/ML
+    period: 2026 Q1
+    title:
+      en: "AI Engineer: Transformer Debugging and KV Cache"
+      zh: 人工智能工程师：Transformer 调试与 KV Cache
+    rounds:
+      - name:
+          en: Transformer Debugging and KV Cache
+          zh: Transformer 调试与 KV Cache
+        questions:
+          en:
+            - Debug a transformer inference pipeline that returns inconsistent outputs when reusing a KV cache across batched requests. Identify the likely cache management issue and how you would verify it.
+          zh:
+            - 调试一个 Transformer 推理流程：跨批次请求复用 KV cache 后，输出结果不一致。请定位可能的缓存管理问题，并说明如何验证。
+  - id: openai-swe-15
+    role_tag: SWE
+    period: 2025 Q1
+    title:
+      en: Product Manager interview on product design and pricing strategy
+      zh: 产品经理面试：产品设计与定价策略
+    rounds:
+      - name:
+          en: Product design for a new AI tool
+          zh: 新型人工智能工具的产品设计
+        questions:
+          en:
+            - Design an AI tool that helps people communicate with plants. Define its target users, core experience, and go-to-market strategy.
+          zh:
+            - 设计一款帮助人们与植物交流的人工智能工具。请明确目标用户、核心体验和上市策略。
+      - name:
+          en: Premium tier strategy for AI tutoring
+          zh: 人工智能辅导产品的高级订阅策略
+        questions:
+          en:
+            - How would you introduce a higher-priced tier for an AI tutoring product that already has free and standard paid plans?
+          zh:
+            - 一款人工智能辅导产品已有免费版和标准付费版，你会如何推出更高价的订阅层级？
+  - id: openai-data-01
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Data Scientist experiment analysis and data processing
+      zh: 数据科学家实验分析与数据处理
+    rounds:
+      - name:
+          en: Take-home subscription experiment analysis
+          zh: 订阅实验分析笔试
+        questions:
+          en:
+            - Which subscription metrics would you use to evaluate an experiment offering trial access to a paid AI assistant, and how would you interpret the tradeoffs between them?
+          zh:
+            - 评估向免费用户开放付费 AI 助手试用的实验时，你会选哪些订阅指标，如何解释它们之间的权衡？
+      - name:
+          en: "Technical interview: experiment review and data processing"
+          zh: 技术面试：实验复盘与数据处理
+        questions:
+          en:
+            - How would you model subscription events for an AI writing service when a customer subscribes, cancels, then subscribes again, so experiment metrics handle repeat lifecycles correctly?
+            - Review a simple Python workflow that assigns users to an experiment and delivers a trial offer for an AI coding tool. What would you change to make assignment and offer delivery more reliable?
+          zh:
+            - 面向 AI 写作服务，用户订阅、取消后再次订阅时，你会如何建模订阅事件，确保实验指标正确处理重复生命周期？
+            - 检查一个为 AI 编程工具分配实验组并发放试用优惠的简单 Python 流程。你会如何改进，提升分组和优惠发放的可靠性？
+  - id: openai-swe-16
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software engineering: graph and search algorithms"
+      zh: 软件工程：图与搜索算法
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Model a many-to-many message passing system as a tree, and find a route that delivers the message to every participant.
+            - Design an algorithm to fill a 50x50 crossword with 100 word slots using a dictionary of 1 million words; find any valid fill.
+          zh:
+            - 将多对多消息传递系统建模为树，并找出一条能将消息传递给所有参与者的路径。
+            - 设计算法，使用包含 100 万个词条的词典填满有 100 个词槽的 50×50 填字游戏棋盘，找到任意一种有效填法。

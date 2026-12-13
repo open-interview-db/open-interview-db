@@ -1,0 +1,56 @@
+company:
+  en: JPMorgan Chase
+  zh: 摩根大通
+slug: jpmorgan-chase
+sector:
+  en: Investment & Commercial Banking
+  zh: 投资与商业银行
+sessions:
+  - id: jpmorgan-chase-data-01
+    role_tag: Data
+    period: 2024 Q3
+    title:
+      en: Data Scientist behavioral interview
+      zh: 数据科学家行为面试
+    rounds:
+      - name:
+          en: HireVue behavioral interview
+          zh: HireVue 行为面试
+        questions:
+          en:
+            - A manager asks you to analyze a banking dataset using a method you have not used before. How would you learn what you need and deliver the analysis?
+            - Your team disagrees on how to measure the success of a new digital banking feature. How would you work with them to choose an approach and meet the goal?
+          zh:
+            - 经理要求你用一种不熟悉的方法分析银行数据。你会如何补足所需知识并完成分析？
+            - 团队成员对如何衡量一项新数字银行功能的成效意见不一。你会如何与团队协作，选定方法并达成目标？
+  - id: jpmorgan-chase-data-02
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: "Data science interview: SQL, probability, and machine learning"
+      zh: 数据科学面试：SQL、概率与机器学习
+    rounds:
+      - name:
+          en: SQL screen
+          zh: SQL 筛选
+        questions:
+          en:
+            - Use a SQL window function to analyze account transaction data.
+          zh:
+            - 使用 SQL 窗口函数分析账户交易数据。
+      - name:
+          en: "Technical screen: probability and credit risk"
+          zh: 技术筛选：概率与信用风险
+        questions:
+          en:
+            - A risk flag is associated with a group of loan applications. Given that an application has the flag, how would you calculate the probability that it defaults using conditional probability?
+          zh:
+            - 一组贷款申请带有风险标记。已知申请带有该标记，如何用条件概率计算其违约概率？
+      - name:
+          en: "Final: machine learning for financial documents"
+          zh: 终面：金融文档机器学习
+        questions:
+          en:
+            - How would you use neural networks and NLP to extract information from financial documents?
+          zh:
+            - 如何使用神经网络和自然语言处理从金融文档中提取信息？

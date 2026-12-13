@@ -1,0 +1,59 @@
+company:
+  en: Perplexity
+  zh: Perplexity
+slug: perplexity
+sector:
+  en: AI Search
+  zh: AI 搜索
+sessions:
+  - id: perplexity-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer phone screen focused on text processing
+      zh: 软件工程师电话初筛，重点考察文本处理
+    rounds:
+      - name:
+          en: "Phone screen: search text processing"
+          zh: 电话初筛：搜索文本处理
+        questions:
+          en:
+            - Given a search query and a vocabulary of stop words, return the text before the first occurrence of any stop word, or the full query if none appears.
+            - Implement a Python generator that reads an oversized search document in chunks and yields each chunk.
+          zh:
+            - 给定搜索查询和停用词词表，返回第一个停用词之前的文本；若未出现停用词，则返回完整查询。
+            - 实现一个 Python 生成器，分块读取超大的搜索文档并逐块产出。
+  - id: perplexity-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering phone screen focused on dependency-aware search indexing jobs
+      zh: 侧重依赖管理的搜索索引任务的软件工程电话初筛
+    rounds:
+      - name:
+          en: Search indexing workflow coding
+          zh: 搜索索引工作流编程
+        questions:
+          en:
+            - Implement add, retrieve, and status update operations for search index refresh jobs, preserving existing behavior.
+            - "Add job dependencies: block a new job until all prerequisites succeed; on status updates, propagate success to unblock dependent jobs and failure to fail them."
+          zh:
+            - 为搜索索引刷新任务实现添加、查询和状态更新操作，并保持已有行为。
+            - 加入任务依赖：所有前置任务成功后才能解除新任务的阻塞；状态更新时，成功应解除依赖任务的阻塞，失败应使依赖任务失败。
+  - id: perplexity-swe-03
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering online assessment
+      zh: 软件工程在线测评
+    rounds:
+      - name:
+          en: "Online assessment: temporal search configuration store"
+          zh: 在线测评：搜索配置的时间存储
+        questions:
+          en:
+            - Implement a search configuration store with timestamped set, get, and delete operations that support queries at a specified time or across a time range.
+            - Add a restore operation that rolls the configuration store back to the state visible at a specified timestamp.
+          zh:
+            - 实现搜索配置存储，支持带时间戳的设置、读取和删除操作，并能查询指定时点或时间范围内的状态。
+            - 添加恢复操作，将配置存储回滚到指定时间戳时可见的状态。

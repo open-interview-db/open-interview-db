@@ -1,0 +1,222 @@
+company:
+  en: Bloomberg
+  zh: 彭博
+slug: bloomberg
+sector:
+  en: Financial Data & Media
+  zh: 金融数据与媒体
+sessions:
+  - id: bloomberg-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer interview focused on combinatorial scheduling
+      zh: 软件工程师面试：组合调度
+    rounds:
+      - name:
+          en: Pairwise coverage scheduling
+          zh: 两两覆盖调度
+        questions:
+          en:
+            - Schedule n financial data providers across rounds so every provider is paired with every other provider exactly once, with no provider appearing in multiple pairs in a round. Output all valid schedules, including when n is odd.
+          zh:
+            - 安排 n 家金融数据供应商分轮配对，使每家都恰好与其他每家配对一次，且每轮每家最多参与一对。输出所有可行的日程，包括 n 为奇数的情况。
+  - id: bloomberg-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering interview
+      zh: 软件工程面试
+    rounds:
+      - name:
+          en: Project discussion and coding
+          zh: 项目讨论与编程
+        questions:
+          en:
+            - Introduce yourself and describe a project involving financial data or media systems, including your specific contributions.
+            - Why do you want to work at Bloomberg?
+            - Given a string of brackets, determine whether they are balanced and correctly nested. How would you optimize your solution, and what is its runtime?
+          zh:
+            - 请介绍自己，并讲述一个涉及金融数据或媒体系统的项目，以及你在其中的具体贡献。
+            - 你为什么想加入彭博？
+            - 给定一个由括号组成的字符串，判断括号是否配对且嵌套顺序正确。如何优化解法，时间复杂度是多少？
+  - id: bloomberg-swe-03
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering system design
+      zh: 软件工程系统设计
+    rounds:
+      - name:
+          en: "System design: real-time financial news analytics"
+          zh: 系统设计：实时金融资讯分析
+        questions:
+          en:
+            - Design a platform that ingests financial news and public company updates, aggregates mentions over configurable time windows with 10–30 minute visualization delays, and supports subscriptions, keyword search, and traffic spikes. Explain storage choices for raw and aggregated data.
+          zh:
+            - 设计一个平台，接入财经新闻和公司公开动态，按可配置时间窗口汇总提及次数，允许图表延迟 10–30 分钟，并支持订阅、关键词搜索和流量突增。说明原始数据与汇总数据的存储方案。
+  - id: bloomberg-swe-04
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineering Algorithm Interview
+      zh: 软件工程算法面试
+    rounds:
+      - name:
+          en: Transaction Validation Coding
+          zh: 交易校验编程
+        questions:
+          en:
+            - Given transactions with a user, timestamp, amount, and city, identify every invalid transaction. A transaction is invalid if the same user has another transaction within 60 minutes in a different city, or if its amount exceeds $1,000.
+          zh:
+            - 给定包含用户、时间戳、金额和城市的交易，找出所有无效交易。同一用户在 60 分钟内于不同城市发生交易，或单笔金额超过 1,000 美元，该交易即为无效。
+  - id: bloomberg-swe-05
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer Technical Interview
+      zh: 软件工程师技术面试
+    rounds:
+      - name:
+          en: Grid Pattern Detection
+          zh: 网格模式检测
+        questions:
+          en:
+            - Given a grid of characters, count the positions that form a scoring pattern of four matching characters horizontally, vertically, or diagonally.
+          zh:
+            - 给定一个字符网格，统计横向、纵向或对角线方向上由四个相同字符组成的得分位置。
+  - id: bloomberg-swe-06
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering coding interview
+      zh: 软件工程编程面试
+    rounds:
+      - name:
+          en: String compression
+          zh: 字符串压缩
+        questions:
+          en:
+            - Compress consecutive identical characters in a string by writing each character followed by its count. How can you optimize the implementation, including for strings containing many ASCII characters?
+          zh:
+            - 将字符串中连续相同的字符压缩为字符后接出现次数。如何优化实现，包括处理包含多种 ASCII 字符的字符串？
+  - id: bloomberg-swe-07
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software engineering interview: project communication and coding"
+      zh: 软件工程面试：项目沟通与编程
+    rounds:
+      - name:
+          en: "Technical screen: market data projects and linked lists"
+          zh: 技术初筛：市场数据项目与链表
+        questions:
+          en:
+            - Describe a project that improved how financial data is processed, and explain your design clearly.
+            - Solve a LeetCode variant of the Earliest Ear problem.
+            - Rearrange a linked list by separating nodes at even and odd positions, then connect the two lists.
+          zh:
+            - 介绍一个改进金融数据处理方式的项目，并清晰说明你的设计。
+            - 解决一道 Earliest Ear 问题的 LeetCode 变体。
+            - 将链表中偶数位置和奇数位置的节点分开，再连接两个链表。
+  - id: bloomberg-swe-08
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer technical interview
+      zh: 软件工程师技术面试
+    rounds:
+      - name:
+          en: Technical interview
+          zh: 技术面试
+        questions:
+          en:
+            - A quote cache has a five-element array, but its initialization loop writes through index five. Why can this cause the program to fail?
+            - Given a linked list and a value, delete every node equal to that value and return the updated head. Handle a null head and pointer updates correctly.
+          zh:
+            - 行情缓存使用长度为 5 的数组，但初始化循环写到了下标 5。为什么这可能导致程序失败？
+            - 给定一个链表和一个值，删除所有值等于该值的节点并返回更新后的头节点。正确处理空链表和指针更新。
+  - id: bloomberg-swe-09
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering technical interview
+      zh: 软件工程技术面试
+    rounds:
+      - name:
+          en: Onsite coding
+          zh: 现场编程
+        questions:
+          en:
+            - Given parent-to-child records describing a tree or forest of market data fields, find the root node with in-degree zero.
+          zh:
+            - 给定描述市场数据字段树或森林的父子记录，找出入度为零的根节点。
+      - name:
+          en: Onsite coding
+          zh: 现场编程
+        questions:
+          en:
+            - Given sorted price boundaries and a list of quote values, count how many values fall in each adjacent interval [boundary[i], boundary[i+1]).
+          zh:
+            - 给定排序后的价格边界和一组报价，将每个报价归入相邻区间 [boundary[i], boundary[i+1])，并统计各区间的数量。
+      - name:
+          en: Onsite coding
+          zh: 现场编程
+        questions:
+          en:
+            - Solve the Welsh alphabet coding problem.
+          zh:
+            - 解决 Welsh alphabet 字母表编程题。
+      - name:
+          en: System design
+          zh: 系统设计
+        questions:
+          en:
+            - Describe the design of a market data platform project you have worked on.
+          zh:
+            - 介绍你参与过的市场数据平台项目设计。
+  - id: bloomberg-swe-10
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering technical interview
+      zh: 软件工程技术面试
+    rounds:
+      - name:
+          en: "Technical interview: count data records in a spatial grid"
+          zh: 技术面试：统计空间网格中的数据记录
+        questions:
+          en:
+            - Use a region query API that reports whether a rectangular area contains any market data records to count all records in a two-dimensional grid. How would you divide the search to minimize API calls?
+          zh:
+            - 使用区域查询接口判断一个矩形区域内是否包含市场数据记录，统计二维网格中的全部记录。你会如何划分搜索区域以尽量减少接口调用？
+  - id: bloomberg-swe-11
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer coding interview
+      zh: 软件工程师编程面试
+    rounds:
+      - name:
+          en: Phone coding interview
+          zh: 电话编程面试
+        questions:
+          en:
+            - Design a data structure that supports insertion, deletion, and querying the current top K frequent elements.
+          zh:
+            - 设计一个支持插入、删除和查询当前 Top K 高频元素的数据结构。
+  - id: bloomberg-swe-12
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer: graph connectivity"
+      zh: 软件工程师：图连通性
+    rounds:
+      - name:
+          en: "Coding: directed code relationships"
+          zh: 编程：有向代码关系
+        questions:
+          en:
+            - Given a directed graph of code relationships, return an array where each element is the number of other codes reachable from that code.
+          zh:
+            - 给定代码关系构成的有向图，返回一个数组，其中每个元素表示从对应代码可达的其他代码数量。

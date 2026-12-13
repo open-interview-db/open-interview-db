@@ -1,0 +1,61 @@
+company:
+  en: Nvidia
+  zh: 英伟达
+slug: nvidia
+sector:
+  en: Semiconductors & AI Computing
+  zh: 芯片与 AI 算力
+sessions:
+  - id: nvidia-swe-01
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software engineering: string grouping and packed memory allocation"
+      zh: 软件工程：字符串分组与紧凑内存分配
+    rounds:
+      - name:
+          en: String grouping
+          zh: 字符串分组
+        questions:
+          en:
+            - Group strings that are anagrams of each other; return the groups in any order.
+          zh:
+            - 将互为字母异位词的字符串分组，分组顺序不限。
+      - name:
+          en: Packed memory allocation
+          zh: 紧凑内存分配
+        questions:
+          en:
+            - Design allocate() and free() for a memory pool backed by a 32-bit integer array, where each element can hold 64 bits. Find contiguous space without using additional storage.
+          zh:
+            - 为由 32 位整数数组构成的内存池设计 allocate() 和 free()，每个数组元素可存储 64 位数据；分配连续空间且不得使用额外存储。
+  - id: nvidia-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer Coding Interview
+      zh: 软件工程师编程面试
+    rounds:
+      - name:
+          en: Coding Round
+          zh: 编程轮
+        questions:
+          en:
+            - Given a directory tree, use depth-first search to return the full path from the root to every file.
+          zh:
+            - 给定目录树，使用深度优先搜索返回从根节点到每个文件的完整路径。
+  - id: nvidia-swe-03
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "System Software Engineering Intern: String Encoding"
+      zh: 系统软件工程实习生：字符串编码
+    rounds:
+      - name:
+          en: Technical Interview
+          zh: 技术面试
+        questions:
+          en:
+            - Implement encode and decode methods that serialize a list of strings into one string and recover the original list.
+          zh:
+            - 实现 encode 和 decode 方法，将字符串列表编码为一个字符串，并还原原始列表。

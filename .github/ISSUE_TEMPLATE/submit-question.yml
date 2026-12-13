@@ -1,0 +1,80 @@
+name: Submit an interview session
+description: Share one round or a whole interview. / 一轮或整场面试都可以，中文、英文都行。
+title: "[Session] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share the questions you remember in English, Simplified Chinese or both. Use your own words and skip the answers.
+
+        Issues are public. Leave out personal details and confidential material. Please don't copy posts or paywalled content.
+
+        只记得一轮也可以。用中文或英文写下你还记得的题目，不用附答案。
+
+        Issue 是公开的。请用自己的话写，别贴个人信息、保密材料、帖子原文或付费内容。
+  - type: input
+    id: company
+    attributes:
+      label: Company or industry group / 公司或行业分类
+      placeholder: Example Pay
+    validations:
+      required: true
+  - type: dropdown
+    id: role_tag
+    attributes:
+      label: Role / 岗位
+      options:
+        - SWE
+        - AI/ML
+        - Frontend
+        - Data
+        - PM
+        - Behavioral
+        - Consulting
+        - Finance
+        - Sales
+        - HR
+    validations:
+      required: true
+  - type: dropdown
+    id: period
+    attributes:
+      label: Interview period / 面试时间
+      options:
+        - "2026 Q4"
+        - "2026 Q3"
+        - "2026 Q2"
+        - "2026 Q1"
+        - "2025 Q4"
+        - "2025 Q3"
+        - "2025 Q2"
+        - "2025 Q1"
+        - "2024 Q4"
+        - "2024 Q3"
+        - "2024 Q2"
+        - "2024 Q1"
+        - "2025-2026"
+        - "2024-2026"
+    validations:
+      required: true
+  - type: textarea
+    id: rounds
+    attributes:
+      label: Rounds and questions / 每轮的面试题
+      description: |
+        List rounds in order. Write each question on one line in one or two sentences. The limit is 300 characters in English or 160 in Chinese.
+
+        按面试顺序写，每题一行，用一两句话说清楚。中文最多 160 个字，英文最多 300 个字符。
+      placeholder: |
+        Round 1 · Technical screen / 第一轮 · 技术初面
+        A customer retries a payment after a timeout. How would you prevent a second charge?
+        用户付款超时后重试，怎么避免重复扣款？
+    validations:
+      required: true
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Rights / 授权
+      options:
+        - label: I wrote this submission, removed personal details and left out confidential material, including anything covered by an NDA. I license it under CC BY 4.0 and confirm I have the right to do so. / 我确认内容为原创，已去掉个人信息，不含任何保密内容（包括受保密协议约束的材料）。我有权分享并同意按 CC BY 4.0 授权。
+          required: true

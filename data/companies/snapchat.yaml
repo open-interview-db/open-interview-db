@@ -1,0 +1,287 @@
+company:
+  en: Snap
+  zh: Snap
+slug: snapchat
+sector:
+  en: Social Media
+  zh: 社交媒体
+sessions:
+  - id: snapchat-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer coding and object-oriented design
+      zh: 软件工程师编程与面向对象设计
+    rounds:
+      - name:
+          en: Project deep dive and coding
+          zh: 项目介绍与编程
+        questions:
+          en:
+            - Implement a custom list without built-in collections, then build an iterator for it and add a map operation that applies a function to each element.
+          zh:
+            - 不使用内置集合实现自定义列表，再为其实现迭代器，并添加对每个元素应用函数的映射操作。
+  - id: snapchat-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software engineer interview: maximum island perimeter"
+      zh: 软件工程师面试：最大岛屿周长
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Given a grid of land and water cells, find the maximum perimeter among its connected islands.
+          zh:
+            - 给定由陆地和水域组成的网格，找出所有连通岛屿中的最大周长。
+  - id: snapchat-swe-03
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: L4 software engineer phone screen
+      zh: L4 软件工程师电话面试
+    rounds:
+      - name:
+          en: Behavioral and coding
+          zh: 行为面试与编程
+        questions:
+          en:
+            - Describe a time you influenced your team and led a project.
+            - Given an event sequence where each numbered task has a start (S) and finish (R) event, determine whether every task starts before it finishes. Then, given a count, describe how to count valid sequences.
+          zh:
+            - 请描述一次你影响团队并带领项目的经历。
+            - 给定一组事件序列，每个编号任务包含开始（S）和结束（R）事件，判断每个任务是否都先开始再结束。再给定数量，说明如何统计有效序列。
+  - id: snapchat-swe-04
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer Phone Screen and Virtual Onsite
+      zh: 软件工程师电话筛选与视频现场面试
+    rounds:
+      - name:
+          en: Community trust and creator bundles
+          zh: 社群信任与创作者内容组合
+        questions:
+          en:
+            - Given a directed trust graph for a creator community, find the member accused by more than half of the others. How would you identify that member efficiently?
+            - Given viewer sessions listing the short videos watched together, return the videos most often watched alongside a specified video, sorted by co-occurrence frequency.
+          zh:
+            - 给定创作者社群中的有向信任图，找出被超过半数其他成员指认为不可信的成员。如何高效地确定此人？
+            - 给定记录用户共同观看短视频的会话列表，返回最常与指定视频共同观看的视频，并按共同出现频率排序。
+      - name:
+          en: "Virtual onsite: points on a creator tree"
+          zh: 视频现场面试：创作者关系树上的积分
+        questions:
+          en:
+            - In a creator referral tree, Player 1 starts at the root and moves downward, while Player 2 starts at any node and moves upward. Each node has points; determine the maximum points each player can collect.
+          zh:
+            - 在创作者推荐关系树中，玩家一从根节点开始向下移动，玩家二可从任意节点开始向上移动。每个节点都有积分，求两名玩家各自最多能收集多少积分。
+  - id: snapchat-ml-01
+    role_tag: AI/ML
+    period: 2025 Q4
+    title:
+      en: "Machine Learning Engineer Onsite: ML Fundamentals and Coding"
+      zh: 机器学习工程师现场面试：机器学习基础与编程
+    rounds:
+      - name:
+          en: Project Deep Dive and ML Fundamentals
+          zh: 项目深入讨论与机器学习基础
+        questions:
+          en:
+            - Explain the architecture of a Transformer and how information flows through its components.
+            - Why can gradients vanish or explode during training, and what causes each problem?
+            - Explain how layer normalization works and why it helps stabilize training.
+          zh:
+            - 解释 Transformer 的架构，以及信息如何在各组件间流动。
+            - 训练过程中梯度为什么会消失或爆炸？分别是什么原因导致的？
+            - 解释层归一化的工作原理，以及它如何帮助稳定训练。
+      - name:
+          en: Coding
+          zh: 编程
+        questions:
+          en:
+            - Given a string of lowercase characters, find the length of its longest substring without repeating characters.
+          zh:
+            - 给定一个仅由小写字母组成的字符串，求其中不含重复字符的最长子串长度。
+  - id: snapchat-swe-05
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software Engineer phone screen: geometry algorithms"
+      zh: 软件工程师电话面试：几何算法
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Given an array of 2D points, find the maximum area of a rectangle whose vertices are among the points; its sides need not be parallel to the coordinate axes.
+          zh:
+            - 给定一个二维点数组，求顶点均来自这些点的最大矩形面积；矩形的边不必平行于坐标轴。
+  - id: snapchat-swe-06
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer technical interview
+      zh: 软件工程师技术面试
+    rounds:
+      - name:
+          en: "Coding: Multi-source BFS"
+          zh: 编程：多源广度优先搜索
+        questions:
+          en:
+            - Given a grid-based warehouse floor plan with exits and blocked cells, determine whether every worker can escape or compute the shortest escape time using multi-source BFS.
+          zh:
+            - 给定包含出口和障碍格的仓库网格，使用多源广度优先搜索判断所有工作人员能否逃出，或计算最短逃生时间。
+      - name:
+          en: "Coding: Concurrent rate limiter"
+          zh: 编程：并发限流器
+        questions:
+          en:
+            - Implement a per-account sliding-window rate limiter, then discuss how to handle concurrent requests and race conditions without relying on locks.
+          zh:
+            - 实现按账户限流的滑动窗口限流器，并讨论如何在不依赖锁的情况下处理并发请求和竞态条件。
+      - name:
+          en: "System design: Metrics and alerts"
+          zh: 系统设计：指标与告警
+        questions:
+          en:
+            - Design a platform that collects creator engagement metrics and supports real-time queries, alerting, and offline analysis; explain how you would divide stream and batch processing.
+          zh:
+            - 设计一个采集创作者互动指标的平台，支持实时查询、告警和离线分析；说明如何划分流处理与批处理。
+      - name:
+          en: "System design: Short-video discovery feed"
+          zh: 系统设计：短视频发现信息流
+        questions:
+          en:
+            - Design the backend for a short-video discovery feed with swipe navigation, including how videos are selected, delivered, and refreshed.
+          zh:
+            - 设计短视频发现信息流的后端，支持滑动浏览，并说明视频如何筛选、传输和刷新。
+  - id: snapchat-swe-07
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering phone interview
+      zh: 软件工程电话面试
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话初筛
+        questions:
+          en:
+            - How would you decide what to do when key information is missing?
+            - Implement sine(x) for an input in radians with accuracy to five decimal places, then optimize the implementation and explain how sine is used in practice.
+          zh:
+            - 关键信息缺失时，你会如何做决定？
+            - 实现正弦函数 sin(x)，输入为弧度，结果精确到小数点后五位；然后优化实现，并说明正弦函数的实际用途。
+  - id: snapchat-data-01
+    role_tag: Data
+    period: 2025 Q1
+    title:
+      en: Product data scientist interview
+      zh: 产品数据科学家面试
+    rounds:
+      - name:
+          en: Statistics and machine learning
+          zh: 统计与机器学习
+        questions:
+          en:
+            - How would you build a model to predict which users will engage with a new camera effect, from defining variables through model selection?
+            - What is the logistic function formula?
+            - What does random mean in a random forest?
+          zh:
+            - 如何从定义变量开始，构建预测用户是否会使用新相机特效的模型，并选择合适的模型？
+            - 逻辑函数的公式是什么？
+            - 随机森林中的“随机”指什么？
+      - name:
+          en: Sponsored creator card case
+          zh: 创作者赞助卡片案例
+        questions:
+          en:
+            - How would you evaluate showing a sponsored creator card in the content feed compared with showing no card, and decide whether to launch it?
+            - Define metrics for card engagement, time spent viewing the feed, click efficiency, and accidental clicks. How would you measure each?
+          zh:
+            - 如何评估在内容流中展示创作者赞助卡片与不展示卡片的差异，并决定是否上线？
+            - 请定义卡片互动、内容流浏览时长、点击效率和误点击指标，并说明如何衡量。
+      - name:
+          en: Shared event recap and Python analysis
+          zh: 共享活动回顾与 Python 分析
+        questions:
+          en:
+            - Using pandas, how would you group ephemeral chat engagement events by user, calculate sums and counts, and filter the results?
+            - Should Snap launch shared event recap albums? Evaluate likely adoption, effects on overall app usage duration, and changes in ordinary story posting; how would you test the feature with an A/B experiment?
+          zh:
+            - 使用 pandas，如何按用户对限时聊天互动事件分组，计算总和与计数，并筛选结果？
+            - Snap 是否应上线共享活动回顾相册？请评估潜在使用率、对整体应用使用时长的影响，以及普通故事发布量的变化，并说明如何通过 A/B 实验进行验证。
+  - id: snapchat-swe-08
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer onsite design and coding
+      zh: 软件工程师现场系统设计与编程
+    rounds:
+      - name:
+          en: Creator event shuttle platform design
+          zh: 创作者活动接驳平台设计
+        questions:
+          en:
+            - Design a shuttle booking platform for creators attending live events, including registration, driver availability, passenger matching, maps, and route planning. Describe the data storage, backend architecture, and APIs.
+          zh:
+            - 设计一个面向参加现场活动创作者的接驳预约平台，涵盖注册、司机上线状态、乘客匹配、地图和路线规划。说明数据存储、后端架构和 API 设计。
+      - name:
+          en: Content monitoring metrics and alerting design
+          zh: 内容监控指标与告警系统设计
+        questions:
+          en:
+            - Design a metrics collection and alerting system for creator content delivery. Explain how to store the data and calculate daily active creators from monitoring metrics.
+          zh:
+            - 为创作者内容分发设计指标采集与告警系统。说明如何存储数据，以及如何从监控指标中计算创作者日活。
+      - name:
+          en: Directed graph ordering
+          zh: 有向图拓扑排序
+        questions:
+          en:
+            - Given a directed graph with n vertices and m edges, determine whether a topological ordering exists.
+          zh:
+            - 给定一个含 n 个顶点和 m 条边的有向图，判断是否存在拓扑序。
+  - id: snapchat-ml-02
+    role_tag: AI/ML
+    period: 2026 Q1
+    title:
+      en: Machine Learning and Coding Interviews
+      zh: 机器学习与编程面试
+    rounds:
+      - name:
+          en: "Onsite Coding: Sorted Feed Lookup"
+          zh: 现场编程：有序内容查找
+        questions:
+          en:
+            - Given a non-decreasing array of feed scores and a target score, return its first index or -1 in O(log n), including when scores repeat.
+          zh:
+            - 给定按非递减顺序排列的内容分数和目标分数，请在 O(log n) 时间内返回目标首次出现的索引；若不存在则返回 -1，并处理重复分数。
+      - name:
+          en: "Onsite Coding: Combined Content Scores"
+          zh: 现场编程：内容分数组合
+        questions:
+          en:
+            - Given an integer array of content scores and a target, return all unique quadruplets from distinct indices whose values sum to the target.
+          zh:
+            - 给定内容分数组成的整数数组和目标值，返回所有由不同索引组成且元素之和等于目标值的不重复四元组。
+      - name:
+          en: "ML System Design: Personalized Creator Feed"
+          zh: 机器学习系统设计：个性化创作者内容流
+        questions:
+          en:
+            - Design a system that generates a real-time ranked feed of creator posts for each user.
+          zh:
+            - 设计一个系统，为每位用户实时生成排序后的创作者帖子内容流。
+      - name:
+          en: "Applied ML: Sponsored Creator Ranking"
+          zh: 应用机器学习：创作者推广内容排序
+        questions:
+          en:
+            - Design a modeling solution to rank candidate sponsored creator posts for a social platform.
+          zh:
+            - 为社交平台设计模型，对候选创作者推广内容进行排序。

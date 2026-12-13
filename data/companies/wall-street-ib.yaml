@@ -1,0 +1,60 @@
+company:
+  en: Wall Street IB
+  zh: 华尔街投行
+slug: wall-street-ib
+sector:
+  en: Investment Banking & Private Equity
+  zh: 投资银行与私募股权
+sessions:
+  - id: wall-street-ib-analyst-01
+    role_tag: Finance
+    period: "2025 Q4"
+    title:
+      en: "Investment Banking Analyst · Technical Phone Screen"
+      zh: "投行分析师 · 专业知识电话面"
+    rounds:
+      - name:
+          en: "Accounting and valuation (~30 min)"
+          zh: "会计与估值（约 30 分钟）"
+        questions:
+          en:
+            - "Book and tax depreciation both go up by $10 million. At a 25% tax rate, walk me through all three statements."
+            - "In your DCF, discounted terminal value accounts for 80% of EV. Which assumptions would you challenge first?"
+            - "When you bridge from equity value to EV, would you deduct cash the business needs to operate?"
+            - "A buyer trading at 18 times earnings offers stock for a target at 24 times earnings. With no synergies, is the deal accretive or dilutive to EPS?"
+          zh:
+            - "账面折旧和税前可扣除的折旧都增加了 1000 万美元，税率 25%，三张报表各怎么变？"
+            - "你做的 DCF 里，终值的现值占企业价值的 80%，你会先复核哪些假设？"
+            - "从股权价值推到企业价值（EV）时，日常经营必需的现金也要扣掉吗？"
+            - "买方市盈率 18 倍，按 24 倍市盈率全换股收购标的。不考虑协同效应，这笔交易会增厚还是摊薄每股收益？"
+  - id: wall-street-ib-growth-01
+    role_tag: Finance
+    period: "2026 Q1"
+    title:
+      en: "Private Equity Associate · Growth Valuation & Fit"
+      zh: "私募股权投资经理 · 成长股估值与交易复盘"
+    rounds:
+      - name:
+          en: "Investment case"
+          zh: "投资案例"
+        questions:
+          en:
+            - "Which businesses would you be comfortable buying in an LBO? What drives your return if the exit multiple stays flat?"
+            - "A SaaS vendor is growing 60% a year and still has negative EBITDA. How would you put a price on it?"
+            - "Its gross margin fell five points as sales grew. How would you separate a shift in customer mix from rising hosting costs?"
+            - "A profitable peer borrows to buy back shares. What determines whether its EPS goes up?"
+          zh:
+            - "什么样的公司你敢做杠杆收购（LBO）？退出时估值倍数没变，靠什么赚到回报？"
+            - "一家 SaaS 公司收入每年增长 60%，EBITDA 还是负的，你会怎么给它估值？"
+            - "这家公司销售额在涨，毛利率却掉了五个百分点。怎么分清是客户结构变了，还是托管成本涨了？"
+            - "一家已经盈利的同行借钱回购股票，每股收益会不会上升取决于什么？"
+      - name:
+          en: "Deal discussion with a partner"
+          zh: "合伙人面 · 交易复盘"
+        questions:
+          en:
+            - "Pick one deal you worked on in banking and walk me through the price, your role and the biggest risk to the buyer."
+            - "What about that deal made you want to move from advising buyers to investing in companies yourself?"
+          zh:
+            - "挑一笔你在投行做过的交易，讲讲成交价、你负责的部分和买方承担的最大风险。"
+            - "这笔交易里的哪段经历让你想从投行顾问转去做股权投资？"

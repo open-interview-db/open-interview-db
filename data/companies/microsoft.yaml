@@ -1,0 +1,502 @@
+company:
+  en: Microsoft
+  zh: 微软
+slug: microsoft
+sector:
+  en: Software & Cloud
+  zh: 软件与云服务
+sessions:
+  - id: microsoft-swe-cloud-01
+    role_tag: SWE
+    period: "2026 Q1"
+    title:
+      en: "Backend Engineer (Cloud Storage) · Full Loop"
+      zh: "云存储后端工程师 · 全流程"
+    rounds:
+      - name:
+          en: "Coding screen (45 min)"
+          zh: "编程初面（45 分钟）"
+        questions:
+          en:
+            - "Implement a thread-safe task scheduler with a bounded queue. What happens to producers waiting for space when we shut it down?"
+          zh:
+            - "用有界队列写一个线程安全的任务调度器。关停时，正在等空位的生产者怎么办？"
+      - name:
+          en: "Runtime debugging"
+          zh: "运行时排障"
+        questions:
+          en:
+            - "A worker's memory usage climbs after every batch, even when the queue drains. How would you track down the leak?"
+            - "The scheduler occasionally hangs with CPU near zero. How would you tell from a thread dump whether it's deadlocked?"
+          zh:
+            - "每处理完一批任务，进程内存就涨一点，队列清空了也不降。这个泄漏怎么查？"
+            - "调度器偶尔卡死，CPU 占用接近零。拿到线程栈后怎么看是不是死锁？"
+      - name:
+          en: "Distributed storage"
+          zh: "分布式存储设计"
+        questions:
+          en:
+            - "Two replicas of a key-value store accept different writes to the same key during a network partition. How would you detect and reconcile the conflict?"
+            - "Design a multi-region blob store. If the primary region goes down mid-upload, what can a client safely retry in another region?"
+          zh:
+            - "网络分区时，KV 存储的两个副本各自改了同一个键。网络恢复后怎么发现冲突，又怎么合并？"
+            - "设计一个跨区域的对象存储服务。大文件传到一半主区域挂了，客户端切到另一个区域后，哪些操作可以安全重试？"
+  - id: microsoft-ai-platform-01
+    role_tag: AI/ML
+    period: "2025 Q4"
+    title:
+      en: "AI Platform Engineer · Design + Hiring Manager"
+      zh: "AI 平台工程师 · 架构面 + 主管面"
+    rounds:
+      - name:
+          en: "Copilot for shared documents"
+          zh: "协作文档里的 AI 助手"
+        questions:
+          en:
+            - "Design an enterprise RAG service over shared files. Where would you check each document's ACL when a user asks a question?"
+            - "Someone loses access to a folder while the search index is still updating. How would you keep its contents out of cached answers?"
+            - "Two people are editing the same paragraph in real time as the assistant proposes a rewrite. How would the editor apply that suggestion without losing either person's changes?"
+          zh:
+            - "给企业共享文档做一套 RAG 问答服务。用户提问后，在哪一步校验每份文档的访问权限（ACL）？"
+            - "用户的文件夹权限刚被收回，搜索索引还没更新。怎么避免他通过缓存的回答看到文件夹里的内容？"
+            - "两个人同时在改同一段话，AI 也给了改写建议。实时协作编辑器怎么应用这条建议，才能保留两个人刚做的修改？"
+      - name:
+          en: "Hiring manager"
+          zh: "主管面"
+        questions:
+          en:
+            - "Tell me about a launch that depended on another team changing its roadmap. How did you get them on board when you had no say in their priorities?"
+          zh:
+            - "讲一个上线时间取决于其他团队排期的项目。你没法给对方定优先级，最后是怎么推动他们调整计划的？"
+  - id: microsoft-swe-01
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: "Software Engineer: API Rate Limiting"
+      zh: 软件工程师：API 请求限流
+    rounds:
+      - name:
+          en: Phone Screen
+          zh: 电话面试
+        questions:
+          en:
+            - Implement a rate limiter for a cloud deployment API that allows a specified number of requests per second and rejects excess requests.
+          zh:
+            - 为云部署 API 实现请求限流器：每秒允许指定数量的请求，并拒绝超出限额的请求。
+  - id: microsoft-swe-02
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering online assessment
+      zh: 软件工程在线测评
+    rounds:
+      - name:
+          en: Online assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Given a non-decreasing array, a starting index, and a target, find the maximum length of a consecutive segment from that index whose sum is below the target.
+            - Given a positive integer N, count the positive integer pairs (x, y) satisfying 1/x + 1/y = 1/N.
+          zh:
+            - 给定一个非递减数组、起始下标和目标值，求从该下标开始、元素和小于目标值的连续片段的最大长度。
+            - 给定正整数 N，计算满足 1/x + 1/y = 1/N 的正整数对 (x, y) 数量。
+  - id: microsoft-pm-01
+    role_tag: PM
+    period: 2024 Q1
+    title:
+      en: "Senior Technical Program Manager: Azure edge and IoT delivery"
+      zh: 高级技术项目经理：Azure 边缘计算与物联网交付
+    rounds:
+      - name:
+          en: Edge telemetry engineering
+          zh: 边缘遥测工程
+        questions:
+          en:
+            - How would you assess SQL data and distributed system reliability for a fleet of edge sensors?
+          zh:
+            - 你会如何评估边缘传感器群的 SQL 数据和分布式系统可靠性？
+      - name:
+          en: Cross-team deployment planning
+          zh: 跨团队部署规划
+        questions:
+          en:
+            - How would you resolve an engineering disagreement delaying a deployment of remote device updates?
+            - How have you coordinated a product launch for a new edge monitoring service?
+          zh:
+            - 工程团队意见不一，导致远程设备更新部署延迟时，你会如何解决？
+            - 你如何协调推出一项新的边缘监控服务？
+      - name:
+          en: Telemetry model evaluation and product case
+          zh: 遥测模型评估与产品案例
+        questions:
+          en:
+            - How would you evaluate a model that detects failures in industrial sensor streams?
+            - How would you sample device telemetry to estimate failure rates across regions?
+            - How would you assess demand and define success for a dashboard that helps operators diagnose edge device outages?
+          zh:
+            - 你会如何评估一个检测工业传感器数据流故障的模型？
+            - 你会如何抽取设备遥测数据，以估算各地区的故障率？
+            - 你会如何评估帮助运维人员诊断边缘设备中断的仪表板需求并定义成功指标？
+      - name:
+          en: Device reliability program review
+          zh: 设备可靠性项目复盘
+        questions:
+          en:
+            - Describe your experience building a model to forecast maintenance needs for connected equipment.
+            - How would you define a north star metric for an edge device monitoring service?
+          zh:
+            - 请介绍你构建联网设备维护需求预测模型的经验。
+            - 你会如何为边缘设备监控服务定义北极星指标？
+  - id: microsoft-swe-03
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer coding interview
+      zh: 软件工程师编程面试
+    rounds:
+      - name:
+          en: "Coding: cache design"
+          zh: 编程：缓存设计
+        questions:
+          en:
+            - Design and implement an LRU cache that evicts the least recently used entry when capacity is reached.
+          zh:
+            - 设计并实现一个 LRU 缓存，容量达到上限时淘汰最近最少使用的条目。
+      - name:
+          en: "Coding: expression evaluation"
+          zh: 编程：表达式求值
+        questions:
+          en:
+            - Implement a calculator that parses and evaluates a valid expression string with addition, subtraction, multiplication, and division, without parentheses.
+          zh:
+            - 实现一个计算器，解析并计算只包含加、减、乘、除且不含括号的有效表达式字符串。
+  - id: microsoft-ml-01
+    role_tag: AI/ML
+    period: 2025 Q3
+    title:
+      en: LLM Evaluation for Enterprise Knowledge Search
+      zh: 企业知识检索的 LLM 评估
+    rounds:
+      - name:
+          en: "Phone Coding: Knowledge Search Evaluation"
+          zh: 电话编程：知识检索评估
+        questions:
+          en:
+            - Design an LLM judge for enterprise knowledge search answers that scores completeness, truthfulness, and relevance using claims and retrieved documents. Compare fine-tuning a small model with deploying a large model, and explain Recall@k, ROUGE, and BERTScore.
+          zh:
+            - 为企业知识检索答案设计 LLM 评审器，基于声明和检索文档评估完整性、真实性与相关性。比较微调小模型和部署大模型，并解释 Recall@k、ROUGE 和 BERTScore。
+  - id: microsoft-data-01
+    role_tag: Data
+    period: 2026 Q1
+    title:
+      en: Data science and machine learning interviews
+      zh: 数据科学与机器学习面试
+    rounds:
+      - name:
+          en: Online assessment
+          zh: 在线测评
+        questions:
+          en:
+            - "Live coding: two easy-to-medium algorithm problems (exact prompts not recorded)."
+          zh:
+            - 现场手撕 2 道中等偏简单算法题（未记录具体题干）。
+      - name:
+          en: Algorithms and data science
+          zh: 算法与数据科学
+        questions:
+          en:
+            - Build a tree from cloud service parent-child relationships and traverse it level by level using breadth-first search.
+            - How would you estimate the effect of a new cloud support routing policy if a randomized A/B test is not possible? Discuss counterfactual estimation methods.
+            - For a cloud security classifier, explain the confusion matrix and the tradeoffs represented by Type I and Type II errors.
+            - How would you evaluate a model that flags unusual cloud resource usage, and which metrics would fit the scenario?
+            - How would you interpret SHAP values for a model predicting cloud infrastructure costs?
+            - Describe how you would build a machine learning system end to end to predict cloud service capacity needs.
+            - How would you design a test to measure whether a new cloud administrator onboarding flow improves successful setup?
+          zh:
+            - 根据云服务的父子关系构建树，并用广度优先搜索按层遍历。
+            - 如果无法随机进行 A/B 测试，你会如何估算新的云支持请求分流策略的效果？请讨论反事实估算方法。
+            - 针对云安全分类器，解释混淆矩阵以及第一类和第二类错误之间的权衡。
+            - 如何评估一个标记异常云资源用量的模型？在这个场景中适合使用哪些指标？
+            - 如何解读预测云基础设施成本的模型中的 SHAP 值？
+            - 请描述如何从头到尾构建一个预测云服务容量需求的机器学习系统。
+            - 你会如何设计实验，衡量新的云管理员引导流程是否提升了成功配置率？
+      - name:
+          en: Cloud product metrics and diagnosis
+          zh: 云产品指标与问题诊断
+        questions:
+          en:
+            - Which metrics would you use to assess whether a cloud backup service is working well for customers?
+            - How would you test whether a redesigned cloud backup setup flow improves customer outcomes?
+            - If successful cloud backup activations suddenly fell on one day, how would you investigate the cause?
+          zh:
+            - 你会用哪些指标评估云备份服务是否满足客户需求？
+            - 如何测试重新设计的云备份配置流程是否改善了客户使用效果？
+            - 如果云备份成功启用量在某天突然下降，你会如何排查原因？
+  - id: microsoft-swe-04
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering interview
+      zh: 软件工程师面试
+    rounds:
+      - name:
+          en: System design, conflict resolution, and algorithms
+          zh: 系统设计、冲突处理与算法
+        questions:
+          en:
+            - Discuss consistency and caching tradeoffs in a cloud document collaboration service, then describe how you resolved a team disagreement.
+            - Given a string, return the length of its longest substring without repeated characters.
+          zh:
+            - 讨论云端文档协作服务中的一致性与缓存取舍，并说明你如何解决团队分歧。
+            - 给定一个字符串，返回其中不含重复字符的最长子串长度。
+      - name:
+          en: Project deep dive and calendar booking
+          zh: 项目深入讨论与日程预约
+        questions:
+          en:
+            - Describe a challenging software project and explain how Redis and Kafka supported a cloud file synchronization service.
+            - Design a booking system that accepts an interval only when it does not overlap any existing booking.
+          zh:
+            - 介绍一个有挑战的软件项目，并说明 Redis 和 Kafka 如何支持云端文件同步服务。
+            - 设计一个预约系统，仅在时间区间不与已有预约重叠时接受新预约。
+      - name:
+          en: Communication and algorithms
+          zh: 沟通与算法
+        questions:
+          en:
+            - Describe how you adapted your communication to resolve a cross-team issue during a cloud service launch.
+            - Solve a medium difficulty algorithm problem with multiple possible approaches; explain your chosen approach.
+          zh:
+            - 描述你如何调整沟通方式，解决云服务上线期间的跨团队问题。
+            - 解决一道有多种思路的中等难度算法题，并说明你选择的解法。
+  - id: microsoft-swe-05
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer coding interview
+      zh: 软件工程师编程面试
+    rounds:
+      - name:
+          en: "Coding round: directed fragment reconstruction"
+          zh: 编程轮：有向片段重建
+        questions:
+          en:
+            - Implement a function to order DNA fragments by matching each fragment's end ID to the next fragment's start ID, using every fragment to reconstruct the DNA string.
+          zh:
+            - 实现一个函数，根据片段的终止 ID 与下一片段的起始 ID 匹配顺序，使用全部片段重建 DNA 字符串。
+      - name:
+          en: "Coding round: undirected fragment reconstruction"
+          zh: 编程轮：无向片段重建
+        questions:
+          en:
+            - Implement a function to order DNA fragments with unknown direction, connecting fragments when they share a tag and using every fragment to reconstruct the DNA string.
+          zh:
+            - 实现一个函数，在片段方向未知时按共享标签连接片段，使用全部片段重建 DNA 字符串。
+  - id: microsoft-swe-06
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software Engineer coding and data structure focus
+      zh: 软件工程师编码与数据结构重点
+    rounds:
+      - name:
+          en: String window and telemetry frequency
+          zh: 字符串窗口与遥测频率
+        questions:
+          en:
+            - Given a string and an integer n, return the length of the shortest substring containing exactly n distinct characters.
+            - Design a system to find the K most frequent event types in Microsoft service telemetry. Compare approaches for read-heavy and write-heavy workloads.
+          zh:
+            - 给定一个字符串和整数 n，返回恰好包含 n 种不同字符的最短子串长度。
+            - 设计一个系统，找出 Microsoft 服务遥测中频率最高的 K 种事件类型。比较适用于读多写少和写多读少场景的方案。
+  - id: microsoft-swe-07
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering online assessment
+      zh: 软件工程在线测评
+    rounds:
+      - name:
+          en: Algorithm problems
+          zh: 算法题
+        questions:
+          en:
+            - Given a permutation of n distinct integers, determine for every k from 1 to n whether the values 1 through k occupy a contiguous subarray.
+          zh:
+            - 给定一个由 n 个不同整数构成的排列，对每个 1 到 n 的 k，判断数值 1 到 k 是否占据一个连续子数组。
+      - name:
+          en: Pricing algorithm
+          zh: 定价算法
+        questions:
+          en:
+            - For each cloud service plan price, subtract the first price to its right that is less than or equal to it; if none exists, keep the full price. Compute the total and list the plans sold at full price.
+          zh:
+            - 对每个云服务套餐价格，减去右侧第一个小于或等于它的价格；若不存在，则保留原价。计算总价，并列出按原价售出的套餐。
+  - id: microsoft-swe-08
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software engineering: cloud telemetry model training"
+      zh: 软件工程：云端遥测模型训练
+    rounds:
+      - name:
+          en: "First onsite: cloud telemetry training infrastructure"
+          zh: 现场首轮：云端遥测训练基础设施
+        questions:
+          en:
+            - How would you design the infrastructure to train models on large-scale cloud service telemetry? Explain how its components work together, how MapReduce partitions the data, and what the partitioning stage does.
+          zh:
+            - 如何设计用于大规模云服务遥测数据模型训练的基础设施？请说明各组件如何协作、MapReduce 如何划分数据，以及分区阶段的作用。
+  - id: microsoft-swe-09
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineer, Array Algorithms
+      zh: 软件工程师：数组算法
+    rounds:
+      - name:
+          en: "Online Assessment: Medium Array Window"
+          zh: 在线测评：中等数组窗口题
+        questions:
+          en:
+            - Given an integer array and k, find the minimum length of a contiguous subarray containing at least k distinct values.
+          zh:
+            - 给定整数数组和 k，求至少包含 k 个不同值的连续子数组的最小长度。
+      - name:
+          en: "Online Assessment: Hard Prefix and Suffix Increments"
+          zh: 在线测评：困难前缀与后缀递增题
+        questions:
+          en:
+            - Given arrays A and B, find the minimum operations to make A equal to B when each operation increments either all elements before a chosen index or all elements from that index onward.
+          zh:
+            - 给定数组 A 和 B，每次可将所选位置之前的所有元素或从该位置起的所有元素加一，求使 A 等于 B 所需的最少操作数。
+  - id: microsoft-swe-10
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineer online assessment
+      zh: 软件工程师在线测评
+    rounds:
+      - name:
+          en: HackerRank online assessment
+          zh: HackerRank 在线测评
+        questions:
+          en:
+            - Given a string and an integer K, find the shortest contiguous substring containing at least K distinct characters; return -1 if none exists.
+            - Given non-decreasing product prices and queries with a starting position and budget, find for each query the maximum number of products purchasable from that position without exceeding the budget, buying each product at most once.
+          zh:
+            - 给定字符串和整数 K，找出至少包含 K 个不同字符的最短连续子串；若不存在则返回 -1。
+            - 给定非递减排列的商品价格，以及包含起始位置和预算的查询，求每个查询从该位置开始最多能买多少件商品且不超预算；每件商品最多购买一次。
+  - id: microsoft-swe-11
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: "Software engineering: multithreaded locking"
+      zh: 软件工程：多线程锁
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Implement acquire and release for a mutex that lets report export jobs with the same output format run concurrently while jobs with different formats are mutually exclusive.
+            - Describe a test configuration that verifies exports of the same format can run in parallel while exports of different formats never overlap.
+          zh:
+            - 实现互斥锁的获取与释放方法：允许输出格式相同的报表导出任务并行运行，同时确保输出格式不同的任务互斥。
+            - 设计测试配置，验证输出格式相同的导出任务可以并行运行，而格式不同的任务不会同时运行。
+  - id: microsoft-swe-12
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: Software engineering coding interview
+      zh: 软件工程编程面试
+    rounds:
+      - name:
+          en: Coding round
+          zh: 编程轮
+        questions:
+          en:
+            - Find all prime numbers between 1 and 200.
+            - Identify duplicate numbers in an array.
+          zh:
+            - 找出 1 到 200 之间的所有素数。
+            - 找出数组中的重复数字。
+  - id: microsoft-swe-13
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software engineering interview
+      zh: 软件工程师面试
+    rounds:
+      - name:
+          en: Phone screen
+          zh: 电话面试
+        questions:
+          en:
+            - Find the celebrity in a group using queries that determine whether one person knows another.
+            - Given a binary array of available and unavailable cloud capacity units, find the longest contiguous block of available units after converting at most k unavailable units.
+          zh:
+            - 通过查询判断一个人是否认识另一个人，在一群人中找出名人。
+            - 给定表示云容量单元可用与不可用的二进制数组，求最多将 k 个不可用单元转为可用后，最长连续可用单元区间的长度。
+  - id: microsoft-swe-14
+    role_tag: SWE
+    period: 2025 Q3
+    title:
+      en: Software Engineering Intern Online Assessment
+      zh: 软件工程实习生在线测评
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Given a non-empty string, return the character with the highest frequency; if tied, return the one that appears first.
+            - Given a binary tree, return the values of the two nodes at the ends of its diameter.
+          zh:
+            - 给定一个非空字符串，返回出现频率最高的字符；如果并列，返回最先出现的字符。
+            - 给定一棵二叉树，返回直径两端节点的值。
+  - id: microsoft-swe-15
+    role_tag: SWE
+    period: 2025 Q4
+    title:
+      en: "Software engineering onsite: algorithms, systems, and design"
+      zh: 软件工程现场面试：算法、系统与设计
+    rounds:
+      - name:
+          en: Grid traversal and concurrency
+          zh: 网格遍历与并发
+        questions:
+          en:
+            - Given a grid of land and water cells, count the islands formed by horizontally or vertically adjacent land cells.
+            - For a cloud service handling concurrent jobs, explain the difference between a deadlock and a livelock.
+            - Implement a queue using an array, then describe how you would implement it with a linked list.
+          zh:
+            - 给定由陆地和水域单元组成的网格，统计由水平或垂直相邻陆地构成的岛屿数量。
+            - 对于并发处理作业的云服务，解释死锁与活锁的区别。
+            - 用数组实现一个队列，再说明如何用链表实现。
+      - name:
+          en: Teamwork and grouping
+          zh: 团队协作与分组
+        questions:
+          en:
+            - Describe how you worked with a teammate to resolve a shared delivery challenge.
+            - Group a list of cloud resource names into sets that are anagrams of one another.
+          zh:
+            - 描述你如何与队友协作解决共同的交付难题。
+            - 将一组云资源名称按字母异位词分组。
+      - name:
+          en: Match result API
+          zh: 比赛结果 API
+        questions:
+          en:
+            - Write a small API that determines the winner of a four-in-a-row board game.
+          zh:
+            - 编写一个简易 API，判断四子连线棋局的获胜者。
+      - name:
+          en: Virtual fleet simulation design
+          zh: 虚拟设备车队模拟系统设计
+        questions:
+          en:
+            - Design a system to simulate and monitor a fleet of virtual network devices, including startup, shutdown, and temperature telemetry; explain how you would stress-test it.
+          zh:
+            - 设计一个系统来模拟和监控虚拟网络设备车队，包括启动、关闭和温度遥测，并说明如何对系统进行压力测试。

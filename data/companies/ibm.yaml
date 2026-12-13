@@ -1,0 +1,42 @@
+company:
+  en: IBM
+  zh: IBM
+slug: ibm
+sector:
+  en: Enterprise Cloud & AI
+  zh: 企业云与咨询
+sessions:
+  - id: ibm-swe-01
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineer Online Assessment
+      zh: 软件工程师在线测评
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Given strings with fixed lengths, swap characters between different strings any number of times to maximize how many strings can be rearranged into palindromes.
+            - Given an integer array and k, find the length of the shortest subarray containing exactly k distinct values, or return -1 if none exists.
+          zh:
+            - 给定长度固定的字符串数组，可任意多次交换不同字符串中的字符，最多能让多少个字符串重排为回文串？
+            - 给定整数数组和 k，求恰好包含 k 种不同值的最短子数组长度；若不存在则返回 -1。
+  - id: ibm-swe-02
+    role_tag: SWE
+    period: 2026 Q1
+    title:
+      en: Software Engineering Online Assessment
+      zh: 软件工程在线测评
+    rounds:
+      - name:
+          en: Online Assessment
+          zh: 在线测评
+        questions:
+          en:
+            - Given meeting time intervals, find the minimum number of rooms needed to hold all meetings.
+            - Given a string, output its last two letters in reverse order with a space between them.
+          zh:
+            - 给定一组会议时间区间，求安排所有会议所需的最少会议室数量。
+            - 给定一个字符串，将最后两个字母倒序输出，并在中间插入空格。
